@@ -1,1 +1,2323 @@
-"{\n  \"package\": \"HOTS\",\n  \"subject\": \"Bahasa Jawa\",\n  \"question_count\": 40,\n  \"questions\": [\n    {\n      \"id\": \"BJ-HOTS-01\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 1,\n      \"topic\": \"Nyimpulake tabel unggah-ungguh basa\",\n      \"indicator_text\": \"Nyimpulake tabel unggah-ungguh basa\",\n      \"type\": \"PG\",\n      \"question\": \"Perhatikan potongan tuturan berikut.\\n(1) Dimas marang kancane: “Aku arep mulih dhisik.”\\n(2) Dimas marang guru: “Kula badhe kesah rumiyin, Pak.”\\n(3) Dimas marang kancane bab gurune: “Pak Guru mau wis rawuh.”\\n(4) Pranatacara marang tamu: “Para rawuh ingkang kinurmatan, sumangga lenggah.”\\nSimpulan klasifikasi sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"(2) lan (3) padha krama alus amarga nyebut guru\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"(1) krama lugu, (2) krama alus, (3) ngoko lugu, (4) ngoko alus\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"kabeh ukara kalebu krama amarga digunakake ing lingkungan sekolah\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"(1) ngoko alus, (2) ngoko lugu, (3) krama alus, (4) krama lugu\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"(1) ngoko lugu, (2) krama lugu, (3) ngoko alus, (4) krama alus.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Tuturan (1) nganggo kosakata ngoko marang kanca; (2) krama kanggo guru; (3) dhasar ngoko nanging nganggo tembung pakurmatan “rawuh”; (4) krama alus kanggo para tamu. Klasifikasi kudu ndeleng kosakata lan hubungan penutur–mitra tutur.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-02\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 2,\n      \"topic\": \"Evaluasi panggunaan unggah-ungguh\",\n      \"indicator_text\": \"Evaluasi panggunaan unggah-ungguh\",\n      \"type\": \"PG\",\n      \"question\": \"Ing dialog, siswa kandha marang gurune: “Kula sampun ngrampungake tugas, Pak. Panjenengan saged priksa?” Guru banjur mangsuli kanthi santai. Evaluasi sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Tuturan nyampur ragam; tembung “ngrampungake” isih ngoko lan kudu diganti krama.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ukara wis mesthi salah amarga siswa ora kena nggunakake krama marang guru\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"ukara ora perlu dievaluasi amarga maksud tuturan luwih penting tinimbang unggah-ungguh\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"ukara kudu diowahi dadi ngoko lugu supaya luwih cekak\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"ukara kudu nganggo krama inggil kanggo nyebut tumindake siswa dhewe\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Evaluasi unggah-ungguh ora mung ngenali siji tembung. Ing ukara iki, “ngrampungake” isih wangun ngoko lan bisa diganti “ngrampungaken” supaya luwih selaras karo ragam krama. Tembung “saged” lan “priksa” wis nuduhake pilihan krama/pakurmatan.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-03\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 3,\n      \"topic\": \"Undha-usuk basa\",\n      \"indicator_text\": \"Undha-usuk basa\",\n      \"type\": \"PG\",\n      \"question\": \"Ing sawijining cerkak, paraga enom nggunakake pilihan tembung beda nalika ngomong marang kanca cedhak, guru, lan wong tuwa. Konsep basa sing nerangake owah-owahan ragam tutur miturut hubungan sosial kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"lema, yaiku tembung dhasar tanpa imbuhan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"purwakanthi, yaiku runtuting swara ing tembang\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"paragraf, yaiku kumpulan ukara sing ngrembug siji gagasan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Tataran basa dipilih miturut mitra tutur lan kahanan.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"paribasan, yaiku unen-unen ajeg kang nduweni teges tartamtu\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Undha-usuk basa gegayutan karo tataran ragam basa sing dipilih miturut hubungan penutur, mitra tutur, wong sing dirembug, lan kahanan.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-04\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 4,\n      \"topic\": \"Identifikasi jinis unggah-ungguh\",\n      \"indicator_text\": \"Identifikasi jinis unggah-ungguh\",\n      \"type\": \"PG\",\n      \"question\": \"Pranatacara miwiti acara kanthi ukara “Para rawuh ingkang kinurmatan, kula aturi lenggah rumiyin.” Yen ditimbang saka pilihan kosakata lan kahanan resmi, ragam sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"krama lugu amarga ora ana tembung pakurmatan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ngoko lugu amarga pranatacara lagi menehi prentah\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Krama alus.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"basa kasar amarga ukara kasebut ngajak tamu lenggah\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"ngoko alus amarga ana tembung “kula”\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Ungkapan resmi lan tembung pakurmatan marang tamu nuduhake krama alus. Jenis ragam ora ditemtokake mung saka posisi wong sing ngomong, nanging saka pilihan tembung lan konteks.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-05\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 5,\n      \"topic\": \"Nglengkapi ukara rumpang\",\n      \"indicator_text\": \"Nglengkapi ukara rumpang\",\n      \"type\": \"PG\",\n      \"question\": \"Siswa arep matur marang kepala sekolah: “…… sampun nampi layang saking panitia, Bu?” Tembung sesulih lan tembung kriya sing paling trep kanggo ngajeni mitra tutur yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Aku — nampi\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Panjenengan — nampi.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Kula — nampi\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Kowe — nampa\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Dheweke — nampa\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"“Panjenengan” minangka sesulih pakurmatan kanggo wong sing diajeni, dene “nampi” kalebu kosakata krama/krama inggil kanggo tumindake mitra tutur. “Kula” digunakake kanggo awake dhewe.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-06\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 6,\n      \"topic\": \"Evaluasi konsistensi ragam\",\n      \"indicator_text\": \"Evaluasi konsistensi ragam\",\n      \"type\": \"PG\",\n      \"question\": \"Ing layang resmi, ukara “Kula badhe sowan, nanging aku durung ngerti wekdalipun” nyampur pilihan krama lan ngoko. Revisi sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Aku badhe sowan, nanging kowe durung mangertos.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Panjenengan arep teka, nanging dheweke ora ngerti.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Aku arep sowan, nanging kula dereng ngerti wekdalipun.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Kula badhe sowan; kula dereng mangertos wekdalipun.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Kowe badhe rawuh, nanging aku durung ngerti waktune.\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Konsistensi ragam mbutuhake sesulih, tembung kriya, lan tembung katrangan selaras. Revisi A njaga krama kanthi konsisten lan nggunakake “kula” kanggo awake dhewe.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-07\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 7,\n      \"topic\": \"Nyimpulake panggunaan unggah-ungguh\",\n      \"indicator_text\": \"Nyimpulake panggunaan unggah-ungguh\",\n      \"type\": \"PG\",\n      \"question\": \"Sawijining siswa nganggo ngoko marang kanca, krama marang guru, lan tembung pakurmatan nalika nyritakake tumindake guru marang kanca. Dudutan paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"saben ukara kudu nganggo krama alus supaya ora salah\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"unggah-ungguh mung gumantung umur, ora ana gegayutane karo konteks\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Pilih ragam miturut mitra tutur, wong sing dirembug, lan kahanan.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"krama mung digunakake nalika upacara adat\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"ngoko tansah nuduhake ora ngajeni, sanajan marang kanca akrab\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Unggah-ungguh gumantung hubungan sosial lan kahanan. Ora kabeh kahanan mbutuhake krama alus; sing penting pilihan ragam trep lan ngajeni mitra tutur.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-08\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 8,\n      \"topic\": \"Identifikasi panggunaan basa\",\n      \"indicator_text\": \"Identifikasi panggunaan basa\",\n      \"type\": \"PG\",\n      \"question\": \"Ing pacelathon, Rini kandha marang kancane: “Bu Guru mau sampun rawuh, nanging aku durung masrahake tugas.” Analisis paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Campuran ngoko-krama; selaraskan ragam miturut konteks.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ukara wis trep amarga saben tembung bisa dipilih dhewe tanpa konsistensi\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"ukara kabeh ngoko lugu amarga ana tembung “aku”\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"ukara kabeh krama alus amarga ana tembung “sampun”\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"ukara kalebu krama lugu amarga nganggo tembung “rawuh”\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Tembung “sampun” lan “rawuh” nuduhake krama/pakurmatan, dene “aku” lan “masrahake” nuduhake ngoko. Yen konteks mbutuhake ragam sing konsisten, campuran kasebut kudu didandani.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-09\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 9,\n      \"topic\": \"Identifikasi ragam saka dialog\",\n      \"indicator_text\": \"Identifikasi ragam saka dialog\",\n      \"type\": \"PG\",\n      \"question\": \"Siswa matur marang bapak guru: “Pak, menawi panjenengan kersa, kula badhe nyuwun pirsa babagan tugas.” Guru mangsuli: “Ya, tak terangake.” Analisis sing bener yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"siswa nggunakake basa kasar amarga nyuwun pirsa\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"siswa nggunakake ngoko lugu, guru nggunakake krama alus\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"kalorone nggunakake ragam sing padha amarga padha mangsuli pitakon\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"kalorone nggunakake krama alus amarga ana tembung “Pak”\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Siswa nganggo krama alus; guru bisa nganggo ngoko marang siswa.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Ragam tutur bisa beda ing siji dialog amarga arah hubungan sosial beda. Siswa marang guru lumrah nggunakake krama alus, dene guru marang siswa bisa nggunakake ngoko miturut konteks sekolah.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-10\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 10,\n      \"topic\": \"Nglengkapi ukara unggah-ungguh\",\n      \"indicator_text\": \"Nglengkapi ukara unggah-ungguh\",\n      \"type\": \"PG\",\n      \"question\": \"Kanca nyritakake marang kancane yen ibu guru wis rawuh. Ukara ngoko alus sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Kula sampun rawuh, Bu Guru.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Ibu Guru mau wis rawuh.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Ibu Guru mau sampun rawuh.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Ibu Guru mau wis teka.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Panjenengan mau wis teka.\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Ukara kasebut ngoko alus: “mau” lan “wis” dadi basa dhasar ngoko, dene “rawuh” minangka tembung pakurmatan kanggo guru.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-11\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 11,\n      \"topic\": \"Unsur intrinsik cerkak\",\n      \"indicator_text\": \"Unsur intrinsik cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Wacanen pethikan cerkak iki.\\n“Swara Payung ing Pojok”\\nSaben sore, nalika udan wiwit tumurun, Sari tansah ngenteni ibune ing teras perpustakaan. Dina iku dheweke nemokake payung ireng sing ditinggal ing kursi. Ing gagange ana kertas cilik: ‘Kanggo sapa wae sing luwih butuh.’ Sari banjur weruh Pak Wiryo, penjaga sekolah, mlaku alon-alon tanpa payung nggawa tumpukan buku. Dheweke kelingan yen wingi Pak Wiryo nulungi dheweke nalika sepedhane rusak. Sari kepengin nggawa payung iku mulih, nanging pungkasane dheweke nyedhaki Pak Wiryo lan nyilihake payung.\\nEsuke, payung mau bali ing kursi kanthi kertas anyar: ‘Kabecikan ora ilang nalika diwenehake.’ Sari mesem. Dheweke ngerti yen sing nggawe sore mau anget dudu payung, nanging tumindak cilik sing ditindakake kanthi tulus.”\\nUnsur intrinsik sing paling cetha dadi panggerak kedadeyan yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"latar geografis kutha gedhe sing dadi pusat perdagangan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Konflik batin Sari antarane kepengin lan kudu nulungi wong liya.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"amanat babagan persaingan antarperpustakaan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"riwayat kulawarga Pak Wiryo sadurunge dadi penjaga sekolah\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"sudut pandang wong katelu serba ngerti sing nerangake kabeh pikiran paraga\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Konflik batin Sari ndadekake crita maju: dheweke kudu milih kepentingan pribadi utawa tumindak tulus marang wong liya. Unsur intrinsik liyane ana, nanging konflik kasebut dadi penggerak utama.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-12\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 12,\n      \"topic\": \"Tujuan langkah persiapan nulis cerkak\",\n      \"indicator_text\": \"Tujuan langkah persiapan nulis cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Sawise maca cerkak kasebut, siswa arep nulis crita anyar kanthi tema kepedulian. Sadurunge nyusun paragraf, dheweke nggawe dhaptar paraga, latar, konflik, lan pungkasan. Tujuan utama langkah iki yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Njaga alur gagasan lan konsistensi crita.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ngganti proses revisi amarga rancangan awal mesthi sampurna\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"milih kosakata angel supaya crita katon sastra\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"ndadekake crita mesthi dawa lan akeh paraga\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"mesthekake kabeh cerkak nduweni alur maju\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Persiapan nulis mbantu panulis nemtokake unsur lan arah crita supaya konflik, tumindak paraga, lan pungkasan saling nyambung. Rancangan ora ngilangi kabutuhan revisi.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-13\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 13,\n      \"topic\": \"Isi cerkak\",\n      \"indicator_text\": \"Isi cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Saka cerkak “Swara Payung ing Pojok”, sebab Sari pungkasane nyilihake payung marang Pak Wiryo yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"dheweke pengin oleh hadiah saka penjaga sekolah\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"dheweke wedi yen payung bakal dijupuk wong liya\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"dheweke didhawuhi ibune supaya nyilihake barang\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"dheweke ora duwe payung dhewe ing omah\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Tulus nulungi amarga eling pitulungan.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Teks nyebut Sari kelingan Pak Wiryo nate nulungi nalika sepedhane rusak. Kenangan kasebut mengaruhi keputusane kanggo nuduhake pitulungan kanthi tulus.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-14\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 14,\n      \"topic\": \"Watak paraga\",\n      \"indicator_text\": \"Watak paraga\",\n      \"type\": \"PG\",\n      \"question\": \"Tumindak Sari sing milih nyilihake payung sanajan bisa digunakake dhewe nuduhake watak …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"ora tanggung jawab marang barang sing ditemokake\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"grusa-grusu lan ora mikir akibat\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"eman marang barang lan ora gelem nuduhake\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Peduli lan duwe rasa matur nuwun.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"seneng dipuji ing ngarepe wong akeh\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Watak paraga disimpulake saka tumindak lan motivasi. Sari nuduhake kepedulian lan eling marang pitulungan sing nate ditampa.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-15\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 15,\n      \"topic\": \"Amanat cerkak\",\n      \"indicator_text\": \"Amanat cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Amanat sing paling jero saka cerkak kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"pitulungan mung perlu diwenehake marang wong sing nate nulungi\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"barang sing ditemokake kudu tansah digawa mulih\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Kabecikan diwiwiti saka tumindak cilik tanpa pamrih.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"kabecikan kudu diumumake supaya wong liya melu\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"payung luwih penting tinimbang hubungan sosial\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Pungkasan crita nandheske yen kabecikan ora ilang nalika diwenehake. Amanat luwih jembar tinimbang tumindak nyilihake payung: tulus lan peduli marang wong liya.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-16\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 16,\n      \"topic\": \"Lelewaning basa\",\n      \"indicator_text\": \"Lelewaning basa\",\n      \"type\": \"PG\",\n      \"question\": \"Ukara tambahan ing pungkasan cerkak yaiku “Angin wengi bisik-bisik ing pucuk jendhela.” Gaya basa sing paling cedhak yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"litotes, amarga ngasorake awake dhewe kanthi sengaja\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ironi, amarga maksude kosok baline saka tembung sing diucapake\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Personifikasi: angin dianggep bisa tumindak kaya manungsa.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"perbandingan langsung nganggo tembung kaya utawa lir\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"hiperbola, amarga nggedhekake sawijining kedadeyan kanthi banget\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Angin ora bisa bisik-bisik kanthi harfiah. Tumindak manungsa diwenehake marang unsur alam, mula kalebu personifikasi.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-17\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 17,\n      \"topic\": \"Latar lan swasana cerkak\",\n      \"indicator_text\": \"Latar lan swasana cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Gabungan ukara babagan udan, teras perpustakaan, lan Sari ngenteni ibune mbangun latar lan swasana …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"esuk ing pasar kanthi swasana rame lan kebak persaingan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Sore ing teras perpustakaan, suasana melankolis.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"bengi ing alas kanthi swasana medeni\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"awan ing lapangan kanthi swasana kompetitif\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"wayah tengah wengi ing omah kanthi swasana bungah banget\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Latar wektu yaiku sore, papan yaiku teras perpustakaan, dene swasana dibangun kanthi udan lan tumindak ngenteni sing tenang. Papan lan swasana minangka unsur sing beda.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-18\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 18,\n      \"topic\": \"Tema cerkak\",\n      \"indicator_text\": \"Tema cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Yen judhul lan pungkasan cerkak digandhengake, tema sing paling jumbuh yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Kepedulian lan ketulusan ing urip saben dina.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"konflik antarane penjaga sekolah lan guru\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"pentinge nduweni barang anyar nalika udan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"kompetisi siswa kanggo dadi juara perpustakaan\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"kehilangan barang lan upaya nggoleki pemilik\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Kedadeyan payung dadi sarana kanggo nyritakake kepedulian lan ketulusan. Tema ora mung nyebut barang sing dadi objek, nanging gagasan umum sing ngiket kedadeyan.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-19\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 19,\n      \"topic\": \"Ciri khas cerkak\",\n      \"indicator_text\": \"Ciri khas cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Cerkak kasebut mung nyorot siji kedadeyan utama ing wektu cekak lan paraga winates. Ciri sing paling cocog karo crita cekak yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"naskah panggung sing kabeh isine dialog tanpa narasi\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"cerita dawa kanthi pirang-pirang konflik utama lan cabang paraga\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"puisi tradisional sing kaiket guru lagu lan guru wilangan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"laporan faktual sing kudu nganggo data statistik\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Prosa cekak sing fokus marang kedadeyan lan konflik utama.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Cerkak minangka prosa naratif cekak kanthi fokus marang kedadeyan utawa konflik utama. Cerkak bisa ngemot dialog, nanging ora padha karo naskah drama.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-20\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 20,\n      \"topic\": \"Ciri khas cerkak\",\n      \"indicator_text\": \"Ciri khas cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Panulis nambahake lima konflik anyar sing ora nyambung karo masalah payung nganti crita dadi dawa lan buyar. Revisi sing paling cocog karo ciri cerkak yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"ngganti kabeh narasi dadi dialog\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"mbusak konflik utama supaya kabeh kedadeyan bisa dilebokake\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"nambah deskripsi saben barang tanpa fungsi marang crita\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Ngencengi konflik utama lan nyuda kedadeyan sisihan.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"nambah paraga luwih akeh supaya crita padha karo novel\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Cerkak mbutuhake fokus. Revisi sing apik njaga saben adegan supaya nduweni fungsi tumrap konflik utawa tema, ora mung nambah rincian tanpa peran.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-21\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 21,\n      \"topic\": \"Jenis pagelaran tradisional\",\n      \"indicator_text\": \"Jenis pagelaran tradisional\",\n      \"type\": \"PG\",\n      \"question\": \"Ing sawijining pagelaran Jawa Timur, paraga nindakake lakon kanthi dialog, ana kidungan lan guyonan sing gegayutan karo urip saben dina. Jenis pagelaran sing paling cocog karo ciri kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"wayang wong\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"reog Ponorogo\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"kentrung\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Ludruk.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"wayang kulit\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Ludruk dikenal minangka pagelaran tradisional Jawa Timur kanthi lakon lan dialog, asring diselingi kidungan lan unsur humor. Ciri utama kudu dideleng saka pola pagelarane, ora mung saka asal daerah.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-22\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 22,\n      \"topic\": \"Unsur intrinsik drama\",\n      \"indicator_text\": \"Unsur intrinsik drama\",\n      \"type\": \"PG\",\n      \"question\": \"Gatekna dialog: “Sinta: ‘Kowe wis janji bakal mbalekake buku iki.’ Raka: ‘Aku durung bisa, amarga buku iku takenggo kanggo sinau adhiku.’ Sinta: ‘Aku ngerti, nanging perpustakaan uga ngenteni.’” Unsur intrinsik sing paling nyata katon yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"amanat supaya kabeh janji bisa dilalekake\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Konflik antarane aturan perpustakaan lan kabutuhan kulawarga.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"watak paraga sing mesthi ala tanpa bukti luwih lanjut\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"latar wektu awan ing kelas\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"tema utama babagan peperangan kerajaan\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Dialog nuduhake benturan kepentingan antarane kewajiban mbalekake buku lan kabutuhan adhine Raka. Konflik dadi unsur sing paling dominan, dene watak kudu disimpulake kanthi bukti tambahan.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-23\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 23,\n      \"topic\": \"Urutan cerita pagelaran ketoprak\",\n      \"indicator_text\": \"Urutan cerita pagelaran ketoprak\",\n      \"type\": \"PG\",\n      \"question\": \"Kelompok ketoprak arep nyusun lakon sejarah. Kedadeyan sing kasedhiya: (1) tokoh utama nampa kabar ancaman; (2) konflik saya mundhak; (3) tokoh utama ngenalake latar lan tujuane; (4) masalah rampung sawise rembugan lan tumindak. Urutan alur sing paling logis yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"(3)–(1)–(2)–(4).\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"(1)–(4)–(3)–(2)\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"(4)–(2)–(1)–(3)\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"(3)–(2)–(4)–(1)\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"(2)–(3)–(4)–(1)\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Alur sing runtut diwiwiti saka orientasi ngenalake paraga lan kahanan, banjur pemicu konflik, komplikasi, lan pungkasane resolusi. Urutan iki njaga sebab-akibat.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-24\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 24,\n      \"topic\": \"Jenis konflik drama\",\n      \"indicator_text\": \"Jenis konflik drama\",\n      \"type\": \"PG\",\n      \"question\": \"Ing drama, sawijining tokoh pengin jujur marang kulawarga, nanging wedi yen kejujuran kasebut bakal nglarani ibune. Ora ana tokoh liya sing ngalangi kanthi langsung. Jinis konflik sing paling dominan yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"konflik antarparaga amarga rebutan jabatan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"konflik sosial antarane rong kelompok warga\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Konflik internal.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"konflik alam amarga bencana\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"konflik antarane manungsa lan teknologi\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Konflik dumadi ing njero pikiran tokoh, yaiku antarane nilai jujur lan rasa wedi marang akibat. Mula kalebu konflik internal/batin.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-25\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 25,\n      \"topic\": \"Jinis pagelaran tradisional\",\n      \"indicator_text\": \"Jinis pagelaran tradisional\",\n      \"type\": \"PG\",\n      \"question\": \"Pagelaran nggunakake tokoh manungsa sing nindakake lakon saka wiracarita utawa crita tradisional kanthi gerak, busana, lan tata tari sing disusun. Jenis pagelaran sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"ludruk\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"kentrung\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"wayang kulit\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"reog\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Wayang wong.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Wayang wong nampilake paraga manungsa sing meragakake lakon wayang liwat gerak, busana, dialog utawa tembang. Iki beda saka wayang kulit sing nggunakake boneka kulit.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-26\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 26,\n      \"topic\": \"Unsur intrinsik drama sing menonjol\",\n      \"indicator_text\": \"Unsur intrinsik drama sing menonjol\",\n      \"type\": \"PG\",\n      \"question\": \"Ing sawijining adegan, lampu saya redup, swara gamelan saya alon, lan paraga utama meneng suwe sadurunge mbukak layang. Unsur intrinsik sing paling ditonjolake liwat rincian kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"riwayat kulawarga paraga sadurunge crita\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"amanat sing wis diterangake langsung dening narator\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Swasana lan ketegangan adegan.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"judul naskah drama\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"latar sosial ekonomi kabeh warga desa\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Tata cahya, swara, lan jeda tumindak mbangun atmosfer adegan. Iki utamane nguatake swasana, sanajan bisa uga ndhukung konflik lan watak.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-27\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 27,\n      \"topic\": \"Watak tokoh saka dialog\",\n      \"indicator_text\": \"Watak tokoh saka dialog\",\n      \"type\": \"PG\",\n      \"question\": \"Dialog: “Aku ora bakal ngakoni yen aku salah. Yen kabeh ora manut, luwih becik rapat iki tak bubarake.” Watak tokoh sing paling bisa disimpulake saka tuturan kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Otoriter lan ora gelem nampa kritik.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"andhap asor lan seneng ngrungokake\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"andhap asor nanging tegas marang awake dhewe\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"jujur lan gelem tanggung jawab\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"welas asih lan tansah ngalah\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Watak disimpulake saka pilihan tembung lan tumindak. Ancaman mbubarake rapat lan nolak ngakoni salah nuduhake sikap dominatif lan ora mbukak marang kritik.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-28\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 28,\n      \"topic\": \"Jenis alur drama\",\n      \"indicator_text\": \"Jenis alur drama\",\n      \"type\": \"PG\",\n      \"question\": \"Crita diwiwiti saka tokoh sing wis kelangan kapercayan kanca. Ing tengah crita, pamirsa banjur ngerti kedadeyan ing mangsa kepungkur sing nyebabake kahanan kasebut. Pungkasan crita bali menyang wektu saiki kanggo ngrampungake konflik. Jenis alur kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"alur maju murni amarga kabeh kedadeyan miturut wektu\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"alur paralel sing ora tau nyawiji\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"alur melingkar tanpa owah-owahan wektu\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"alur mundur murni amarga crita mung nyritakake kedadeyan lawas\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Alur campuran: maju lan mundur.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Crita diwiwiti ing wektu saiki, mundur kanggo nerangake sebab, banjur bali menyang wektu saiki. Pola kasebut kalebu alur campuran.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-29\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 29,\n      \"topic\": \"Istilah bagian naskah drama\",\n      \"indicator_text\": \"Istilah bagian naskah drama\",\n      \"type\": \"PG\",\n      \"question\": \"Ing naskah drama, ana ukara ing kurung: “(Rina mlaku alon menyang jendhela, banjur ndeleng dalan tanpa ngomong.)” Ukara kasebut nduweni fungsi …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"prolog amarga ngenalake tema sadurunge adegan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"amanat amarga nerangake piwulang kanthi langsung\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"epilog amarga nyimpulake kabeh crita\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Kramagung.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"dialog amarga diucapake langsung dening paraga\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Pituduh tumindak ing kurung nerangake gerak utawa ekspresi sing ora diucapake minangka dialog. Ing naskah drama istilah iki dikenal minangka kramagung/petunjuk laku.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-30\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 30,\n      \"topic\": \"Pihak sing tanggung jawab ing pementasan\",\n      \"indicator_text\": \"Pihak sing tanggung jawab ing pementasan\",\n      \"type\": \"PG\",\n      \"question\": \"Sajrone latihan ketoprak, ana masalah amarga adegan ora runtut lan aktor duwe interpretasi beda. Wong sing tanggung jawab nyawijikake penafsiran lakon, blocking, lan arahan akting yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"bendahara\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Sutradara.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"juru lampu\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"penata busana\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"penonton\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Sutradara nyawijikake tafsir lakon lan ngarahake akting, blocking, lan ritme pementasan. Kru teknis duwe tanggung jawab khusus nanging ora ngganti fungsi sutradara.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_DRAMA\"\n      ],\n      \"source_names\": [\n        \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_DRAMA\",\n          \"title\": \"Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.\",\n          \"url\": \"https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-31\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 31,\n      \"topic\": \"Alur cerkak\",\n      \"indicator_text\": \"Alur cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Pethikan cerkak “Sepatu ing Teras”:\\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\\nUrutan kedadeyan sing nuduhake alur maju ing pethikan kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Nanda ngajak kerja bareng → Bayu nemokake sepatu → Bayu ngerti crita biyen → sepatu ilang\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Bayu nulungi Nanda → sepatu ditemokake mengko → Nanda dadi wali kelas\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Bayu nemokake sepatu → ngerti kahanan → mbiyantu Nanda → diajak kerja bareng.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Bayu ndeleng sepatu → langsung nyalahake Nanda → guru teka → crita bali menyang jaman biyen\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Bayu nyritakake masa cilik → Nanda pindhah sekolah → sepatu teka → konflik rampung\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Kedadeyan dicritakake runtut miturut wektu saka nemokake barang nganti akibat sosial. Ora ana lompatan wektu gedhe sing ngganti urutan dhasar, mula alure maju.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-32\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 32,\n      \"topic\": \"Tema cerkak\",\n      \"indicator_text\": \"Tema cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Pethikan cerkak “Sepatu ing Teras”:\\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\\nTema sing paling trep kanggo pethikan kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Empati bisa ngowahi prasangka.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"pentinge nglumpukake barang ilang kanggo awake dhewe\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"perjuangan menang lomba kanthi cara apa wae\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"kompetisi olahraga antar kelas\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"kekuwatan ekonomi minangka ukuran kekancan\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Bayu wiwitane nduweni prasangka, nanging banjur mangerteni kahanan Nanda lan tumindak kanthi empati. Gagasan iki nyawiji kabeh kedadeyan ing pethikan.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-33\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 33,\n      \"topic\": \"Lelewaning basa\",\n      \"indicator_text\": \"Lelewaning basa\",\n      \"type\": \"PG\",\n      \"question\": \"Ukara “prasangka Bayu alon-alon luntur sawise krungu critane Nanda” nggunakake ungkapan “prasangka luntur” kanthi teges …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"prasangka diukur nganggo alat kanggo ndeleng warna\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ukara kasebut ora nduweni teges kias apa-apa\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Bayu tenan-tenan ngumbah tembok nganti warnane ilang\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"prasangka dadi saya kuwat amarga udan\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Prasangka digambarake kaya barang sing bisa ilang.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Tembung “luntur” ing kene ora nuduhake warna nyata, nanging owahing pamikiran utawa prasangka. Iki minangka panggunaan makna kias/metaforis.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-34\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 34,\n      \"topic\": \"Alur konflik cerkak\",\n      \"indicator_text\": \"Alur konflik cerkak\",\n      \"type\": \"PG\",\n      \"question\": \"Pethikan cerkak “Sepatu ing Teras”:\\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\\nKonflik utama wiwit owah nalika Bayu …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"nampa hadiah saka wali kelas\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ninggalake sepatu ing teras lan ora bali maneh\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"ora gelem nyiapake tugas sekolah\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Sepatu rusak nerangake keterlambatan Nanda.\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"ngeluh amarga Nanda ora nggawa sepatu anyar\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Pemahaman Bayu marang latar kahanan Nanda dadi titik balik konflik batin. Sadurunge, Bayu salah paham; informasi anyar nyebabake tumindak empati.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-35\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 35,\n      \"topic\": \"Makna gaya bahasa\",\n      \"indicator_text\": \"Makna gaya bahasa\",\n      \"type\": \"PG\",\n      \"question\": \"Pethikan cerkak “Sepatu ing Teras”:\\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\\nTeges ukara “Bayu ora nyritakake marang kanca liyane” ing konteks crita nuduhake …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Bayu ora gelem kekancan karo Nanda\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Bayu isin amarga sepatune dhewe rusak\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Bayu ora ngerti yen sepatu mau duweke Nanda\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Bayu pengin ndhelikake barang sing dudu duweke\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Nulungi kanthi tulus lan njaga martabat.\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Konteks sadurunge lan sawise ukara nuduhake yen Bayu ora ngumumake pitulungane supaya ora gawe Nanda isin. Iki nggambarake tulus lan njaga ajining dhiri wong liya.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-36\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 36,\n      \"topic\": \"Penggambaran tokoh\",\n      \"indicator_text\": \"Penggambaran tokoh\",\n      \"type\": \"PG\",\n      \"question\": \"Pethikan cerkak “Sepatu ing Teras”:\\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\\nWatak Bayu ing pungkasan crita digambarake kanthi teknik …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"biografis amarga crita mung nyritakake asal-usul kulawarga\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Watak katon saka tumindak lan dialog paraga.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"analitik amarga narator langsung nyebut Bayu minangka bocah paling becik\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"simbolis tanpa ana tumindak nyata\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"argumentatif amarga Bayu nyusun alasan kanggo menang debat\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Watak Bayu ora diterangake kanthi label langsung. Pamaca nyimpulake saka tumindak lan dialog, mula kalebu teknik dramatik/ora langsung.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_CERKAK\"\n      ],\n      \"source_names\": [\n        \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_CERKAK\",\n          \"title\": \"Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.\",\n          \"url\": \"https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-37\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 37,\n      \"topic\": \"Analisis unggah-ungguh miturut konteks\",\n      \"indicator_text\": \"Analisis unggah-ungguh miturut konteks\",\n      \"type\": \"PG\",\n      \"question\": \"Siswa arep matur marang simbah: “Aku wis mangan, Mbah. Panjenengan badhe dhahar?” Panilaian paling trep marang ukara kasebut yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"ukara kudu diowahi dadi ngoko kasar supaya luwih akrab\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Tuturan siswa kudu konsisten nganggo krama alus marang wong sepuh.\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"ukara kapindho salah amarga “panjenengan” mung kanggo kanca sebaya\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"ukara sampurna amarga ngoko lan krama kudu tansah dicampur\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"ukara kapisan wis krama alus amarga ana tembung “Mbah”\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Miturut hubungan penutur karo simbah, ragam krama luwih trep lan konsisten. Ukara kapisan nganggo “aku” lan “wis mangan” (ngoko), dene ukara kapindho krama; campuran iki becik dibenerake.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-38\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 38,\n      \"topic\": \"Identifikasi unggah-ungguh ing teks\",\n      \"indicator_text\": \"Identifikasi unggah-ungguh ing teks\",\n      \"type\": \"PG\",\n      \"question\": \"Ing sawijining pidato, panutur ngucapake “Kula ngaturaken panuwun dhumateng para rawuh ingkang sampun kersa rawuh.” Ciri sing paling nuduhake krama alus yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"ukara mung bisa diucapake marang kanca cedhak\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"ora ana sesulih lan ora ana tembung pangurmatan\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Tembung krama lan pakurmatan.\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"panganggone tembung ngoko kaya “aku” lan “wis”\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"kabeh tembung nduweni teges kasar\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Tuturan nggunakake ragam krama resmi lan tembung pakurmatan kanggo nyapa para rawuh. Konteks pidato resmi ndhukung panggunaan krama alus.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-39\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 39,\n      \"topic\": \"Analisis unggah-ungguh miturut konteks\",\n      \"indicator_text\": \"Analisis unggah-ungguh miturut konteks\",\n      \"type\": \"PG\",\n      \"question\": \"Nalika nyritakake tumindake kepala sekolah marang kanca, siswa kandha: “Pak Kepala sekolah mau wis rawuh lan banjur paring pitedah.” Analisis sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Ngoko alus.\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"kalebu ngoko lugu amarga kabeh tembung kudu ngoko\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"kalebu basa kasar amarga nyebut jabatan sekolah\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"ora bisa diklasifikasikake amarga guneman karo kanca\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"kalebu krama alus amarga tembung “wis” kalebu krama\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Nalika nyritakake wong sing diajeni, penutur bisa nggunakake ngoko alus: struktur dhasar ngoko kanggo kanca nanging nganggo tembung pakurmatan “rawuh” lan “paring” kanggo kepala sekolah.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    },\n    {\n      \"id\": \"BJ-HOTS-40\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Bahasa Jawa\",\n      \"indicator_id\": 40,\n      \"topic\": \"Ngowahi unggah-ungguh miturut konteks\",\n      \"indicator_text\": \"Ngowahi unggah-ungguh miturut konteks\",\n      \"type\": \"PG\",\n      \"question\": \"Ukara ngoko “Kowe wis maca layangku durung?” arep diowahi dadi krama alus kanggo takon marang guru. Ukara sing paling trep yaiku …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"Kowe sampun maos layangku durung?\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"Panjenengan wis maca layangku durung?\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"Kula sampun maos serat panjenengan dereng?\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"Panjenengan sampun maos serat kula dereng?\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"Aku wis maca layangmu durung?\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"“Panjenengan” ngajeni mitra tutur, “sampun” lan “dereng” krama, dene “maos” minangka tembung pakurmatan kanggo tumindake wong sing diajeni. “Kula” dadi sesulih kanggo awake dhewe.\",\n      \"cognitive_level\": \"L3\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"BJ_BRIN\",\n        \"BJ_PERBUP\",\n        \"BJ_UNY\"\n      ],\n      \"source_names\": [\n        \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n        \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n        \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"BJ_BRIN\",\n          \"title\": \"Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.\",\n          \"url\": \"https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1\"\n        },\n        {\n          \"id\": \"BJ_PERBUP\",\n          \"title\": \"Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.\",\n          \"url\": \"https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf\"\n        },\n        {\n          \"id\": \"BJ_UNY\",\n          \"title\": \"Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.\",\n          \"url\": \"https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf\"\n        }\n      ]\n    }\n  ]\n}"
+{
+  "package": "HOTS",
+  "subject": "Bahasa Jawa",
+  "question_count": 40,
+  "questions": [
+    {
+      "id": "BJ-HOTS-01",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 1,
+      "topic": "Nyimpulake tabel unggah-ungguh basa",
+      "indicator_text": "Nyimpulake tabel unggah-ungguh basa",
+      "type": "PG",
+      "question": "Perhatikan potongan tuturan berikut.\n(1) Dimas marang kancane: “Aku arep mulih dhisik.”\n(2) Dimas marang guru: “Kula badhe kesah rumiyin, Pak.”\n(3) Dimas marang kancane bab gurune: “Pak Guru mau wis rawuh.”\n(4) Pranatacara marang tamu: “Para rawuh ingkang kinurmatan, sumangga lenggah.”\nSimpulan klasifikasi sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2) lan (3) padha krama alus amarga nyebut guru"
+        },
+        {
+          "id": "B",
+          "text": "(1) krama lugu, (2) krama alus, (3) ngoko lugu, (4) ngoko alus"
+        },
+        {
+          "id": "C",
+          "text": "kabeh ukara kalebu krama amarga digunakake ing lingkungan sekolah"
+        },
+        {
+          "id": "D",
+          "text": "(1) ngoko alus, (2) ngoko lugu, (3) krama alus, (4) krama lugu"
+        },
+        {
+          "id": "E",
+          "text": "(1) ngoko lugu, (2) krama lugu, (3) ngoko alus, (4) krama alus."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Tuturan (1) nganggo kosakata ngoko marang kanca; (2) krama kanggo guru; (3) dhasar ngoko nanging nganggo tembung pakurmatan “rawuh”; (4) krama alus kanggo para tamu. Klasifikasi kudu ndeleng kosakata lan hubungan penutur–mitra tutur.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-02",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 2,
+      "topic": "Evaluasi panggunaan unggah-ungguh",
+      "indicator_text": "Evaluasi panggunaan unggah-ungguh",
+      "type": "PG",
+      "question": "Ing dialog, siswa kandha marang gurune: “Kula sampun ngrampungake tugas, Pak. Panjenengan saged priksa?” Guru banjur mangsuli kanthi santai. Evaluasi sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuturan nyampur ragam; tembung “ngrampungake” isih ngoko lan kudu diganti krama."
+        },
+        {
+          "id": "B",
+          "text": "ukara wis mesthi salah amarga siswa ora kena nggunakake krama marang guru"
+        },
+        {
+          "id": "C",
+          "text": "ukara ora perlu dievaluasi amarga maksud tuturan luwih penting tinimbang unggah-ungguh"
+        },
+        {
+          "id": "D",
+          "text": "ukara kudu diowahi dadi ngoko lugu supaya luwih cekak"
+        },
+        {
+          "id": "E",
+          "text": "ukara kudu nganggo krama inggil kanggo nyebut tumindake siswa dhewe"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Evaluasi unggah-ungguh ora mung ngenali siji tembung. Ing ukara iki, “ngrampungake” isih wangun ngoko lan bisa diganti “ngrampungaken” supaya luwih selaras karo ragam krama. Tembung “saged” lan “priksa” wis nuduhake pilihan krama/pakurmatan.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-03",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 3,
+      "topic": "Undha-usuk basa",
+      "indicator_text": "Undha-usuk basa",
+      "type": "PG",
+      "question": "Ing sawijining cerkak, paraga enom nggunakake pilihan tembung beda nalika ngomong marang kanca cedhak, guru, lan wong tuwa. Konsep basa sing nerangake owah-owahan ragam tutur miturut hubungan sosial kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "lema, yaiku tembung dhasar tanpa imbuhan"
+        },
+        {
+          "id": "B",
+          "text": "purwakanthi, yaiku runtuting swara ing tembang"
+        },
+        {
+          "id": "C",
+          "text": "paragraf, yaiku kumpulan ukara sing ngrembug siji gagasan"
+        },
+        {
+          "id": "D",
+          "text": "Tataran basa dipilih miturut mitra tutur lan kahanan."
+        },
+        {
+          "id": "E",
+          "text": "paribasan, yaiku unen-unen ajeg kang nduweni teges tartamtu"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Undha-usuk basa gegayutan karo tataran ragam basa sing dipilih miturut hubungan penutur, mitra tutur, wong sing dirembug, lan kahanan.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-04",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 4,
+      "topic": "Identifikasi jinis unggah-ungguh",
+      "indicator_text": "Identifikasi jinis unggah-ungguh",
+      "type": "PG",
+      "question": "Pranatacara miwiti acara kanthi ukara “Para rawuh ingkang kinurmatan, kula aturi lenggah rumiyin.” Yen ditimbang saka pilihan kosakata lan kahanan resmi, ragam sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "krama lugu amarga ora ana tembung pakurmatan"
+        },
+        {
+          "id": "B",
+          "text": "ngoko lugu amarga pranatacara lagi menehi prentah"
+        },
+        {
+          "id": "C",
+          "text": "Krama alus."
+        },
+        {
+          "id": "D",
+          "text": "basa kasar amarga ukara kasebut ngajak tamu lenggah"
+        },
+        {
+          "id": "E",
+          "text": "ngoko alus amarga ana tembung “kula”"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ungkapan resmi lan tembung pakurmatan marang tamu nuduhake krama alus. Jenis ragam ora ditemtokake mung saka posisi wong sing ngomong, nanging saka pilihan tembung lan konteks.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-05",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 5,
+      "topic": "Nglengkapi ukara rumpang",
+      "indicator_text": "Nglengkapi ukara rumpang",
+      "type": "PG",
+      "question": "Siswa arep matur marang kepala sekolah: “…… sampun nampi layang saking panitia, Bu?” Tembung sesulih lan tembung kriya sing paling trep kanggo ngajeni mitra tutur yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aku — nampi"
+        },
+        {
+          "id": "B",
+          "text": "Panjenengan — nampi."
+        },
+        {
+          "id": "C",
+          "text": "Kula — nampi"
+        },
+        {
+          "id": "D",
+          "text": "Kowe — nampa"
+        },
+        {
+          "id": "E",
+          "text": "Dheweke — nampa"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“Panjenengan” minangka sesulih pakurmatan kanggo wong sing diajeni, dene “nampi” kalebu kosakata krama/krama inggil kanggo tumindake mitra tutur. “Kula” digunakake kanggo awake dhewe.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-06",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 6,
+      "topic": "Evaluasi konsistensi ragam",
+      "indicator_text": "Evaluasi konsistensi ragam",
+      "type": "PG",
+      "question": "Ing layang resmi, ukara “Kula badhe sowan, nanging aku durung ngerti wekdalipun” nyampur pilihan krama lan ngoko. Revisi sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aku badhe sowan, nanging kowe durung mangertos."
+        },
+        {
+          "id": "B",
+          "text": "Panjenengan arep teka, nanging dheweke ora ngerti."
+        },
+        {
+          "id": "C",
+          "text": "Aku arep sowan, nanging kula dereng ngerti wekdalipun."
+        },
+        {
+          "id": "D",
+          "text": "Kula badhe sowan; kula dereng mangertos wekdalipun."
+        },
+        {
+          "id": "E",
+          "text": "Kowe badhe rawuh, nanging aku durung ngerti waktune."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Konsistensi ragam mbutuhake sesulih, tembung kriya, lan tembung katrangan selaras. Revisi A njaga krama kanthi konsisten lan nggunakake “kula” kanggo awake dhewe.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-07",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 7,
+      "topic": "Nyimpulake panggunaan unggah-ungguh",
+      "indicator_text": "Nyimpulake panggunaan unggah-ungguh",
+      "type": "PG",
+      "question": "Sawijining siswa nganggo ngoko marang kanca, krama marang guru, lan tembung pakurmatan nalika nyritakake tumindake guru marang kanca. Dudutan paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "saben ukara kudu nganggo krama alus supaya ora salah"
+        },
+        {
+          "id": "B",
+          "text": "unggah-ungguh mung gumantung umur, ora ana gegayutane karo konteks"
+        },
+        {
+          "id": "C",
+          "text": "Pilih ragam miturut mitra tutur, wong sing dirembug, lan kahanan."
+        },
+        {
+          "id": "D",
+          "text": "krama mung digunakake nalika upacara adat"
+        },
+        {
+          "id": "E",
+          "text": "ngoko tansah nuduhake ora ngajeni, sanajan marang kanca akrab"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Unggah-ungguh gumantung hubungan sosial lan kahanan. Ora kabeh kahanan mbutuhake krama alus; sing penting pilihan ragam trep lan ngajeni mitra tutur.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-08",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 8,
+      "topic": "Identifikasi panggunaan basa",
+      "indicator_text": "Identifikasi panggunaan basa",
+      "type": "PG",
+      "question": "Ing pacelathon, Rini kandha marang kancane: “Bu Guru mau sampun rawuh, nanging aku durung masrahake tugas.” Analisis paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Campuran ngoko-krama; selaraskan ragam miturut konteks."
+        },
+        {
+          "id": "B",
+          "text": "ukara wis trep amarga saben tembung bisa dipilih dhewe tanpa konsistensi"
+        },
+        {
+          "id": "C",
+          "text": "ukara kabeh ngoko lugu amarga ana tembung “aku”"
+        },
+        {
+          "id": "D",
+          "text": "ukara kabeh krama alus amarga ana tembung “sampun”"
+        },
+        {
+          "id": "E",
+          "text": "ukara kalebu krama lugu amarga nganggo tembung “rawuh”"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tembung “sampun” lan “rawuh” nuduhake krama/pakurmatan, dene “aku” lan “masrahake” nuduhake ngoko. Yen konteks mbutuhake ragam sing konsisten, campuran kasebut kudu didandani.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-09",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 9,
+      "topic": "Identifikasi ragam saka dialog",
+      "indicator_text": "Identifikasi ragam saka dialog",
+      "type": "PG",
+      "question": "Siswa matur marang bapak guru: “Pak, menawi panjenengan kersa, kula badhe nyuwun pirsa babagan tugas.” Guru mangsuli: “Ya, tak terangake.” Analisis sing bener yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "siswa nggunakake basa kasar amarga nyuwun pirsa"
+        },
+        {
+          "id": "B",
+          "text": "siswa nggunakake ngoko lugu, guru nggunakake krama alus"
+        },
+        {
+          "id": "C",
+          "text": "kalorone nggunakake ragam sing padha amarga padha mangsuli pitakon"
+        },
+        {
+          "id": "D",
+          "text": "kalorone nggunakake krama alus amarga ana tembung “Pak”"
+        },
+        {
+          "id": "E",
+          "text": "Siswa nganggo krama alus; guru bisa nganggo ngoko marang siswa."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ragam tutur bisa beda ing siji dialog amarga arah hubungan sosial beda. Siswa marang guru lumrah nggunakake krama alus, dene guru marang siswa bisa nggunakake ngoko miturut konteks sekolah.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-10",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 10,
+      "topic": "Nglengkapi ukara unggah-ungguh",
+      "indicator_text": "Nglengkapi ukara unggah-ungguh",
+      "type": "PG",
+      "question": "Kanca nyritakake marang kancane yen ibu guru wis rawuh. Ukara ngoko alus sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kula sampun rawuh, Bu Guru."
+        },
+        {
+          "id": "B",
+          "text": "Ibu Guru mau wis rawuh."
+        },
+        {
+          "id": "C",
+          "text": "Ibu Guru mau sampun rawuh."
+        },
+        {
+          "id": "D",
+          "text": "Ibu Guru mau wis teka."
+        },
+        {
+          "id": "E",
+          "text": "Panjenengan mau wis teka."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ukara kasebut ngoko alus: “mau” lan “wis” dadi basa dhasar ngoko, dene “rawuh” minangka tembung pakurmatan kanggo guru.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-11",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 11,
+      "topic": "Unsur intrinsik cerkak",
+      "indicator_text": "Unsur intrinsik cerkak",
+      "type": "PG",
+      "question": "Wacanen pethikan cerkak iki.\n“Swara Payung ing Pojok”\nSaben sore, nalika udan wiwit tumurun, Sari tansah ngenteni ibune ing teras perpustakaan. Dina iku dheweke nemokake payung ireng sing ditinggal ing kursi. Ing gagange ana kertas cilik: ‘Kanggo sapa wae sing luwih butuh.’ Sari banjur weruh Pak Wiryo, penjaga sekolah, mlaku alon-alon tanpa payung nggawa tumpukan buku. Dheweke kelingan yen wingi Pak Wiryo nulungi dheweke nalika sepedhane rusak. Sari kepengin nggawa payung iku mulih, nanging pungkasane dheweke nyedhaki Pak Wiryo lan nyilihake payung.\nEsuke, payung mau bali ing kursi kanthi kertas anyar: ‘Kabecikan ora ilang nalika diwenehake.’ Sari mesem. Dheweke ngerti yen sing nggawe sore mau anget dudu payung, nanging tumindak cilik sing ditindakake kanthi tulus.”\nUnsur intrinsik sing paling cetha dadi panggerak kedadeyan yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "latar geografis kutha gedhe sing dadi pusat perdagangan"
+        },
+        {
+          "id": "B",
+          "text": "Konflik batin Sari antarane kepengin lan kudu nulungi wong liya."
+        },
+        {
+          "id": "C",
+          "text": "amanat babagan persaingan antarperpustakaan"
+        },
+        {
+          "id": "D",
+          "text": "riwayat kulawarga Pak Wiryo sadurunge dadi penjaga sekolah"
+        },
+        {
+          "id": "E",
+          "text": "sudut pandang wong katelu serba ngerti sing nerangake kabeh pikiran paraga"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Konflik batin Sari ndadekake crita maju: dheweke kudu milih kepentingan pribadi utawa tumindak tulus marang wong liya. Unsur intrinsik liyane ana, nanging konflik kasebut dadi penggerak utama.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-12",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 12,
+      "topic": "Tujuan langkah persiapan nulis cerkak",
+      "indicator_text": "Tujuan langkah persiapan nulis cerkak",
+      "type": "PG",
+      "question": "Sawise maca cerkak kasebut, siswa arep nulis crita anyar kanthi tema kepedulian. Sadurunge nyusun paragraf, dheweke nggawe dhaptar paraga, latar, konflik, lan pungkasan. Tujuan utama langkah iki yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Njaga alur gagasan lan konsistensi crita."
+        },
+        {
+          "id": "B",
+          "text": "ngganti proses revisi amarga rancangan awal mesthi sampurna"
+        },
+        {
+          "id": "C",
+          "text": "milih kosakata angel supaya crita katon sastra"
+        },
+        {
+          "id": "D",
+          "text": "ndadekake crita mesthi dawa lan akeh paraga"
+        },
+        {
+          "id": "E",
+          "text": "mesthekake kabeh cerkak nduweni alur maju"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Persiapan nulis mbantu panulis nemtokake unsur lan arah crita supaya konflik, tumindak paraga, lan pungkasan saling nyambung. Rancangan ora ngilangi kabutuhan revisi.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-13",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 13,
+      "topic": "Isi cerkak",
+      "indicator_text": "Isi cerkak",
+      "type": "PG",
+      "question": "Saka cerkak “Swara Payung ing Pojok”, sebab Sari pungkasane nyilihake payung marang Pak Wiryo yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "dheweke pengin oleh hadiah saka penjaga sekolah"
+        },
+        {
+          "id": "B",
+          "text": "dheweke wedi yen payung bakal dijupuk wong liya"
+        },
+        {
+          "id": "C",
+          "text": "dheweke didhawuhi ibune supaya nyilihake barang"
+        },
+        {
+          "id": "D",
+          "text": "dheweke ora duwe payung dhewe ing omah"
+        },
+        {
+          "id": "E",
+          "text": "Tulus nulungi amarga eling pitulungan."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Teks nyebut Sari kelingan Pak Wiryo nate nulungi nalika sepedhane rusak. Kenangan kasebut mengaruhi keputusane kanggo nuduhake pitulungan kanthi tulus.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-14",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 14,
+      "topic": "Watak paraga",
+      "indicator_text": "Watak paraga",
+      "type": "PG",
+      "question": "Tumindak Sari sing milih nyilihake payung sanajan bisa digunakake dhewe nuduhake watak …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ora tanggung jawab marang barang sing ditemokake"
+        },
+        {
+          "id": "B",
+          "text": "grusa-grusu lan ora mikir akibat"
+        },
+        {
+          "id": "C",
+          "text": "eman marang barang lan ora gelem nuduhake"
+        },
+        {
+          "id": "D",
+          "text": "Peduli lan duwe rasa matur nuwun."
+        },
+        {
+          "id": "E",
+          "text": "seneng dipuji ing ngarepe wong akeh"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Watak paraga disimpulake saka tumindak lan motivasi. Sari nuduhake kepedulian lan eling marang pitulungan sing nate ditampa.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-15",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 15,
+      "topic": "Amanat cerkak",
+      "indicator_text": "Amanat cerkak",
+      "type": "PG",
+      "question": "Amanat sing paling jero saka cerkak kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "pitulungan mung perlu diwenehake marang wong sing nate nulungi"
+        },
+        {
+          "id": "B",
+          "text": "barang sing ditemokake kudu tansah digawa mulih"
+        },
+        {
+          "id": "C",
+          "text": "Kabecikan diwiwiti saka tumindak cilik tanpa pamrih."
+        },
+        {
+          "id": "D",
+          "text": "kabecikan kudu diumumake supaya wong liya melu"
+        },
+        {
+          "id": "E",
+          "text": "payung luwih penting tinimbang hubungan sosial"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pungkasan crita nandheske yen kabecikan ora ilang nalika diwenehake. Amanat luwih jembar tinimbang tumindak nyilihake payung: tulus lan peduli marang wong liya.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-16",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 16,
+      "topic": "Lelewaning basa",
+      "indicator_text": "Lelewaning basa",
+      "type": "PG",
+      "question": "Ukara tambahan ing pungkasan cerkak yaiku “Angin wengi bisik-bisik ing pucuk jendhela.” Gaya basa sing paling cedhak yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "litotes, amarga ngasorake awake dhewe kanthi sengaja"
+        },
+        {
+          "id": "B",
+          "text": "ironi, amarga maksude kosok baline saka tembung sing diucapake"
+        },
+        {
+          "id": "C",
+          "text": "Personifikasi: angin dianggep bisa tumindak kaya manungsa."
+        },
+        {
+          "id": "D",
+          "text": "perbandingan langsung nganggo tembung kaya utawa lir"
+        },
+        {
+          "id": "E",
+          "text": "hiperbola, amarga nggedhekake sawijining kedadeyan kanthi banget"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Angin ora bisa bisik-bisik kanthi harfiah. Tumindak manungsa diwenehake marang unsur alam, mula kalebu personifikasi.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-17",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 17,
+      "topic": "Latar lan swasana cerkak",
+      "indicator_text": "Latar lan swasana cerkak",
+      "type": "PG",
+      "question": "Gabungan ukara babagan udan, teras perpustakaan, lan Sari ngenteni ibune mbangun latar lan swasana …",
+      "options": [
+        {
+          "id": "A",
+          "text": "esuk ing pasar kanthi swasana rame lan kebak persaingan"
+        },
+        {
+          "id": "B",
+          "text": "Sore ing teras perpustakaan, suasana melankolis."
+        },
+        {
+          "id": "C",
+          "text": "bengi ing alas kanthi swasana medeni"
+        },
+        {
+          "id": "D",
+          "text": "awan ing lapangan kanthi swasana kompetitif"
+        },
+        {
+          "id": "E",
+          "text": "wayah tengah wengi ing omah kanthi swasana bungah banget"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Latar wektu yaiku sore, papan yaiku teras perpustakaan, dene swasana dibangun kanthi udan lan tumindak ngenteni sing tenang. Papan lan swasana minangka unsur sing beda.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-18",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 18,
+      "topic": "Tema cerkak",
+      "indicator_text": "Tema cerkak",
+      "type": "PG",
+      "question": "Yen judhul lan pungkasan cerkak digandhengake, tema sing paling jumbuh yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kepedulian lan ketulusan ing urip saben dina."
+        },
+        {
+          "id": "B",
+          "text": "konflik antarane penjaga sekolah lan guru"
+        },
+        {
+          "id": "C",
+          "text": "pentinge nduweni barang anyar nalika udan"
+        },
+        {
+          "id": "D",
+          "text": "kompetisi siswa kanggo dadi juara perpustakaan"
+        },
+        {
+          "id": "E",
+          "text": "kehilangan barang lan upaya nggoleki pemilik"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kedadeyan payung dadi sarana kanggo nyritakake kepedulian lan ketulusan. Tema ora mung nyebut barang sing dadi objek, nanging gagasan umum sing ngiket kedadeyan.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-19",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 19,
+      "topic": "Ciri khas cerkak",
+      "indicator_text": "Ciri khas cerkak",
+      "type": "PG",
+      "question": "Cerkak kasebut mung nyorot siji kedadeyan utama ing wektu cekak lan paraga winates. Ciri sing paling cocog karo crita cekak yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "naskah panggung sing kabeh isine dialog tanpa narasi"
+        },
+        {
+          "id": "B",
+          "text": "cerita dawa kanthi pirang-pirang konflik utama lan cabang paraga"
+        },
+        {
+          "id": "C",
+          "text": "puisi tradisional sing kaiket guru lagu lan guru wilangan"
+        },
+        {
+          "id": "D",
+          "text": "laporan faktual sing kudu nganggo data statistik"
+        },
+        {
+          "id": "E",
+          "text": "Prosa cekak sing fokus marang kedadeyan lan konflik utama."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Cerkak minangka prosa naratif cekak kanthi fokus marang kedadeyan utawa konflik utama. Cerkak bisa ngemot dialog, nanging ora padha karo naskah drama.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-20",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 20,
+      "topic": "Ciri khas cerkak",
+      "indicator_text": "Ciri khas cerkak",
+      "type": "PG",
+      "question": "Panulis nambahake lima konflik anyar sing ora nyambung karo masalah payung nganti crita dadi dawa lan buyar. Revisi sing paling cocog karo ciri cerkak yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ngganti kabeh narasi dadi dialog"
+        },
+        {
+          "id": "B",
+          "text": "mbusak konflik utama supaya kabeh kedadeyan bisa dilebokake"
+        },
+        {
+          "id": "C",
+          "text": "nambah deskripsi saben barang tanpa fungsi marang crita"
+        },
+        {
+          "id": "D",
+          "text": "Ngencengi konflik utama lan nyuda kedadeyan sisihan."
+        },
+        {
+          "id": "E",
+          "text": "nambah paraga luwih akeh supaya crita padha karo novel"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cerkak mbutuhake fokus. Revisi sing apik njaga saben adegan supaya nduweni fungsi tumrap konflik utawa tema, ora mung nambah rincian tanpa peran.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-21",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 21,
+      "topic": "Jenis pagelaran tradisional",
+      "indicator_text": "Jenis pagelaran tradisional",
+      "type": "PG",
+      "question": "Ing sawijining pagelaran Jawa Timur, paraga nindakake lakon kanthi dialog, ana kidungan lan guyonan sing gegayutan karo urip saben dina. Jenis pagelaran sing paling cocog karo ciri kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "wayang wong"
+        },
+        {
+          "id": "B",
+          "text": "reog Ponorogo"
+        },
+        {
+          "id": "C",
+          "text": "kentrung"
+        },
+        {
+          "id": "D",
+          "text": "Ludruk."
+        },
+        {
+          "id": "E",
+          "text": "wayang kulit"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ludruk dikenal minangka pagelaran tradisional Jawa Timur kanthi lakon lan dialog, asring diselingi kidungan lan unsur humor. Ciri utama kudu dideleng saka pola pagelarane, ora mung saka asal daerah.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-22",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 22,
+      "topic": "Unsur intrinsik drama",
+      "indicator_text": "Unsur intrinsik drama",
+      "type": "PG",
+      "question": "Gatekna dialog: “Sinta: ‘Kowe wis janji bakal mbalekake buku iki.’ Raka: ‘Aku durung bisa, amarga buku iku takenggo kanggo sinau adhiku.’ Sinta: ‘Aku ngerti, nanging perpustakaan uga ngenteni.’” Unsur intrinsik sing paling nyata katon yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "amanat supaya kabeh janji bisa dilalekake"
+        },
+        {
+          "id": "B",
+          "text": "Konflik antarane aturan perpustakaan lan kabutuhan kulawarga."
+        },
+        {
+          "id": "C",
+          "text": "watak paraga sing mesthi ala tanpa bukti luwih lanjut"
+        },
+        {
+          "id": "D",
+          "text": "latar wektu awan ing kelas"
+        },
+        {
+          "id": "E",
+          "text": "tema utama babagan peperangan kerajaan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dialog nuduhake benturan kepentingan antarane kewajiban mbalekake buku lan kabutuhan adhine Raka. Konflik dadi unsur sing paling dominan, dene watak kudu disimpulake kanthi bukti tambahan.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-23",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 23,
+      "topic": "Urutan cerita pagelaran ketoprak",
+      "indicator_text": "Urutan cerita pagelaran ketoprak",
+      "type": "PG",
+      "question": "Kelompok ketoprak arep nyusun lakon sejarah. Kedadeyan sing kasedhiya: (1) tokoh utama nampa kabar ancaman; (2) konflik saya mundhak; (3) tokoh utama ngenalake latar lan tujuane; (4) masalah rampung sawise rembugan lan tumindak. Urutan alur sing paling logis yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3)–(1)–(2)–(4)."
+        },
+        {
+          "id": "B",
+          "text": "(1)–(4)–(3)–(2)"
+        },
+        {
+          "id": "C",
+          "text": "(4)–(2)–(1)–(3)"
+        },
+        {
+          "id": "D",
+          "text": "(3)–(2)–(4)–(1)"
+        },
+        {
+          "id": "E",
+          "text": "(2)–(3)–(4)–(1)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Alur sing runtut diwiwiti saka orientasi ngenalake paraga lan kahanan, banjur pemicu konflik, komplikasi, lan pungkasane resolusi. Urutan iki njaga sebab-akibat.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-24",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 24,
+      "topic": "Jenis konflik drama",
+      "indicator_text": "Jenis konflik drama",
+      "type": "PG",
+      "question": "Ing drama, sawijining tokoh pengin jujur marang kulawarga, nanging wedi yen kejujuran kasebut bakal nglarani ibune. Ora ana tokoh liya sing ngalangi kanthi langsung. Jinis konflik sing paling dominan yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "konflik antarparaga amarga rebutan jabatan"
+        },
+        {
+          "id": "B",
+          "text": "konflik sosial antarane rong kelompok warga"
+        },
+        {
+          "id": "C",
+          "text": "Konflik internal."
+        },
+        {
+          "id": "D",
+          "text": "konflik alam amarga bencana"
+        },
+        {
+          "id": "E",
+          "text": "konflik antarane manungsa lan teknologi"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Konflik dumadi ing njero pikiran tokoh, yaiku antarane nilai jujur lan rasa wedi marang akibat. Mula kalebu konflik internal/batin.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-25",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 25,
+      "topic": "Jinis pagelaran tradisional",
+      "indicator_text": "Jinis pagelaran tradisional",
+      "type": "PG",
+      "question": "Pagelaran nggunakake tokoh manungsa sing nindakake lakon saka wiracarita utawa crita tradisional kanthi gerak, busana, lan tata tari sing disusun. Jenis pagelaran sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ludruk"
+        },
+        {
+          "id": "B",
+          "text": "kentrung"
+        },
+        {
+          "id": "C",
+          "text": "wayang kulit"
+        },
+        {
+          "id": "D",
+          "text": "reog"
+        },
+        {
+          "id": "E",
+          "text": "Wayang wong."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Wayang wong nampilake paraga manungsa sing meragakake lakon wayang liwat gerak, busana, dialog utawa tembang. Iki beda saka wayang kulit sing nggunakake boneka kulit.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-26",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 26,
+      "topic": "Unsur intrinsik drama sing menonjol",
+      "indicator_text": "Unsur intrinsik drama sing menonjol",
+      "type": "PG",
+      "question": "Ing sawijining adegan, lampu saya redup, swara gamelan saya alon, lan paraga utama meneng suwe sadurunge mbukak layang. Unsur intrinsik sing paling ditonjolake liwat rincian kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "riwayat kulawarga paraga sadurunge crita"
+        },
+        {
+          "id": "B",
+          "text": "amanat sing wis diterangake langsung dening narator"
+        },
+        {
+          "id": "C",
+          "text": "Swasana lan ketegangan adegan."
+        },
+        {
+          "id": "D",
+          "text": "judul naskah drama"
+        },
+        {
+          "id": "E",
+          "text": "latar sosial ekonomi kabeh warga desa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tata cahya, swara, lan jeda tumindak mbangun atmosfer adegan. Iki utamane nguatake swasana, sanajan bisa uga ndhukung konflik lan watak.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-27",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 27,
+      "topic": "Watak tokoh saka dialog",
+      "indicator_text": "Watak tokoh saka dialog",
+      "type": "PG",
+      "question": "Dialog: “Aku ora bakal ngakoni yen aku salah. Yen kabeh ora manut, luwih becik rapat iki tak bubarake.” Watak tokoh sing paling bisa disimpulake saka tuturan kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Otoriter lan ora gelem nampa kritik."
+        },
+        {
+          "id": "B",
+          "text": "andhap asor lan seneng ngrungokake"
+        },
+        {
+          "id": "C",
+          "text": "andhap asor nanging tegas marang awake dhewe"
+        },
+        {
+          "id": "D",
+          "text": "jujur lan gelem tanggung jawab"
+        },
+        {
+          "id": "E",
+          "text": "welas asih lan tansah ngalah"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Watak disimpulake saka pilihan tembung lan tumindak. Ancaman mbubarake rapat lan nolak ngakoni salah nuduhake sikap dominatif lan ora mbukak marang kritik.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-28",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 28,
+      "topic": "Jenis alur drama",
+      "indicator_text": "Jenis alur drama",
+      "type": "PG",
+      "question": "Crita diwiwiti saka tokoh sing wis kelangan kapercayan kanca. Ing tengah crita, pamirsa banjur ngerti kedadeyan ing mangsa kepungkur sing nyebabake kahanan kasebut. Pungkasan crita bali menyang wektu saiki kanggo ngrampungake konflik. Jenis alur kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "alur maju murni amarga kabeh kedadeyan miturut wektu"
+        },
+        {
+          "id": "B",
+          "text": "alur paralel sing ora tau nyawiji"
+        },
+        {
+          "id": "C",
+          "text": "alur melingkar tanpa owah-owahan wektu"
+        },
+        {
+          "id": "D",
+          "text": "alur mundur murni amarga crita mung nyritakake kedadeyan lawas"
+        },
+        {
+          "id": "E",
+          "text": "Alur campuran: maju lan mundur."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Crita diwiwiti ing wektu saiki, mundur kanggo nerangake sebab, banjur bali menyang wektu saiki. Pola kasebut kalebu alur campuran.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-29",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 29,
+      "topic": "Istilah bagian naskah drama",
+      "indicator_text": "Istilah bagian naskah drama",
+      "type": "PG",
+      "question": "Ing naskah drama, ana ukara ing kurung: “(Rina mlaku alon menyang jendhela, banjur ndeleng dalan tanpa ngomong.)” Ukara kasebut nduweni fungsi …",
+      "options": [
+        {
+          "id": "A",
+          "text": "prolog amarga ngenalake tema sadurunge adegan"
+        },
+        {
+          "id": "B",
+          "text": "amanat amarga nerangake piwulang kanthi langsung"
+        },
+        {
+          "id": "C",
+          "text": "epilog amarga nyimpulake kabeh crita"
+        },
+        {
+          "id": "D",
+          "text": "Kramagung."
+        },
+        {
+          "id": "E",
+          "text": "dialog amarga diucapake langsung dening paraga"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pituduh tumindak ing kurung nerangake gerak utawa ekspresi sing ora diucapake minangka dialog. Ing naskah drama istilah iki dikenal minangka kramagung/petunjuk laku.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-30",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 30,
+      "topic": "Pihak sing tanggung jawab ing pementasan",
+      "indicator_text": "Pihak sing tanggung jawab ing pementasan",
+      "type": "PG",
+      "question": "Sajrone latihan ketoprak, ana masalah amarga adegan ora runtut lan aktor duwe interpretasi beda. Wong sing tanggung jawab nyawijikake penafsiran lakon, blocking, lan arahan akting yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "bendahara"
+        },
+        {
+          "id": "B",
+          "text": "Sutradara."
+        },
+        {
+          "id": "C",
+          "text": "juru lampu"
+        },
+        {
+          "id": "D",
+          "text": "penata busana"
+        },
+        {
+          "id": "E",
+          "text": "penonton"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sutradara nyawijikake tafsir lakon lan ngarahake akting, blocking, lan ritme pementasan. Kru teknis duwe tanggung jawab khusus nanging ora ngganti fungsi sutradara.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_DRAMA"
+      ],
+      "source_names": [
+        "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_DRAMA",
+          "title": "Badan Bahasa Kemendikdasmen, tulisan struktur naskah drama; dan Ayu Sutarto, “Reog dan Ludruk: Dua Pusaka Budaya dari Jawa Timur yang Masih Bertahan”.",
+          "url": "https://ojs.badanbahasa.kemdikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-31",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 31,
+      "topic": "Alur cerkak",
+      "indicator_text": "Alur cerkak",
+      "type": "PG",
+      "question": "Pethikan cerkak “Sepatu ing Teras”:\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\nUrutan kedadeyan sing nuduhake alur maju ing pethikan kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nanda ngajak kerja bareng → Bayu nemokake sepatu → Bayu ngerti crita biyen → sepatu ilang"
+        },
+        {
+          "id": "B",
+          "text": "Bayu nulungi Nanda → sepatu ditemokake mengko → Nanda dadi wali kelas"
+        },
+        {
+          "id": "C",
+          "text": "Bayu nemokake sepatu → ngerti kahanan → mbiyantu Nanda → diajak kerja bareng."
+        },
+        {
+          "id": "D",
+          "text": "Bayu ndeleng sepatu → langsung nyalahake Nanda → guru teka → crita bali menyang jaman biyen"
+        },
+        {
+          "id": "E",
+          "text": "Bayu nyritakake masa cilik → Nanda pindhah sekolah → sepatu teka → konflik rampung"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kedadeyan dicritakake runtut miturut wektu saka nemokake barang nganti akibat sosial. Ora ana lompatan wektu gedhe sing ngganti urutan dhasar, mula alure maju.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-32",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 32,
+      "topic": "Tema cerkak",
+      "indicator_text": "Tema cerkak",
+      "type": "PG",
+      "question": "Pethikan cerkak “Sepatu ing Teras”:\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\nTema sing paling trep kanggo pethikan kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Empati bisa ngowahi prasangka."
+        },
+        {
+          "id": "B",
+          "text": "pentinge nglumpukake barang ilang kanggo awake dhewe"
+        },
+        {
+          "id": "C",
+          "text": "perjuangan menang lomba kanthi cara apa wae"
+        },
+        {
+          "id": "D",
+          "text": "kompetisi olahraga antar kelas"
+        },
+        {
+          "id": "E",
+          "text": "kekuwatan ekonomi minangka ukuran kekancan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bayu wiwitane nduweni prasangka, nanging banjur mangerteni kahanan Nanda lan tumindak kanthi empati. Gagasan iki nyawiji kabeh kedadeyan ing pethikan.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-33",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 33,
+      "topic": "Lelewaning basa",
+      "indicator_text": "Lelewaning basa",
+      "type": "PG",
+      "question": "Ukara “prasangka Bayu alon-alon luntur sawise krungu critane Nanda” nggunakake ungkapan “prasangka luntur” kanthi teges …",
+      "options": [
+        {
+          "id": "A",
+          "text": "prasangka diukur nganggo alat kanggo ndeleng warna"
+        },
+        {
+          "id": "B",
+          "text": "ukara kasebut ora nduweni teges kias apa-apa"
+        },
+        {
+          "id": "C",
+          "text": "Bayu tenan-tenan ngumbah tembok nganti warnane ilang"
+        },
+        {
+          "id": "D",
+          "text": "prasangka dadi saya kuwat amarga udan"
+        },
+        {
+          "id": "E",
+          "text": "Prasangka digambarake kaya barang sing bisa ilang."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Tembung “luntur” ing kene ora nuduhake warna nyata, nanging owahing pamikiran utawa prasangka. Iki minangka panggunaan makna kias/metaforis.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-34",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 34,
+      "topic": "Alur konflik cerkak",
+      "indicator_text": "Alur konflik cerkak",
+      "type": "PG",
+      "question": "Pethikan cerkak “Sepatu ing Teras”:\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\nKonflik utama wiwit owah nalika Bayu …",
+      "options": [
+        {
+          "id": "A",
+          "text": "nampa hadiah saka wali kelas"
+        },
+        {
+          "id": "B",
+          "text": "ninggalake sepatu ing teras lan ora bali maneh"
+        },
+        {
+          "id": "C",
+          "text": "ora gelem nyiapake tugas sekolah"
+        },
+        {
+          "id": "D",
+          "text": "Sepatu rusak nerangake keterlambatan Nanda."
+        },
+        {
+          "id": "E",
+          "text": "ngeluh amarga Nanda ora nggawa sepatu anyar"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pemahaman Bayu marang latar kahanan Nanda dadi titik balik konflik batin. Sadurunge, Bayu salah paham; informasi anyar nyebabake tumindak empati.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-35",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 35,
+      "topic": "Makna gaya bahasa",
+      "indicator_text": "Makna gaya bahasa",
+      "type": "PG",
+      "question": "Pethikan cerkak “Sepatu ing Teras”:\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\nTeges ukara “Bayu ora nyritakake marang kanca liyane” ing konteks crita nuduhake …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bayu ora gelem kekancan karo Nanda"
+        },
+        {
+          "id": "B",
+          "text": "Bayu isin amarga sepatune dhewe rusak"
+        },
+        {
+          "id": "C",
+          "text": "Bayu ora ngerti yen sepatu mau duweke Nanda"
+        },
+        {
+          "id": "D",
+          "text": "Bayu pengin ndhelikake barang sing dudu duweke"
+        },
+        {
+          "id": "E",
+          "text": "Nulungi kanthi tulus lan njaga martabat."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Konteks sadurunge lan sawise ukara nuduhake yen Bayu ora ngumumake pitulungane supaya ora gawe Nanda isin. Iki nggambarake tulus lan njaga ajining dhiri wong liya.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-36",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 36,
+      "topic": "Penggambaran tokoh",
+      "indicator_text": "Penggambaran tokoh",
+      "type": "PG",
+      "question": "Pethikan cerkak “Sepatu ing Teras”:\nNalika esuk, Bayu nemokake sepatu olahraga ing teras kelas. Sepatu iku resik nanging tali kiwa pedhot. Dheweke ngerti yen sepatu mau duweke Nanda, kanca sing kerep telat amarga kudu ngrewangi ibune dodolan. Bayu biyen nganggep Nanda ora disiplin. Sawise krungu critane saka wali kelas, Bayu banjur ngresiki sepatu kasebut lan ngganti taline nganggo tali cadangan. Nalika Nanda teka, Bayu ora nyritakake marang kanca liyane. “Aku mung pengin kowe luwih kepenak mlaku,” kandhane. Nanda mesem, banjur ngajak Bayu nyiapake tugas bareng.\nWatak Bayu ing pungkasan crita digambarake kanthi teknik …",
+      "options": [
+        {
+          "id": "A",
+          "text": "biografis amarga crita mung nyritakake asal-usul kulawarga"
+        },
+        {
+          "id": "B",
+          "text": "Watak katon saka tumindak lan dialog paraga."
+        },
+        {
+          "id": "C",
+          "text": "analitik amarga narator langsung nyebut Bayu minangka bocah paling becik"
+        },
+        {
+          "id": "D",
+          "text": "simbolis tanpa ana tumindak nyata"
+        },
+        {
+          "id": "E",
+          "text": "argumentatif amarga Bayu nyusun alasan kanggo menang debat"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Watak Bayu ora diterangake kanthi label langsung. Pamaca nyimpulake saka tumindak lan dialog, mula kalebu teknik dramatik/ora langsung.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_CERKAK"
+      ],
+      "source_names": [
+        "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_CERKAK",
+          "title": "Buku Bahasa Jawa Siswa Kelas X, SMK Negeri 12 Malang, bab Crita Cekak; dan artikel penelitian unsur intrinsik cerkak, Jurnal Sabdasastra UNS.",
+          "url": "https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-37",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 37,
+      "topic": "Analisis unggah-ungguh miturut konteks",
+      "indicator_text": "Analisis unggah-ungguh miturut konteks",
+      "type": "PG",
+      "question": "Siswa arep matur marang simbah: “Aku wis mangan, Mbah. Panjenengan badhe dhahar?” Panilaian paling trep marang ukara kasebut yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ukara kudu diowahi dadi ngoko kasar supaya luwih akrab"
+        },
+        {
+          "id": "B",
+          "text": "Tuturan siswa kudu konsisten nganggo krama alus marang wong sepuh."
+        },
+        {
+          "id": "C",
+          "text": "ukara kapindho salah amarga “panjenengan” mung kanggo kanca sebaya"
+        },
+        {
+          "id": "D",
+          "text": "ukara sampurna amarga ngoko lan krama kudu tansah dicampur"
+        },
+        {
+          "id": "E",
+          "text": "ukara kapisan wis krama alus amarga ana tembung “Mbah”"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Miturut hubungan penutur karo simbah, ragam krama luwih trep lan konsisten. Ukara kapisan nganggo “aku” lan “wis mangan” (ngoko), dene ukara kapindho krama; campuran iki becik dibenerake.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-38",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 38,
+      "topic": "Identifikasi unggah-ungguh ing teks",
+      "indicator_text": "Identifikasi unggah-ungguh ing teks",
+      "type": "PG",
+      "question": "Ing sawijining pidato, panutur ngucapake “Kula ngaturaken panuwun dhumateng para rawuh ingkang sampun kersa rawuh.” Ciri sing paling nuduhake krama alus yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ukara mung bisa diucapake marang kanca cedhak"
+        },
+        {
+          "id": "B",
+          "text": "ora ana sesulih lan ora ana tembung pangurmatan"
+        },
+        {
+          "id": "C",
+          "text": "Tembung krama lan pakurmatan."
+        },
+        {
+          "id": "D",
+          "text": "panganggone tembung ngoko kaya “aku” lan “wis”"
+        },
+        {
+          "id": "E",
+          "text": "kabeh tembung nduweni teges kasar"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tuturan nggunakake ragam krama resmi lan tembung pakurmatan kanggo nyapa para rawuh. Konteks pidato resmi ndhukung panggunaan krama alus.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-39",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 39,
+      "topic": "Analisis unggah-ungguh miturut konteks",
+      "indicator_text": "Analisis unggah-ungguh miturut konteks",
+      "type": "PG",
+      "question": "Nalika nyritakake tumindake kepala sekolah marang kanca, siswa kandha: “Pak Kepala sekolah mau wis rawuh lan banjur paring pitedah.” Analisis sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngoko alus."
+        },
+        {
+          "id": "B",
+          "text": "kalebu ngoko lugu amarga kabeh tembung kudu ngoko"
+        },
+        {
+          "id": "C",
+          "text": "kalebu basa kasar amarga nyebut jabatan sekolah"
+        },
+        {
+          "id": "D",
+          "text": "ora bisa diklasifikasikake amarga guneman karo kanca"
+        },
+        {
+          "id": "E",
+          "text": "kalebu krama alus amarga tembung “wis” kalebu krama"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nalika nyritakake wong sing diajeni, penutur bisa nggunakake ngoko alus: struktur dhasar ngoko kanggo kanca nanging nganggo tembung pakurmatan “rawuh” lan “paring” kanggo kepala sekolah.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    },
+    {
+      "id": "BJ-HOTS-40",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Bahasa Jawa",
+      "indicator_id": 40,
+      "topic": "Ngowahi unggah-ungguh miturut konteks",
+      "indicator_text": "Ngowahi unggah-ungguh miturut konteks",
+      "type": "PG",
+      "question": "Ukara ngoko “Kowe wis maca layangku durung?” arep diowahi dadi krama alus kanggo takon marang guru. Ukara sing paling trep yaiku …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kowe sampun maos layangku durung?"
+        },
+        {
+          "id": "B",
+          "text": "Panjenengan wis maca layangku durung?"
+        },
+        {
+          "id": "C",
+          "text": "Kula sampun maos serat panjenengan dereng?"
+        },
+        {
+          "id": "D",
+          "text": "Panjenengan sampun maos serat kula dereng?"
+        },
+        {
+          "id": "E",
+          "text": "Aku wis maca layangmu durung?"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“Panjenengan” ngajeni mitra tutur, “sampun” lan “dereng” krama, dene “maos” minangka tembung pakurmatan kanggo tumindake wong sing diajeni. “Kula” dadi sesulih kanggo awake dhewe.",
+      "cognitive_level": "L3",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "BJ_BRIN",
+        "BJ_PERBUP",
+        "BJ_UNY"
+      ],
+      "source_names": [
+        "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+        "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+        "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "BJ_BRIN",
+          "title": "Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN, 2020, bagian unggah-ungguh lan undha-usuk.",
+          "url": "https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1"
+        },
+        {
+          "id": "BJ_PERBUP",
+          "title": "Peraturan Bupati Kulon Progo Nomor 69 Tahun 2021, pedoman unggah-ungguh basa Jawa.",
+          "url": "https://jdih.kulonprogokab.go.id/peraturan/2053/SALINAN%2BPB-69-2021_compressed.pdf"
+        },
+        {
+          "id": "BJ_UNY",
+          "title": "Nuning Kushandini, bahan pembelajaran Unggah-Ungguh Basa, Universitas Negeri Yogyakarta.",
+          "url": "https://eprints.uny.ac.id/51381/1/Nuning%20K_13205241053_P.Daerah.pdf"
+        }
+      ]
+    }
+  ]
+}
