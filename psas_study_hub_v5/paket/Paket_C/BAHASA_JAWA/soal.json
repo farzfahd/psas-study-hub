@@ -1,0 +1,1488 @@
+{
+  "subject": "BAHASA_JAWA",
+  "package": "C",
+  "question_count": 40,
+  "questions": [
+    {
+      "id": "BAH-C-01",
+      "indicator": "Menyimpulkan tabel penggunaan unggah-ungguh basa",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ukara (3) mesthi krama alus amarga ana tembung sampun"
+        },
+        {
+          "id": "B",
+          "text": "Tataran basa ora dipengaruhi hubungan penutur lan mitra tutur"
+        },
+        {
+          "id": "C",
+          "text": "Kabeh ukara nggunakake ngoko lugu amarga nganggo basa Jawa"
+        },
+        {
+          "id": "D",
+          "text": "Ukara (4) kalebu ngoko alus amarga pranatacara ngomong ing ngarepe wong akeh"
+        },
+        {
+          "id": "E",
+          "text": "(1) ngoko lugu, (2) krama lugu, (3) ngoko alus, lan (4) krama alus"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ukara (1) nganggo ngoko lugu kanggo kanca akrab. Ukara (2) nganggo krama lugu (“kula”, “badhe”, “kesah”, “rumiyin”). Ukara (3) nganggo dhasar ngoko nanging nggunakake tembung pakurmatan “rawuh” kanggo guru, mula kalebu ngoko alus. Ukara (4) nggunakake ungkapan pakurmatan “para rawuh ingkang kinurmatan”, mula kalebu krama alus.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 1; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 1,
+      "indicator_text": "Menyimpulkan tabel penggunaan unggah-ungguh basa",
+      "type": "PG",
+      "question": "Pirsani papat tuladha komunikasi ing ngisor iki. (1) Kanca akrab: “Aku arep mulih dhisik.” (2) Siswa marang guru: “Kula badhe kesah rumiyin, Pak.” (3) Siswa nyritakake gurune marang kanca: “Pak Guru mau wis rawuh.” (4) Pranatacara marang tamu: “Para rawuh ingkang kinurmatan.” Dudutan sing paling trep yaiku ...",
+      "topic": "Menyimpulkan tabel penggunaan unggah-ungguh basa"
+    },
+    {
+      "id": "BAH-C-02",
+      "indicator": "Mengevaluasi unggah-ungguh basa ing teks",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "‘Pak, panjenengan mangan kantor?’"
+        },
+        {
+          "id": "B",
+          "text": "‘Pak, aku badhe tindak kantor.’"
+        },
+        {
+          "id": "C",
+          "text": "‘Pak, sampeyan arep lunga menyang kantor?’"
+        },
+        {
+          "id": "D",
+          "text": "Panjenengan badhe tindak dhateng kantor?"
+        },
+        {
+          "id": "E",
+          "text": "‘Pak, kowe arep lunga kantor?’"
+        }
+      ],
+      "answer": "D",
+      "explanation": "‘Panjenengan’ ngajeni mitra tutur, ‘badhe’ lan ‘dhateng’ minangka wangun krama, lan ‘tindak’ minangka tembung pakurmatan kanggo wong sing diajeni. Opsi liyane nyampur tingkat tutur utawa ora trep teges.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 2; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 2,
+      "indicator_text": "Mengevaluasi unggah-ungguh basa ing teks",
+      "type": "PG",
+      "question": "Siswa matur marang guru nganggo ukara “Pak, panjenengan arep tindak menyang kantor?” Guru banjur mangsuli “Inggih, mengko awan.” Yen siswa kudu ngatur ukara kanthi krama alus, pilihan sing bener yaiku ...",
+      "topic": "Mengevaluasi unggah-ungguh basa ing teks"
+    },
+    {
+      "id": "BAH-C-03",
+      "indicator": "Ngenali undha-usuk basa",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tataran tutur manut tata krama lan kahanan"
+        },
+        {
+          "id": "B",
+          "text": "Tata cara nulis aksara Jawa miturut urutan wanda"
+        },
+        {
+          "id": "C",
+          "text": "Aturan nyusun tembang macapat"
+        },
+        {
+          "id": "D",
+          "text": "Cara ngowahi ukara pitakon dadi ukara pawarta"
+        },
+        {
+          "id": "E",
+          "text": "Paugeran guru gatra lan guru wilangan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Undha-usuk yaiku tataran utawa tingkat tutur. Pamilihane gegayutan karo penutur, mitra tutur, hubungan sosial, lan kahanan.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 3; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 3,
+      "indicator_text": "Ngenali undha-usuk basa",
+      "type": "PG",
+      "question": "Ing tata tutur basa Jawa, apa sing diarani undha-usuk basa?",
+      "topic": "Ngenali undha-usuk basa"
+    },
+    {
+      "id": "BAH-C-04",
+      "indicator": "Ngenali jinis unggah-ungguh saka teks",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Krama lugu"
+        },
+        {
+          "id": "B",
+          "text": "Krama inggil"
+        },
+        {
+          "id": "C",
+          "text": "Ngoko lugu"
+        },
+        {
+          "id": "D",
+          "text": "Krama alus"
+        },
+        {
+          "id": "E",
+          "text": "Ngoko alus"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tembung ‘aku’, ‘arep’, ‘menyang’, lan ‘tuku’ minangka kosakata ngoko. Ora ana campuran tembung pakurmatan, mula kalebu ngoko lugu.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 4; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 4,
+      "indicator_text": "Ngenali jinis unggah-ungguh saka teks",
+      "type": "PG",
+      "question": "Ragam basa saka ukara “Sesuk esuk aku arep menyang pasar tuku woh-wohan” yaiku ...",
+      "topic": "Ngenali jinis unggah-ungguh saka teks"
+    },
+    {
+      "id": "BAH-C-05",
+      "indicator": "Nglengkapi ukara rumpang unggah-ungguh basa",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "nyuwun pirsa"
+        },
+        {
+          "id": "B",
+          "text": "kandha"
+        },
+        {
+          "id": "C",
+          "text": "takon-takon"
+        },
+        {
+          "id": "D",
+          "text": "njaluk wangsulan"
+        },
+        {
+          "id": "E",
+          "text": "takon"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“Nyuwun pirsa” minangka ungkapan krama kanggo nyuwun katrangan utawa takon kanthi sopan. Ukara iki trep kanggo siswa sing matur marang kepala sekolah ing rapat resmi.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 5; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 5,
+      "indicator_text": "Nglengkapi ukara rumpang unggah-ungguh basa",
+      "type": "PG",
+      "question": "Nalika sowan marang kepala sekolah, siswa arep nyuwun katrangan kanthi sopan. Tembung sing paling trep kanggo ngisi ukara “Nyuwun pangapunten, Pak Kepala Sekolah, kula badhe ___, menawi kepareng” yaiku ...",
+      "topic": "Nglengkapi ukara rumpang unggah-ungguh basa"
+    },
+    {
+      "id": "BAH-C-06",
+      "indicator": "Mengevaluasi panggunaan unggah-ungguh basa",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dhahar ngajeni guru; aku/mangan kurang resmi"
+        },
+        {
+          "id": "B",
+          "text": "Ukara kasebut wis sampurna amarga kabeh tembung padha tingkat tutur"
+        },
+        {
+          "id": "C",
+          "text": "Ukara kapisan kudu nganggo ‘kula sampun dhahar’ amarga siswa kudu ngunggahake tumindake dhewe"
+        },
+        {
+          "id": "D",
+          "text": "Tembung ‘panjenengan’ ora kena digunakake marang guru"
+        },
+        {
+          "id": "E",
+          "text": "Tembung ‘dhahar’ kudu tansah kanggo wong sing luwih enom"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tembung “dhahar” kanggo guru wis nuduhake pakurmatan, nanging “aku” lan “mangan” kurang selaras karo kahanan resmi. Ukara bisa digawe luwih konsisten, kayata “Kula sampun nedha, Pak. Panjenengan sampun dhahar?”",
+      "source": "Kisi-kisi Bahasa Jawa nomor 6; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 6,
+      "indicator_text": "Mengevaluasi panggunaan unggah-ungguh basa",
+      "type": "PG",
+      "question": "Gatekna ukara siswa marang guru: “Aku wis mangan, Pak. Panjenengan wis dhahar?” Apa sing kudu dievaluasi saka panganggone undha-usuk ing tuturan kasebut?",
+      "topic": "Mengevaluasi panggunaan unggah-ungguh basa"
+    },
+    {
+      "id": "BAH-C-07",
+      "indicator": "Nyimpulake panggunaan unggah-ungguh basa saka teks",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ukara kasebut ora bisa dimangerteni amarga nyampur basa"
+        },
+        {
+          "id": "B",
+          "text": "Ukara kasebut kalebu krama alus amarga nggunakake tembung ‘aku’"
+        },
+        {
+          "id": "C",
+          "text": "Ukara kasebut ngoko lugu amarga ora ana tembung krama babar pisan"
+        },
+        {
+          "id": "D",
+          "text": "Ukara kasebut krama lugu amarga kabeh tembunge krama"
+        },
+        {
+          "id": "E",
+          "text": "Ngoko kanthi tembung pakurmatan kanggo guru"
+        }
+      ],
+      "answer": "E",
+      "explanation": "‘Aku’, ‘banjur’, lan ‘wis’ minangka dhasar ngoko, dene ‘rawuh’ lan ‘diparingake’ ngajeni guru. Campuran iki lumrah kanggo ngoko alus nalika nyritakake wong sing diajeni.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 7; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 7,
+      "indicator_text": "Nyimpulake panggunaan unggah-ungguh basa saka teks",
+      "type": "PG",
+      "question": "Nalika nyritakake Bu Rini marang kanca cedhak, siswa kandha: “Bu Rini wis rawuh. Aku banjur ngomong yen buku sing diparingake wingi wis dakwaca.” Ragam basa apa sing katon ing ukara kasebut?",
+      "topic": "Nyimpulake panggunaan unggah-ungguh basa saka teks"
+    },
+    {
+      "id": "BAH-C-08",
+      "indicator": "Ngenali panggunaan unggah-ungguh basa",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dheweke lagi turu ing kamar"
+        },
+        {
+          "id": "B",
+          "text": "Panjenengan sampun rawuh, Pak?"
+        },
+        {
+          "id": "C",
+          "text": "Kowe arep lunga saiki?"
+        },
+        {
+          "id": "D",
+          "text": "Kula badhe kesah rumiyin"
+        },
+        {
+          "id": "E",
+          "text": "Aku wis mangan sega"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ukara “Kula badhe kesah rumiyin” nggunakake tembung krama “kula”, “badhe”, lan “kesah”. Ukara kasebut kalebu krama lugu amarga ora nggunakake tembung krama inggil kanggo ngurmati tumindake wong liya.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 8; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 8,
+      "indicator_text": "Ngenali panggunaan unggah-ungguh basa",
+      "type": "PG",
+      "question": "Ukara endi sing paling cetha nuduhake krama lugu?",
+      "topic": "Ngenali panggunaan unggah-ungguh basa"
+    },
+    {
+      "id": "BAH-C-09",
+      "indicator": "Ngenali panggunaan unggah-ungguh basa",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Siswa marang guru sing diajeni"
+        },
+        {
+          "id": "B",
+          "text": "Wong lagi nulis cathetan pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Wong tuwa ngomong marang bayi"
+        },
+        {
+          "id": "D",
+          "text": "Adhi ngomong marang kakang kanthi nesu"
+        },
+        {
+          "id": "E",
+          "text": "Kanca akrab padha guyon ing lapangan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Panjenengan lan dhahar minangka bentuk pakurmatan. Ukara kasebut trep kanggo mitra tutur sing diajeni, kayata guru utawa tamu.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 9; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 9,
+      "indicator_text": "Ngenali panggunaan unggah-ungguh basa",
+      "type": "PG",
+      "question": "Kahanan apa sing paling cocog kanggo nggunakake ukara “Panjenengan sampun dhahar dereng?”",
+      "topic": "Ngenali panggunaan unggah-ungguh basa"
+    },
+    {
+      "id": "BAH-C-10",
+      "indicator": "Nglengkapi ukara rumpang unggah-ungguh basa",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "arep lunga"
+        },
+        {
+          "id": "B",
+          "text": "sampun dhateng"
+        },
+        {
+          "id": "C",
+          "text": "kersa kesah"
+        },
+        {
+          "id": "D",
+          "text": "panjenengan rawuh"
+        },
+        {
+          "id": "E",
+          "text": "badhe tindak"
+        }
+      ],
+      "answer": "A",
+      "explanation": "‘Arep lunga’ minangka pilihan ngoko sing cocog karo ‘kowe’. Ragam ukara tetep konsisten minangka ngoko lugu.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 10; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 10,
+      "indicator_text": "Nglengkapi ukara rumpang unggah-ungguh basa",
+      "type": "PG",
+      "question": "Kanca loro arep nemtokake wektu latihan. Tembung endi sing trep kanggo ngisi ukara ngoko lugu “Mengko sore kowe ___ menyang lapangan?”",
+      "topic": "Nglengkapi ukara rumpang unggah-ungguh basa"
+    },
+    {
+      "id": "BAH-C-11",
+      "indicator": "Ngenali unsur intrinsik cerkak",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gaya basa hiperbola"
+        },
+        {
+          "id": "B",
+          "text": "Alur mundur"
+        },
+        {
+          "id": "C",
+          "text": "Sudut pandang wong kapisan"
+        },
+        {
+          "id": "D",
+          "text": "Konflik batin"
+        },
+        {
+          "id": "E",
+          "text": "Latar wektu lan panggonan"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Tembung ‘saben esuk’ nuduhake latar wektu, dene ‘teras omahe Mbah Sastro’ nuduhake latar panggonan. Pethikan iki durung nuduhake alur mundur utawa hiperbola.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 11; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 11,
+      "indicator_text": "Ngenali unsur intrinsik cerkak",
+      "type": "PG",
+      "question": "Ing cerkak, Wening saben esuk nyapu teras omahe Mbah Sastro sadurunge sekolah lan ora gelem nampa bayaran amarga wis tau ditulungi. Unsur intrinsik apa sing paling katon saka pethikan iki?",
+      "topic": "Ngenali unsur intrinsik cerkak"
+    },
+    {
+      "id": "BAH-C-12",
+      "indicator": "Mangerteni tujuane langkah persiapan nulis cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngilangake konflik supaya crita luwih cekak"
+        },
+        {
+          "id": "B",
+          "text": "Nemtokake jumlah kaca kanthi pas"
+        },
+        {
+          "id": "C",
+          "text": "Supaya crita fokus lan runtut"
+        },
+        {
+          "id": "D",
+          "text": "Ngganti kabeh gagasan supaya padha karo crita liya"
+        },
+        {
+          "id": "E",
+          "text": "Nambahake paraga sabisa-bisa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kerangka mbantu pangarang njaga fokus, hubungan sebab-akibat, konsistensi paraga, lan runtutan crita. Kerangka ora kudu nemtokake jumlah kaca kanthi kaku.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 12; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 12,
+      "indicator_text": "Mangerteni tujuane langkah persiapan nulis cerkak",
+      "type": "PG",
+      "question": "Sadurunge ngarang cerkak, Nisa wis nyusun dhaptar tokoh, masalah utama, latar, lan pungkasan crita. Tujuan nyiapake rancangan kaya mangkono yaiku ...",
+      "topic": "Mangerteni tujuane langkah persiapan nulis cerkak"
+    },
+    {
+      "id": "BAH-C-13",
+      "indicator": "Mangerteni isi cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketua RT ora gelem nampa dompet"
+        },
+        {
+          "id": "B",
+          "text": "Damar mbalekake dompet sanajan butuh dhuwit"
+        },
+        {
+          "id": "C",
+          "text": "Damar kepengin dadi ketua RT"
+        },
+        {
+          "id": "D",
+          "text": "Wong sing kelangan dompet sengaja ninggalake dhuwit"
+        },
+        {
+          "id": "E",
+          "text": "Warung dadi panggonan tuku buku"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kedadeyan utama yaiku Damar nemokake dompet, ngalami godaan njupuk dhuwit, banjur milih mbalekake. Isi pokok nyakup konflik lan keputusan paraga.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 13; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 13,
+      "indicator_text": "Mangerteni isi cerkak",
+      "type": "PG",
+      "question": "Damar nemokake dompet nalika udan ing ngarep warung. Dheweke butuh dhuwit kanggo tuku buku, nanging pungkasane milih ngaturake dompet marang ketua RT supaya bali marang sing duwe. Gagasan utama cerkak iku yaiku ...",
+      "topic": "Mangerteni isi cerkak"
+    },
+    {
+      "id": "BAH-C-14",
+      "indicator": "Mangerteni watak tokoh cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gumunggung amarga nemokake dompet"
+        },
+        {
+          "id": "B",
+          "text": "Kesed amarga ora gelem tuku buku"
+        },
+        {
+          "id": "C",
+          "text": "Borjuis amarga seneng dhuwit"
+        },
+        {
+          "id": "D",
+          "text": "Jujur lan tanggung jawab"
+        },
+        {
+          "id": "E",
+          "text": "Mendhem nesu marang sing duwe dompet"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tumindake mbalekake dompet nalika ana godaan njupuk dhuwit dadi bukti kejujuran lan tanggung jawab. Simpulan watak kudu adhedhasar tumindak ing teks.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 14; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 14,
+      "indicator_text": "Mangerteni watak tokoh cerkak",
+      "type": "PG",
+      "question": "Adhedhasar tumindak paraga Damar ing pethikan soal sadurunge, watak sing paling tepat yaiku ...",
+      "topic": "Mangerteni watak tokoh cerkak"
+    },
+    {
+      "id": "BAH-C-15",
+      "indicator": "Njupuk amanat cerkak",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Barang sing ditemokake bisa diduweni yen sing nemokake butuh"
+        },
+        {
+          "id": "B",
+          "text": "Kabecikan kudu ditindakake mung yen ana ganjaran"
+        },
+        {
+          "id": "C",
+          "text": "Yen nemokake barang, luwih becik didhelikake"
+        },
+        {
+          "id": "D",
+          "text": "Njaga kejujuran sanajan ana godaan"
+        },
+        {
+          "id": "E",
+          "text": "Kebutuhan pribadi luwih penting tinimbang hak wong liya"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Damar milih mbalekake dompet sanajan butuh dhuwit. Piwulange yaiku kejujuran lan ngajeni hak wong liya luwih penting tinimbang keuntungan pribadi.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 15; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 15,
+      "indicator_text": "Njupuk amanat cerkak",
+      "type": "PG",
+      "question": "Pesen moral sing bisa dijupuk saka crita Damar yaiku ...",
+      "topic": "Njupuk amanat cerkak"
+    },
+    {
+      "id": "BAH-C-16",
+      "indicator": "Ngenali lelewaning basa",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Barang utawa alam diwenehi tumindak manungsa"
+        },
+        {
+          "id": "B",
+          "text": "Pujian sing maksude nyindir"
+        },
+        {
+          "id": "C",
+          "text": "Gambaran sing diluwih-luwihake"
+        },
+        {
+          "id": "D",
+          "text": "Jeneng barang diganti nganggo sesebutan sing ana gandhengane"
+        },
+        {
+          "id": "E",
+          "text": "Tembung utawa swara dibaleni"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Godhong digambarake bisa nari kaya manungsa. Pemberian sifat utawa tumindak manungsa marang barang/alam diarani personifikasi.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 16; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 16,
+      "indicator_text": "Ngenali lelewaning basa",
+      "type": "PG",
+      "question": "Gaya basa ing ukara “Godhong-godhong padha nari nalika angin sore nyebul” kalebu ...",
+      "topic": "Ngenali lelewaning basa"
+    },
+    {
+      "id": "BAH-C-17",
+      "indicator": "Mangerteni latar lan swasana cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bengi ing sekolah, nalika siswa padha guyon kanthi swasana lucu lan rame"
+        },
+        {
+          "id": "B",
+          "text": "Terminal ing wayah sore, swasanane sepi lan gawe sumelang"
+        },
+        {
+          "id": "C",
+          "text": "Esuk ing omah, nalika kulawarga padha ngaso kanthi swasana tentrem"
+        },
+        {
+          "id": "D",
+          "text": "Esuk ing sawah desa, nalika para tani miwiti nyambut gawe kanthi bungah"
+        },
+        {
+          "id": "E",
+          "text": "Wayah awan ing pasar, nalika bakul lan panuku padha rame sesrawungan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Penanda wektu yaiku setengah enem sore; panggonan terminal; swasana sumelang katon saka Bima sing lungguh dhewe lan atine saya kuwatir.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 17; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 17,
+      "indicator_text": "Mangerteni latar lan swasana cerkak",
+      "type": "PG",
+      "question": "Ing terminal nalika sore, lampu wiwit madhangi papan tunggu. Bima lungguh dhewe amarga bis durung teka; udan rintik lan swara pengumuman ndadekake dheweke saya kuwatir. Latar lan swasana sing trep yaiku ...",
+      "topic": "Mangerteni latar lan swasana cerkak"
+    },
+    {
+      "id": "BAH-C-18",
+      "indicator": "Mangerteni tema cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Korupsi lan penyalahgunaan kuwasa dening pejabat negara"
+        },
+        {
+          "id": "B",
+          "text": "Perjuangan para pahlawan nalika perang nglawan penjajah"
+        },
+        {
+          "id": "C",
+          "text": "Perebutan warisan ing tengah kulawarga gedhe"
+        },
+        {
+          "id": "D",
+          "text": "Persaingan usaha antarane para pedagang ing pasar desa"
+        },
+        {
+          "id": "E",
+          "text": "Tresna marang ilmu lan pendhidhikan"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Rangkaian kedadeyan fokus marang kabiasaan maca lan upaya mbantu akses buku. Mula tema sing paling cocog yaiku kepedulian marang pendidikan lan ilmu.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 18; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 18,
+      "indicator_text": "Mangerteni tema cerkak",
+      "type": "PG",
+      "question": "Cerkak nyritakake siswa sing nguripake maneh taman baca desa lan ngajak kancane maca supaya tambah pinter. Tema utama crita yaiku ...",
+      "topic": "Mangerteni tema cerkak"
+    },
+    {
+      "id": "BAH-C-19",
+      "indicator": "Ngenali ciri khas cerkak",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cerkak mung ditulis nganggo dialog"
+        },
+        {
+          "id": "B",
+          "text": "Ringkes lan fokus ing konflik utama"
+        },
+        {
+          "id": "C",
+          "text": "Cerkak mesthi ora duwe konflik"
+        },
+        {
+          "id": "D",
+          "text": "Cerkak kudu nganggo basa kuna"
+        },
+        {
+          "id": "E",
+          "text": "Cerkak tansah nyritakake sejarah kerajaan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cerkak cenderung ringkes lan fokus, dene novel nduweni ruang kanggo luwih akeh konflik, paraga, lan pangrembakan. Cerkak tetep bisa nduweni konflik lan narasi.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 19; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 19,
+      "indicator_text": "Ngenali ciri khas cerkak",
+      "type": "PG",
+      "question": "Apa prabédan utama antarane cerkak lan novel yen dideleng saka jembaring crita?",
+      "topic": "Ngenali ciri khas cerkak"
+    },
+    {
+      "id": "BAH-C-20",
+      "indicator": "Ngenali ciri khas cerkak",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cerkak ora oleh nggunakake latar wektu"
+        },
+        {
+          "id": "B",
+          "text": "Kabeh crita kudu rampung kanthi pesta"
+        },
+        {
+          "id": "C",
+          "text": "Crita padhet kanthi konflik sing winates"
+        },
+        {
+          "id": "D",
+          "text": "Cerkak mung nyritakake kedadeyan nyata lan ora kena fiksi"
+        },
+        {
+          "id": "E",
+          "text": "Crita kudu nduweni puluhan paraga utama"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cerkak minangka prosa fiksi sing padhet. Jumlah paraga lan konflik ora kudu akeh, lan crita bisa adhedhasar imajinasi utawa inspirasi kedadeyan nyata.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 20; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 20,
+      "indicator_text": "Ngenali ciri khas cerkak",
+      "type": "PG",
+      "question": "Cerkak umume nduweni ciri ...",
+      "topic": "Ngenali ciri khas cerkak"
+    },
+    {
+      "id": "BAH-C-21",
+      "indicator": "Ngenali jinis pagelaran tradisional",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reog Ponorogo"
+        },
+        {
+          "id": "B",
+          "text": "Ketoprak"
+        },
+        {
+          "id": "C",
+          "text": "Wayang kulit"
+        },
+        {
+          "id": "D",
+          "text": "Wayang wong"
+        },
+        {
+          "id": "E",
+          "text": "Ludruk"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ciri kidungan jula-juli, dagelan, lan tari Remo minangka tandha khas ludruk. Reog minangka seni tari/pertunjukan kanthi dhadhak merak, dene wayang wong nggambarake tokoh wayang liwat tari lan drama.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 21; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 21,
+      "indicator_text": "Ngenali jinis pagelaran tradisional",
+      "type": "PG",
+      "question": "Seni panggung rakyat Jawa Timur sing nduweni kidungan jula-juli, dagelan, lan tari Remo ing bagean pambuka kasebut kalebu ...",
+      "topic": "Ngenali jinis pagelaran tradisional"
+    },
+    {
+      "id": "BAH-C-22",
+      "indicator": "Nganalisis unsur intrinsik drama",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sudut pandang wong kapisan"
+        },
+        {
+          "id": "B",
+          "text": "Tema lelungan menyang kutha"
+        },
+        {
+          "id": "C",
+          "text": "Latar wektu ing mangsa panen"
+        },
+        {
+          "id": "D",
+          "text": "Swasana komedi amarga dialog lucu"
+        },
+        {
+          "id": "E",
+          "text": "Konflik antarparaga"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Dialog nuduhake benturan antarane Ratri sing njaga kejujuran lan Beni sing kuwatir kelangan jabatan. Iki konflik antarparaga sing nggambarake pertentangan nilai.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 22; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 22,
+      "indicator_text": "Nganalisis unsur intrinsik drama",
+      "type": "PG",
+      "question": "Ratri nolak nandhatangani cathetan dana sing ora cocog, dene Beni nyoba nyegah amarga wedi kelangan kalungguhane. Unsur drama sing katon cetha ing kahanan iki yaiku ...",
+      "topic": "Nganalisis unsur intrinsik drama"
+    },
+    {
+      "id": "BAH-C-23",
+      "indicator": "Nemtokake urutan crita pagelaran ketoprak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "III–I–IV–II"
+        },
+        {
+          "id": "B",
+          "text": "II–I–IV–III"
+        },
+        {
+          "id": "C",
+          "text": "I–III–II–IV"
+        },
+        {
+          "id": "D",
+          "text": "IV–II–III–I"
+        },
+        {
+          "id": "E",
+          "text": "II–IV–I–III"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Urutan logis yaiku pambuka kahanan kraton (II), bukti ditemokake (I), konflik saya mundhak (IV), banjur ana pengakuan lan katrangan sing mbantu ngrampungake masalah (III). Urutan teknis pementasan ketoprak bisa beda miturut lakon; iki urutan naratif saka adegan sing diwenehake.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 23; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 23,
+      "indicator_text": "Nemtokake urutan crita pagelaran ketoprak",
+      "type": "PG",
+      "question": "Urutna kedadeyan lakon ketoprak iki: (I) prajurit nemokake bukti pengkhianatan; (II) adipati nerangake kahanan kraton; (III) patih ngakoni tumindake; (IV) prajurit lan patih padha debat. Urutan sing paling runtut yaiku ...",
+      "topic": "Nemtokake urutan crita pagelaran ketoprak"
+    },
+    {
+      "id": "BAH-C-24",
+      "indicator": "Nganalisis jinis konflik drama",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Konflik antarane guru lan kepala sekolah"
+        },
+        {
+          "id": "B",
+          "text": "Konflik ekonomi antarnegara"
+        },
+        {
+          "id": "C",
+          "text": "Konflik antarane rong desa"
+        },
+        {
+          "id": "D",
+          "text": "Konflik batin ing njero diri Sinta"
+        },
+        {
+          "id": "E",
+          "text": "Konflik manungsa karo alam"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Sinta ngalami benturan antarane kewajiban jujur lan rasa wedi kelangan kekancan. Amarga benturan kasebut ana ing njero pikiran paraga, kalebu konflik batin.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 24; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 24,
+      "indicator_text": "Nganalisis jinis konflik drama",
+      "type": "PG",
+      "question": "Sinta kebak keraguan amarga kudu milih antarane nglaporake kecurangan lan njaga paseduluran karo kancane sing nindakake. Jinis konflik ing njero ati kasebut yaiku ...",
+      "topic": "Nganalisis jinis konflik drama"
+    },
+    {
+      "id": "BAH-C-25",
+      "indicator": "Ngenali jinis pagelaran tradisional",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reog — seni pertunjukan tari kanthi dhadhak merak lan jathilan"
+        },
+        {
+          "id": "B",
+          "text": "Ketoprak — teater tradisional kanthi lakon sejarah, babad, lan dialog"
+        },
+        {
+          "id": "C",
+          "text": "Wayang wong — drama tari kanthi paraga manungsa minangka tokoh wayang"
+        },
+        {
+          "id": "D",
+          "text": "Ludruk — teater rakyat Jawa Timur kanthi kidungan jula-juli lan tari Remo"
+        },
+        {
+          "id": "E",
+          "text": "Kentrung — seni tutur rakyat kanthi crita, tembang, lan tabuhan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Wayang wong yaiku pagelaran drama tari kanthi pemain manungsa sing nggambarake paraga wayang. Lakone kerep njupuk wiracarita Ramayana utawa Mahabharata.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 25; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 25,
+      "indicator_text": "Ngenali jinis pagelaran tradisional",
+      "type": "PG",
+      "question": "Yen paraga wayang digambarake dening manungsa sing nari lan nggunakake busana wayang, pagelaran kasebut diarani ...",
+      "topic": "Ngenali jinis pagelaran tradisional"
+    },
+    {
+      "id": "BAH-C-26",
+      "indicator": "Nganalisis unsur intrinsik drama sing paling menonjol",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Latar wektu sing ora cetha"
+        },
+        {
+          "id": "B",
+          "text": "Konflik ambruké jembatan"
+        },
+        {
+          "id": "C",
+          "text": "Gaya basa hiperbola"
+        },
+        {
+          "id": "D",
+          "text": "Sudut pandang wong kapisan"
+        },
+        {
+          "id": "E",
+          "text": "Watak tokoh antagonis tunggal"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ambruke jembatan dadi masalah utama sing mendorong paraga menehi usul lan tumindak. Mula unsur sing paling dominan yaiku konflik utama; upaya gotong royong uga menehi arah tema crita.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 26; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 26,
+      "indicator_text": "Nganalisis unsur intrinsik drama sing paling menonjol",
+      "type": "PG",
+      "question": "Adegan nuduhake para warga rembugan ngenani jembatan sing ambruk lan banjur mutusake mbangun jembatan darurat. Unsur crita sing dadi pusat kedadeyan kasebut yaiku ...",
+      "topic": "Nganalisis unsur intrinsik drama sing paling menonjol"
+    },
+    {
+      "id": "BAH-C-27",
+      "indicator": "Nyimpulake watak paraga saka dialog drama",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mung manut marang wong sing kuwasa"
+        },
+        {
+          "id": "B",
+          "text": "Seneng ngapusi supaya menang"
+        },
+        {
+          "id": "C",
+          "text": "Gelem nampa koreksi"
+        },
+        {
+          "id": "D",
+          "text": "Gampang nesu lan ora gelem dikritik"
+        },
+        {
+          "id": "E",
+          "text": "Ora peduli marang akibat keputusan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Paraga mbukak diri kanggo koreksi lan ngutamakake kepentingan warga. Iki bukti watak tanggung jawab lan terbuka.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 27; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 27,
+      "indicator_text": "Nyimpulake watak paraga saka dialog drama",
+      "type": "PG",
+      "question": "“Yen ana kekeliruanku, tulung kandhani. Aku bakal mriksa cathetan maneh supaya warga ora rugi.” Saka dialog kasebut, paraga nduweni watak ...",
+      "topic": "Nyimpulake watak paraga saka dialog drama"
+    },
+    {
+      "id": "BAH-C-28",
+      "indicator": "Nganalisis jinis alur drama",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alur datar tanpa konflik"
+        },
+        {
+          "id": "B",
+          "text": "Alur mundur kabeh"
+        },
+        {
+          "id": "C",
+          "text": "Alur maju"
+        },
+        {
+          "id": "D",
+          "text": "Alur melingkar tanpa owah-owahan wektu"
+        },
+        {
+          "id": "E",
+          "text": "Alur campuran"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Crita utama lumaku ing wektu saiki, diselani kilas balik masa kanak-kanak, banjur bali maneh menyang wektu saiki. Gabungan maju lan mundur iki diarani alur campuran.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 28; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 28,
+      "indicator_text": "Nganalisis jinis alur drama",
+      "type": "PG",
+      "question": "Alur crita wiwit saka wektu saiki, banjur nyritakake kedadeyan jaman biyen, banjur nerusake maneh saka wektu saiki. Pola kaya iki kalebu alur ...",
+      "topic": "Nganalisis jinis alur drama"
+    },
+    {
+      "id": "BAH-C-29",
+      "indicator": "Ngenali istilah bagean naskah drama",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epilog"
+        },
+        {
+          "id": "B",
+          "text": "Wawancang"
+        },
+        {
+          "id": "C",
+          "text": "Prolog"
+        },
+        {
+          "id": "D",
+          "text": "Kramagung"
+        },
+        {
+          "id": "E",
+          "text": "Tema"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cathetan ing kurung menehi pandhuan gerak lan ekspresi paraga. Iki kramagung utawa petunjuk laku, dudu dialog sing diucapake.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 29; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 29,
+      "indicator_text": "Ngenali istilah bagean naskah drama",
+      "type": "PG",
+      "question": "Petunjuk ing naskah “(Raras mlaku alon menyang jendhela lan nyawang udan kanthi rai sedhih)” kalebu bagean ...",
+      "topic": "Ngenali istilah bagean naskah drama"
+    },
+    {
+      "id": "BAH-C-30",
+      "indicator": "Ngenali pihak sing tanggung jawab ing pementasan",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Petugas konsumsi"
+        },
+        {
+          "id": "B",
+          "text": "Penata busana"
+        },
+        {
+          "id": "C",
+          "text": "Sutradara"
+        },
+        {
+          "id": "D",
+          "text": "Penata cahya"
+        },
+        {
+          "id": "E",
+          "text": "Pemain figuran"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sutradara ngarahake proses kreatif pementasan lan nyawijikake akting, adegan, tempo, lan tafsir naskah. Penata cahya lan busana nduweni tugas teknis tartamtu.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 30; Materi Bab 3. Badan Bahasa Kemendikdasmen, materi struktur drama (https://ojs.badanbahasa.kemendikdasmen.go.id/jurnal/index.php/medanmakna/article/download/4037/1728); Ayu Sutarto, Reog dan Ludruk, repositori Kemendikbud (https://repositori.kemdikbud.go.id/1129/1/Reog_Ludruk.pdf).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 30,
+      "indicator_text": "Ngenali pihak sing tanggung jawab ing pementasan",
+      "type": "PG",
+      "question": "Sapa sing nuntun paraga, ngatur blocking, lan nemtokake cara naskah dipentasake?",
+      "topic": "Ngenali pihak sing tanggung jawab ing pementasan"
+    },
+    {
+      "id": "BAH-C-31",
+      "indicator": "Mangerteni alur cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ora nduweni alur amarga mung ana siji paraga"
+        },
+        {
+          "id": "B",
+          "text": "Alur campuran: saiki, flashback, banjur bali"
+        },
+        {
+          "id": "C",
+          "text": "Alur mundur murni amarga kabeh kedadeyan ana ing jaman kepungkur"
+        },
+        {
+          "id": "D",
+          "text": "Alur maju tanpa unsur kilas balik"
+        },
+        {
+          "id": "E",
+          "text": "Alur sorot balik sing ora bali menyang wektu saiki"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Crita diwiwiti ing wektu saiki, banjur mundur menyang kedadeyan sepuluh taun kepungkur, lan bali maneh menyang wektu saiki. Gabungan alur maju lan kilas balik iki diarani alur campuran.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 31; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 31,
+      "indicator_text": "Mangerteni alur cerkak",
+      "type": "PG",
+      "question": "Lila nemokake foto simbah ing perpustakaan nalika saiki. Crita banjur mundur sepuluh taun nalika simbah mulang bocah desa, sadurunge bali maneh menyang Lila ing wektu saiki. Jinis alur kasebut yaiku ...",
+      "topic": "Mangerteni alur cerkak"
+    },
+    {
+      "id": "BAH-C-32",
+      "indicator": "Mangerteni tema cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Katresnan marang alam liar"
+        },
+        {
+          "id": "B",
+          "text": "Rasa wedi marang teknologi"
+        },
+        {
+          "id": "C",
+          "text": "Kekuwatan ekonomi pedagang"
+        },
+        {
+          "id": "D",
+          "text": "Perebutan kekuasaan pribadi"
+        },
+        {
+          "id": "E",
+          "text": "Persatuan liwat musyawarah"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Crita fokus marang beda panemu sing dirampungake liwat rembugan lan kerja bareng. Gagasan pokok yaiku persatuan lan musyawarah kanggo kepentingan bebarengan.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 32; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 32,
+      "indicator_text": "Mangerteni tema cerkak",
+      "type": "PG",
+      "question": "Crita cekak babagan warga sing ngrampungake beda pendapat liwat rembugan lan kerja bebarengan nduweni tema ...",
+      "topic": "Mangerteni tema cerkak"
+    },
+    {
+      "id": "BAH-C-33",
+      "indicator": "Ngenali lelewaning basa ing cerkak",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ana pengulangan swara sing padha"
+        },
+        {
+          "id": "B",
+          "text": "Lonceng diwenehi tumindak kaya makhluk sing bisa nguwuh"
+        },
+        {
+          "id": "C",
+          "text": "Ukara kasebut nyindir siswa kanthi ukara pujian"
+        },
+        {
+          "id": "D",
+          "text": "Ukara kasebut mbandhingake lonceng karo manungsa nganggo tembung kaya"
+        },
+        {
+          "id": "E",
+          "text": "Ukara kasebut ngluwih-luwihake ukuran lonceng"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Lonceng minangka barang, nanging digambarake bisa ‘nguwuh-uwuh’ kaya manungsa. Iki personifikasi.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 33; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 33,
+      "indicator_text": "Ngenali lelewaning basa ing cerkak",
+      "type": "PG",
+      "question": "Ing ukara “Lonceng sekolah ngajak para murid mlebu kelas kanthi swara banter”, lonceng digambarake kaya manungsa. Iki nuduhake majas ...",
+      "topic": "Ngenali lelewaning basa ing cerkak"
+    },
+    {
+      "id": "BAH-C-34",
+      "indicator": "Mangerteni alur konflik cerkak",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alangan muncul nalika ban bocor"
+        },
+        {
+          "id": "B",
+          "text": "Latar wektu nalika Arga mlaku"
+        },
+        {
+          "id": "C",
+          "text": "Amanat sing diwenehake pangarang"
+        },
+        {
+          "id": "D",
+          "text": "Pambuka nalika Arga janji"
+        },
+        {
+          "id": "E",
+          "text": "Panyelesaian nalika obat tekan omah"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ban bocor lan kunci sing ora cocog dadi alangan sing nggawe tujuan Arga angel digayuh. Iki bagian pangrembakan konflik sadurunge ana pitulungan lan panyelesaian.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 34; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 34,
+      "indicator_text": "Mangerteni alur konflik cerkak",
+      "type": "PG",
+      "question": "Arga arep nggawa obat kanggo ibune. Sepedane bocor lan piranti sing digawa ora bisa digunakake kanggo ndandani. Ing bagean endi konflik wiwit katon?",
+      "topic": "Mangerteni alur konflik cerkak"
+    },
+    {
+      "id": "BAH-C-35",
+      "indicator": "Mangerteni makna gaya basa",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dheweke mlaku alon-alon tanpa tujuan"
+        },
+        {
+          "id": "B",
+          "text": "Dheweke owah dadi kidang"
+        },
+        {
+          "id": "C",
+          "text": "Mlayu banter amarga wedi"
+        },
+        {
+          "id": "D",
+          "text": "Dheweke kepengin nyekel kidang"
+        },
+        {
+          "id": "E",
+          "text": "Dheweke ora krungu swara apa-apa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tembung “kaya kidang” mbandhingake kecepetan mlayu. Ukara kasebut nggambarake paraga mlayu kanthi cepet amarga kaget utawa wedi; dudu owah dadi kidang kanthi harfiah.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 35; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 35,
+      "indicator_text": "Mangerteni makna gaya basa",
+      "type": "PG",
+      "question": "Ukara “Dheweke mlayu kaya kidang nalika krungu swara saka mburi” nduweni teges ...",
+      "topic": "Mangerteni makna gaya basa"
+    },
+    {
+      "id": "BAH-C-36",
+      "indicator": "Mangerteni panggambaran tokoh",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ora langsung liwat tumindak paraga"
+        },
+        {
+          "id": "B",
+          "text": "Langsung, amarga pangarang nyebut dheweke rajin"
+        },
+        {
+          "id": "C",
+          "text": "Liwat pepindhan"
+        },
+        {
+          "id": "D",
+          "text": "Liwat latar sosial wae"
+        },
+        {
+          "id": "E",
+          "text": "Liwat sudut pandang wong kapisan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pangarang ora langsung nyebut Joko rajin utawa tanggung jawab. Pamaca nyimpulake saka tumindake nyiapake kelas lan nulungi kanca, mula penokohan ora langsung.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 36; Materi Bab 2. Bahan ajar Bahasa Jawa SMKN 12 Malang, bab Crita Cekak (https://elearning.smkn12malang.sch.id/pluginfile.php/97309/mod_resource/content/2/Bahasa_Jawa_Siswa_Kelas_X_A.pdf); artikel Sabdāsāstra/UNS tentang unsur intrinsik cerkak (https://jurnal.uns.ac.id/sab/article/download/47804/29852).",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 36,
+      "indicator_text": "Mangerteni panggambaran tokoh",
+      "type": "PG",
+      "question": "Panganggit ora langsung nyebut Joko bocah sing sregep, nanging nuduhake dheweke teka luwih dhisik, nata kursi, lan mbantu kanca. Cara nggambarake watak kasebut yaiku ...",
+      "topic": "Mangerteni panggambaran tokoh"
+    },
+    {
+      "id": "BAH-C-37",
+      "indicator": "Nganalisis panggunaan ngoko alus miturut konteks",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paklik mau wis mangan saka pasar."
+        },
+        {
+          "id": "B",
+          "text": "Kowe mau wis mangan saka pasar."
+        },
+        {
+          "id": "C",
+          "text": "Aku mau wis rawuh saka pasar."
+        },
+        {
+          "id": "D",
+          "text": "Paklik mau wis rawuh saka pasar."
+        },
+        {
+          "id": "E",
+          "text": "Paklik mau sampun dhateng saking peken."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ukara kasebut nggunakake dhasar ngoko (“mau wis ... saka”) lan tembung krama inggil “rawuh” kanggo ngajeni Paklik. Campuran iki trep kanggo ngoko alus amarga tembung pakurmatan ditrapake marang wong sing diajeni, dudu kanggo ngunggahake tumindake awake dhewe.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 37; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 37,
+      "indicator_text": "Nganalisis panggunaan ngoko alus miturut konteks",
+      "type": "PG",
+      "question": "Sanajan wis akrab, Reno ngajeni Paklik nalika nyritakake tumindake. Ukara ngoko alus sing cocog yaiku ...",
+      "topic": "Nganalisis panggunaan ngoko alus miturut konteks"
+    },
+    {
+      "id": "BAH-C-38",
+      "indicator": "Ngenali panggunaan unggah-ungguh basa",
+      "level": "L1",
+      "options": [
+        {
+          "id": "A",
+          "text": "Basa walikan"
+        },
+        {
+          "id": "B",
+          "text": "Krama alus"
+        },
+        {
+          "id": "C",
+          "text": "Ngoko kasar"
+        },
+        {
+          "id": "D",
+          "text": "Basa rinengga tembang"
+        },
+        {
+          "id": "E",
+          "text": "Ngoko lugu"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tembung “kula”, “badhe”, “nyuwun pirsa”, “dhateng”, lan “panjenengan” mbentuk ukara krama alus. Ragam ora ditemtokake mung saka tembung sesulih, nanging saka pilihan tembung lan susunan ukara sakabehe.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 38; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 38,
+      "indicator_text": "Ngenali panggunaan unggah-ungguh basa",
+      "type": "PG",
+      "question": "Tembung “kula” lan “panjenengan” ing ukara “Kula badhe nyuwun pirsa dhateng panjenengan” nuduhake tataran basa ...",
+      "topic": "Ngenali panggunaan unggah-ungguh basa"
+    },
+    {
+      "id": "BAH-C-39",
+      "indicator": "Menganalisis unggah-ungguh basa miturut konteks",
+      "level": "L3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panjenengan teka saka ngendi, Pak? Aku kepengin ngerti."
+        },
+        {
+          "id": "B",
+          "text": "Kowe teka saka endi, Pak? Aku durung nate ketemu."
+        },
+        {
+          "id": "C",
+          "text": "Aku arep takon, Pak, omahmu neng endi? Aku mung penasaran."
+        },
+        {
+          "id": "D",
+          "text": "Panjenengan asalipun saking pundi, Pak?"
+        },
+        {
+          "id": "E",
+          "text": "He, jenengmu sapa? Aku durung ngerti jenengmu."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ukara “Panjenengan asalipun saking pundi, Pak?” nggunakake tembung krama kanggo nyapa lan takon marang tamu sing durung dikenal. Pilihan nganggo tembung ngoko utawa campuran ragam sing ora trep ora nuduhake pakurmatan sing padha.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 39; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 39,
+      "indicator_text": "Menganalisis unggah-ungguh basa miturut konteks",
+      "type": "PG",
+      "question": "Siswa arep miwiti pitakon marang tamu sekolah sing durung tau ditemoni. Tuturan pambuka sing paling ngajeni yaiku ...",
+      "topic": "Menganalisis unggah-ungguh basa miturut konteks"
+    },
+    {
+      "id": "BAH-C-40",
+      "indicator": "Nganalisis lan ngowahi panggunaan unggah-ungguh basa",
+      "level": "L2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panjenengan wis mangan durung, Bu?"
+        },
+        {
+          "id": "B",
+          "text": "Aku wis dhahar durung, Bu?"
+        },
+        {
+          "id": "C",
+          "text": "Panjenengan sampun dhahar dereng?"
+        },
+        {
+          "id": "D",
+          "text": "Kula sampun mangan, Bu?"
+        },
+        {
+          "id": "E",
+          "text": "Kowe wis mangan durung, Bu?"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“Panjenengan” ngajeni mitra tutur, “sampun” lan “dereng” minangka tembung krama, dene “dhahar” minangka tembung pakurmatan kanggo tumindake wong sing diajeni. Ukara iki njaga teges pitakon “wis mangan durung?” kanthi luwih jangkep.",
+      "source": "Kisi-kisi Bahasa Jawa nomor 40; Materi Bab 1. Rian Damariswara, Belajar Bahasa Daerah (Jawa), LIPI Press/BRIN 2020 (https://penerbit.brin.go.id/press/catalog/download/248/225/600?inline=1), bagian unggah-ungguh lan undha-usuk.",
+      "subject": "Bahasa Jawa",
+      "package": "C",
+      "indicator_id": 40,
+      "indicator_text": "Nganalisis lan ngowahi panggunaan unggah-ungguh basa",
+      "type": "PG",
+      "question": "Kepriye ukara ngoko “Kowe wis mangan durung, Bu?” yen diowahi dadi krama alus kanggo wong tuwa?",
+      "topic": "Nganalisis lan ngowahi panggunaan unggah-ungguh basa"
+    }
+  ]
+}
+

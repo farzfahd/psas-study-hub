@@ -33,6 +33,15 @@ npm run build
 npm run qa
 ```
 
+## Catatan penting
+
+1. Soal dibuat ulang dengan konteks dan redaksi berbeda; bukan salinan soal latihan di buku.
+2. Materi indikator 17–24 (silaturahmi dan adab bertetangga) memakai sumber eksternal karena tidak ditemukan cakupan rinci yang memadai dalam buku PAI XI dan XII yang diunggah. Sumber tersebut ditandai di pemetaan dan halaman materi.
+3. Ada ketidakkonsistenan tentang pendiri PERSIS pada sebagian ringkasan/soal latihan di buku PAI XII. Bank soal memakai keterangan bagian uraian yang lebih rinci dan konfirmasi portal resmi PERSIS: pendiri PERSIS adalah Haji Zamzam dan Haji Muhammad Yunus; Ahmad Hassan adalah tokoh/guru penting.
+4. Untuk SDI/SI, bank soal membedakan pendiri SDI (Haji Samanhudi) dan peran H.O.S. Tjokroaminoto dalam perkembangan Sarekat Islam.
+5. Konten disusun untuk latihan belajar, bukan untuk ujian berpengamanan tinggi atau penilaian resmi sekolah.
+
 ## Privasi
 
 Tidak ada login, data pribadi, backend, atau tracker analitik. Jawaban dan progres disimpan di browser melalui `localStorage`; progres dapat hilang jika data situs dihapus atau browser/perangkat berganti.
+

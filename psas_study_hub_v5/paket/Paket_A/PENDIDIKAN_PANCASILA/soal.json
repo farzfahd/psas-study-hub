@@ -1,0 +1,1489 @@
+{
+  "subject": "PENDIDIKAN_PANCASILA",
+  "package": "A",
+  "question_count": 40,
+  "questions": [
+    {
+      "id": "PEN-A-01",
+      "indicator": "Menjelaskan nilai Pancasila dari narasi",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persaingan agar budaya daerah tertentu menjadi paling dikenal"
+        },
+        {
+          "id": "B",
+          "text": "Kebebasan panitia mengurangi kelompok yang tidak populer"
+        },
+        {
+          "id": "C",
+          "text": "Menghargai martabat dan kesetaraan antarbudaya"
+        },
+        {
+          "id": "D",
+          "text": "Penyeragaman seluruh bentuk budaya agar mudah dipentaskan"
+        },
+        {
+          "id": "E",
+          "text": "Kepentingan kelompok mayoritas harus selalu didahulukan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kesetaraan waktu tampil dan larangan mengejek budaya lain menunjukkan penghormatan terhadap martabat manusia serta kesetaraan. Persatuan juga didukung, tetapi bukti yang paling langsung dalam narasi adalah sikap menghargai perbedaan secara setara.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 1; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 1,
+      "indicator_text": "Menjelaskan nilai Pancasila dari narasi",
+      "type": "PG",
+      "question": "Dalam program pertukaran budaya, siswa dari berbagai daerah menampilkan kesenian masing-masing. Panitia memastikan setiap kelompok memperoleh waktu tampil yang setara dan tidak ada budaya yang dijadikan bahan ejekan. Nilai yang paling jelas tampak adalah ...",
+      "topic": "Menjelaskan nilai Pancasila dari narasi"
+    },
+    {
+      "id": "PEN-A-02",
+      "indicator": "Menjelaskan nilai Pancasila dari narasi",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Musyawarah dan pertimbangan bijaksana"
+        },
+        {
+          "id": "B",
+          "text": "Menyerahkan seluruh keputusan kepada pihak luar"
+        },
+        {
+          "id": "C",
+          "text": "Mendahulukan kepentingan kelompok yang jumlahnya besar"
+        },
+        {
+          "id": "D",
+          "text": "Mengutamakan keputusan ketua tanpa diskusi"
+        },
+        {
+          "id": "E",
+          "text": "Membatasi pendapat agar rapat cepat selesai"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kesempatan menyampaikan alasan dan keputusan bersama merupakan inti nilai kerakyatan melalui musyawarah. Musyawarah bukan sekadar menghitung suara, melainkan mempertimbangkan kepentingan dan alasan secara bijaksana.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 2; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 2,
+      "indicator_text": "Menjelaskan nilai Pancasila dari narasi",
+      "type": "PG",
+      "question": "Dalam rapat OSIS, dua kelompok mengusulkan kegiatan berbeda. Ketua memberi waktu kepada setiap kelompok untuk menjelaskan alasan, lalu peserta menyepakati satu rancangan melalui musyawarah. Praktik tersebut terutama mencerminkan ...",
+      "topic": "Menjelaskan nilai Pancasila dari narasi"
+    },
+    {
+      "id": "PEN-A-03",
+      "indicator": "Menjelaskan tantangan bangsa Indonesia dalam kehidupan global",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peningkatan kerja sama antarnegara"
+        },
+        {
+          "id": "B",
+          "text": "Perluasan kesempatan pendidikan"
+        },
+        {
+          "id": "C",
+          "text": "Disinformasi yang memecah persatuan"
+        },
+        {
+          "id": "D",
+          "text": "Pertukaran budaya yang saling menghargai"
+        },
+        {
+          "id": "E",
+          "text": "Peningkatan mutu produk lokal"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Informasi palsu yang menyerang identitas kelompok dapat memicu prasangka dan konflik. Tantangan utamanya ialah disinformasi dan polarisasi, bukan pertukaran budaya yang sehat.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 3; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 3,
+      "indicator_text": "Menjelaskan tantangan bangsa Indonesia dalam kehidupan global",
+      "type": "PG",
+      "question": "Sebuah berita palsu tentang kelompok etnis tertentu tersebar luas melalui media sosial dan memicu saling curiga. Tantangan global yang paling tepat diidentifikasi dari peristiwa tersebut adalah ...",
+      "topic": "Menjelaskan tantangan bangsa Indonesia dalam kehidupan global"
+    },
+    {
+      "id": "PEN-A-04",
+      "indicator": "Menerapkan nilai Pancasila dalam cerita fiktif",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta teman baru mengubah logat supaya diterima"
+        },
+        {
+          "id": "B",
+          "text": "Menghentikan perundungan dan membela teman"
+        },
+        {
+          "id": "C",
+          "text": "Merekam kejadian lalu mengunggahnya agar pelaku dipermalukan"
+        },
+        {
+          "id": "D",
+          "text": "Membalas ejekan dengan hinaan terhadap daerah pelaku"
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan karena masalah tersebut bukan urusannya"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menghentikan perundungan dan membela teman melindungi martabat korban, menolak diskriminasi, serta membangun persatuan. Mengunggah video atau membalas hinaan justru dapat memperluas perundungan.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 4; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 4,
+      "indicator_text": "Menerapkan nilai Pancasila dalam cerita fiktif",
+      "type": "PG",
+      "question": "Raka melihat seorang teman baru diejek karena logat daerahnya. Tindakan yang paling sesuai dengan Pancasila adalah ...",
+      "topic": "Menerapkan nilai Pancasila dalam cerita fiktif"
+    },
+    {
+      "id": "PEN-A-05",
+      "indicator": "Menerapkan nilai Pancasila dari cerita",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memeriksa keamanan data sebelum memakai aplikasi"
+        },
+        {
+          "id": "B",
+          "text": "Menggunakan aplikasi karena berasal dari perusahaan terkenal"
+        },
+        {
+          "id": "C",
+          "text": "Menolak seluruh teknologi asing tanpa memeriksa manfaatnya"
+        },
+        {
+          "id": "D",
+          "text": "Menganggap perlindungan data tidak terkait nilai Pancasila"
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan data seluruh siswa agar fitur aplikasi berfungsi penuh"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Sikap kritis terhadap teknologi memanfaatkan peluang globalisasi sambil melindungi hak, martabat, dan kepentingan pengguna. Pancasila tidak mengharuskan menolak semua teknologi atau menerima semuanya tanpa penilaian.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 5; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 5,
+      "indicator_text": "Menerapkan nilai Pancasila dari cerita",
+      "type": "PG",
+      "question": "Sekolah menerima aplikasi belajar dari luar negeri. Aplikasi itu bermanfaat, tetapi meminta data pribadi siswa secara berlebihan. Sikap yang tepat adalah ...",
+      "topic": "Menerapkan nilai Pancasila dari cerita"
+    },
+    {
+      "id": "PEN-A-06",
+      "indicator": "Menerapkan nilai Pancasila dalam cerita fiktif",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengutamaan hasil dengan mengorbankan martabat anggota"
+        },
+        {
+          "id": "B",
+          "text": "Penyamaan tugas tanpa mempertimbangkan kondisi"
+        },
+        {
+          "id": "C",
+          "text": "Pemberian tugas ringan sebagai bentuk belas kasihan semata"
+        },
+        {
+          "id": "D",
+          "text": "Membagi tugas inklusif sesuai kemampuan"
+        },
+        {
+          "id": "E",
+          "text": "Pengecualian anggota yang dianggap tidak mampu"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Keadilan tidak selalu berarti semua orang mengerjakan tugas identik. Pembagian peran yang mempertimbangkan kondisi dan tetap menghargai kontribusi merupakan praktik inklusif dan adil.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 6; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 6,
+      "indicator_text": "Menerapkan nilai Pancasila dalam cerita fiktif",
+      "type": "PG",
+      "question": "Dalam tugas kelompok, satu anggota memiliki hambatan mobilitas. Kelompok membagi tugas dengan memberinya peran menyunting naskah dan mengelola data, sementara anggota lain menyiapkan alat peraga. Keputusan tersebut menunjukkan ...",
+      "topic": "Menerapkan nilai Pancasila dalam cerita fiktif"
+    },
+    {
+      "id": "PEN-A-07",
+      "indicator": "Menerapkan perilaku sesuai nilai Pancasila dalam tantangan globalisasi",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membeli produk lokal hanya karena tekanan kelompok"
+        },
+        {
+          "id": "B",
+          "text": "Mengajak masyarakat membenci semua produk luar"
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan kabar buruk tentang produsen asing"
+        },
+        {
+          "id": "D",
+          "text": "Meningkatkan mutu produk lokal secara sehat"
+        },
+        {
+          "id": "E",
+          "text": "Meminta larangan total terhadap seluruh produk luar tanpa kajian"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Meningkatkan mutu produk lokal secara sehat mendukung ekonomi dan kreativitas masyarakat tanpa menumbuhkan kebencian. Persaingan tidak perlu dihadapi melalui informasi palsu atau penolakan membabi buta terhadap produk luar.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 7; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 7,
+      "indicator_text": "Menerapkan perilaku sesuai nilai Pancasila dalam tantangan globalisasi",
+      "type": "PG",
+      "question": "Produk kerajinan lokal mulai kalah bersaing dengan barang impor murah. Langkah siswa yang paling mencerminkan Pancasila adalah ...",
+      "topic": "Menerapkan perilaku sesuai nilai Pancasila dalam tantangan globalisasi"
+    },
+    {
+      "id": "PEN-A-08",
+      "indicator": "Mencegah tantangan globalisasi sesuai nilai Pancasila",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyebarkan identitas pengirim untuk mendapat tekanan"
+        },
+        {
+          "id": "B",
+          "text": "Segera meneruskan tautan agar bantuan cepat terkumpul"
+        },
+        {
+          "id": "C",
+          "text": "Memeriksa sumber resmi sebelum membagikan tautan"
+        },
+        {
+          "id": "D",
+          "text": "Menganggap semua penggalangan dana daring sebagai penipuan"
+        },
+        {
+          "id": "E",
+          "text": "Mentransfer uang dalam jumlah kecil tanpa memeriksa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Verifikasi sumber mencegah penipuan dan menjaga bantuan tepat sasaran. Sikap kritis tidak berarti otomatis percaya atau otomatis menolak semua penggalangan daring.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 8; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 8,
+      "indicator_text": "Mencegah tantangan globalisasi sesuai nilai Pancasila",
+      "type": "PG",
+      "question": "Di grup kelas beredar tautan donasi bencana yang tidak mencantumkan penyelenggara dan rekening penerima berbeda-beda. Tindakan pencegahan yang paling tepat adalah ...",
+      "topic": "Mencegah tantangan globalisasi sesuai nilai Pancasila"
+    },
+    {
+      "id": "PEN-A-09",
+      "indicator": "Menganalisis tantangan kehidupan global",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Konten global tidak memiliki pengaruh terhadap identitas"
+        },
+        {
+          "id": "B",
+          "text": "Menjaga budaya berarti menolak belajar bahasa asing"
+        },
+        {
+          "id": "C",
+          "text": "Globalisasi selalu merusak budaya lokal sehingga harus dihentikan"
+        },
+        {
+          "id": "D",
+          "text": "Menerima manfaat global sambil menjaga budaya lokal"
+        },
+        {
+          "id": "E",
+          "text": "Semua budaya harus diganti dengan budaya yang paling populer"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kasus memperlihatkan dua dampak sekaligus. Respons yang sesuai adalah mengambil manfaat pertukaran budaya sambil memelihara dan mengembangkan identitas lokal, bukan isolasi atau penyeragaman.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 9; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 9,
+      "indicator_text": "Menganalisis tantangan kehidupan global",
+      "type": "PG",
+      "question": "Sebuah platform video menampilkan konten budaya populer global kepada remaja. Sebagian siswa mengenal musik dunia dan belajar bahasa baru, tetapi sebagian lain mulai menganggap bahasa daerahnya kuno dan enggan mempelajarinya. Analisis yang paling seimbang adalah ...",
+      "topic": "Menganalisis tantangan kehidupan global"
+    },
+    {
+      "id": "PEN-A-10",
+      "indicator": "Memecahkan dan memberi solusi tantangan globalisasi",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membalas unggahan dengan narasi yang lebih keras"
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan unggahan karena terjadi di luar sekolah"
+        },
+        {
+          "id": "C",
+          "text": "Melarang siswa membicarakan isu sosial"
+        },
+        {
+          "id": "D",
+          "text": "Verifikasi, lindungi korban, edukasi, dan laporkan"
+        },
+        {
+          "id": "E",
+          "text": "Menghapus semua akun media sosial siswa"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Solusi yang tepat memadukan verifikasi informasi, perlindungan pihak yang menjadi sasaran, edukasi literasi digital, dan pelaporan sesuai prosedur. Larangan menyeluruh atau pembalasan tidak menyelesaikan akar masalah.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 10; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 10,
+      "indicator_text": "Memecahkan dan memberi solusi tantangan globalisasi",
+      "type": "PG",
+      "question": "Siswa menemukan unggahan yang mengajak memusuhi warga pendatang berdasarkan kabar yang belum terverifikasi. Solusi sekolah yang paling lengkap adalah ...",
+      "topic": "Memecahkan dan memberi solusi tantangan globalisasi"
+    },
+    {
+      "id": "PEN-A-11",
+      "indicator": "Menyimpulkan sikap dalam menghadapi tantangan global",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya sikap (2) yang sesuai dengan Pancasila"
+        },
+        {
+          "id": "B",
+          "text": "Sikap (1) dan (3) terbuka secara selektif"
+        },
+        {
+          "id": "C",
+          "text": "Semua sikap dapat dibenarkan karena globalisasi bersifat bebas"
+        },
+        {
+          "id": "D",
+          "text": "Sikap (1) bertentangan dengan Pancasila karena menggunakan teknologi asing"
+        },
+        {
+          "id": "E",
+          "text": "Sikap (2) dan (4) sama-sama menunjukkan nasionalisme"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Keterbukaan yang selektif mengambil manfaat perkembangan global dengan tetap menjaga nilai dan identitas. Penolakan total dan penyebaran informasi tanpa verifikasi bukan sikap kritis.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 11; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 11,
+      "indicator_text": "Menyimpulkan sikap dalam menghadapi tantangan global",
+      "type": "PG",
+      "question": "Perhatikan pernyataan: (1) menerima teknologi baru setelah menilai manfaat dan risikonya; (2) menolak semua gagasan dari luar; (3) menjaga budaya lokal sambil berdialog dengan budaya lain; (4) menyebarkan informasi tanpa memeriksa sumber. Kesimpulan yang paling tepat adalah ...",
+      "topic": "Menyimpulkan sikap dalam menghadapi tantangan global"
+    },
+    {
+      "id": "PEN-A-12",
+      "indicator": "Menilai penerapan nilai-nilai Pancasila",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Musyawarah harus memberi ruang bagi pendapat berbeda"
+        },
+        {
+          "id": "B",
+          "text": "Tepat, sebab suara mayoritas menghapus hak pihak minoritas"
+        },
+        {
+          "id": "C",
+          "text": "Benar jika ketua terpilih memiliki nilai akademik tinggi"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada hubungan dengan nilai Pancasila"
+        },
+        {
+          "id": "E",
+          "text": "Tepat, karena kritik dapat mengganggu persatuan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Keputusan bersama tidak berarti membungkam pihak yang berbeda. Kerakyatan menuntut partisipasi dan pertimbangan yang bijaksana, sedangkan persatuan tetap dapat dijaga melalui dialog.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 12; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 12,
+      "indicator_text": "Menilai penerapan nilai-nilai Pancasila",
+      "type": "PG",
+      "question": "Dalam pemilihan ketua organisasi, calon yang kalah dilarang memberi pendapat dalam rapat berikutnya. Pengurus beralasan bahwa keputusan mayoritas harus ditaati. Penilaian paling tepat adalah ...",
+      "topic": "Menilai penerapan nilai-nilai Pancasila"
+    },
+    {
+      "id": "PEN-A-13",
+      "indicator": "Menjelaskan nilai Pancasila dalam menghadapi globalisasi",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Saring pengaruh global dengan tolok ukur nilai Pancasila"
+        },
+        {
+          "id": "B",
+          "text": "Semua pengaruh luar harus ditolak agar identitas tidak berubah"
+        },
+        {
+          "id": "C",
+          "text": "Setiap tren global wajib diikuti agar bangsa menjadi modern"
+        },
+        {
+          "id": "D",
+          "text": "Pengaruh global diterima hanya jika menguntungkan kelompok mayoritas"
+        },
+        {
+          "id": "E",
+          "text": "Budaya lokal tidak boleh mengalami perkembangan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pancasila menjadi kriteria untuk menilai pengaruh global. Menyaring bukan menutup diri, melainkan memilih dan mengadaptasi secara kritis.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 13; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 13,
+      "indicator_text": "Menjelaskan nilai Pancasila dalam menghadapi globalisasi",
+      "type": "PG",
+      "question": "Nilai Pancasila berfungsi sebagai penyaring pengaruh global. Makna pernyataan tersebut adalah ...",
+      "topic": "Menjelaskan nilai Pancasila dalam menghadapi globalisasi"
+    },
+    {
+      "id": "PEN-A-14",
+      "indicator": "Menjelaskan tujuan pengamalan Pancasila dalam bacaan",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari seluruh pembicaraan mengenai perbedaan"
+        },
+        {
+          "id": "B",
+          "text": "Membangun kerukunan dalam keberagaman"
+        },
+        {
+          "id": "C",
+          "text": "Menghilangkan identitas budaya masing-masing"
+        },
+        {
+          "id": "D",
+          "text": "Membuat semua peserta memiliki keyakinan yang sama"
+        },
+        {
+          "id": "E",
+          "text": "Menentukan kelompok yang paling berhak menggunakan fasilitas"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dialog bertujuan membangun kerukunan dengan menghormati perbedaan. Persatuan tidak mensyaratkan keseragaman agama atau budaya.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 14; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 14,
+      "indicator_text": "Menjelaskan tujuan pengamalan Pancasila dalam bacaan",
+      "type": "PG",
+      "question": "Sekolah mengadakan dialog lintas agama dan budaya untuk menyelesaikan kesalahpahaman antarkelompok. Tujuan utama pengamalan nilai Pancasila dalam kegiatan itu adalah ...",
+      "topic": "Menjelaskan tujuan pengamalan Pancasila dalam bacaan"
+    },
+    {
+      "id": "PEN-A-15",
+      "indicator": "Menilai bacaan agar tidak bertentangan dengan nilai Pancasila",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak kebijakan yang diskriminatif"
+        },
+        {
+          "id": "B",
+          "text": "Netral, karena pendidikan bukan urusan negara"
+        },
+        {
+          "id": "C",
+          "text": "Setuju, selama mayoritas mendukung kebijakan tersebut"
+        },
+        {
+          "id": "D",
+          "text": "Setuju, karena stabilitas selalu lebih penting daripada keadilan"
+        },
+        {
+          "id": "E",
+          "text": "Setuju, sebab persatuan hanya dapat tercapai melalui keseragaman"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Diskriminasi akses pendidikan bertentangan dengan martabat manusia dan keadilan. Dukungan mayoritas tidak otomatis menjadikan kebijakan yang diskriminatif sesuai Pancasila.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 15; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 15,
+      "indicator_text": "Menilai bacaan agar tidak bertentangan dengan nilai Pancasila",
+      "type": "PG",
+      "question": "Sebuah artikel menyatakan bahwa agar bangsa kuat, pemerintah perlu membatasi kesempatan pendidikan bagi kelompok minoritas dan mengutamakan kelompok mayoritas. Penilaian paling tepat berdasarkan Pancasila adalah ...",
+      "topic": "Menilai bacaan agar tidak bertentangan dengan nilai Pancasila"
+    },
+    {
+      "id": "PEN-A-16",
+      "indicator": "Merancang kegiatan nyata di sekolah",
+      "level": "C6",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat poster satu kali tanpa tindak lanjut"
+        },
+        {
+          "id": "B",
+          "text": "Menghukum semua siswa yang pernah meneruskan berita"
+        },
+        {
+          "id": "C",
+          "text": "Mengajarkan cek fakta dan mengevaluasi kebiasaan berbagi"
+        },
+        {
+          "id": "D",
+          "text": "Melarang semua siswa menggunakan internet di luar sekolah"
+        },
+        {
+          "id": "E",
+          "text": "Membuat lomba jumlah unggahan terbanyak"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Program literasi informasi yang mengajarkan cek fakta dan mengevaluasi kebiasaan berbagi secara berkala menghubungkan masalah dengan tujuan, kegiatan, dukungan, dan evaluasi. Larangan umum atau poster satu kali tidak cukup membangun keterampilan.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 16; Materi Unit A. Rujukan konseptual: Keputusan Kepala BPIP No. 55 Tahun 2024, Lampiran hlm. 21 (https://jdih.bpip.go.id/dokumen/download?id=2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf); BPIP, Ideologi Pancasila di Era Milenial (https://bpip.go.id/berita/ideologi-pancasila-di-era-milenial?page=3).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 16,
+      "indicator_text": "Merancang kegiatan nyata di sekolah",
+      "type": "PG",
+      "question": "Hasil survei OSIS menunjukkan banyak siswa tidak memeriksa kebenaran informasi sebelum membagikannya. Program yang paling layak dirancang untuk mengatasi masalah tersebut adalah ...",
+      "topic": "Merancang kegiatan nyata di sekolah"
+    },
+    {
+      "id": "PEN-A-17",
+      "indicator": "Menjelaskan hak dan kewajiban sesuai Pasal 27–34 UUD 1945",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya pejabat yang wajib menaati hukum"
+        },
+        {
+          "id": "B",
+          "text": "Pemerintah tidak perlu memberi perlakuan yang setara"
+        },
+        {
+          "id": "C",
+          "text": "Pekerjaan hanya menjadi hak warga yang tinggal di kota"
+        },
+        {
+          "id": "D",
+          "text": "Persamaan kedudukan di hadapan hukum dan pemerintahan"
+        },
+        {
+          "id": "E",
+          "text": "Semua warga berhak mengabaikan putusan pengadilan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pasal 27 ayat (1) mengatur persamaan kedudukan warga negara di dalam hukum dan pemerintahan sekaligus kewajiban menjunjung hukum dan pemerintahan.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 17; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 17,
+      "indicator_text": "Menjelaskan hak dan kewajiban sesuai Pasal 27–34 UUD 1945",
+      "type": "PG",
+      "question": "Pasal 27 ayat (1) UUD NRI Tahun 1945 menegaskan bahwa ...",
+      "topic": "Menjelaskan hak dan kewajiban sesuai Pasal 27–34 UUD 1945"
+    },
+    {
+      "id": "PEN-A-18",
+      "indicator": "Menjelaskan hak dan kewajiban sesuai Pasal 27–34 UUD 1945",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 30 ayat (2)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 29 ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 34 ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 32 ayat (1)"
+        },
+        {
+          "id": "E",
+          "text": "Pasal 31 ayat (1)"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Pasal 31 ayat (1) menyatakan setiap warga negara berhak mendapat pendidikan. Pasal 31 ayat (2) mengatur kewajiban mengikuti pendidikan dasar dan kewajiban pemerintah membiayainya.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 18; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 18,
+      "indicator_text": "Menjelaskan hak dan kewajiban sesuai Pasal 27–34 UUD 1945",
+      "type": "PG",
+      "question": "Hak setiap warga negara untuk memperoleh pendidikan secara tegas diatur dalam ...",
+      "topic": "Menjelaskan hak dan kewajiban sesuai Pasal 27–34 UUD 1945"
+    },
+    {
+      "id": "PEN-A-19",
+      "indicator": "Menganalisis penerapan pasal UUD 1945 di sekolah",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 30: warga ikut serta dalam usaha pertahanan dan keamanan negara"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 32: negara memajukan kebudayaan nasional dan memelihara bahasa daerah"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 34: negara memelihara fakir miskin dan mengembangkan jaminan sosial"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 33: perekonomian disusun sebagai usaha bersama dan sumber daya dikelola untuk kemakmuran rakyat"
+        },
+        {
+          "id": "E",
+          "text": "Pasal 28: kebebasan berserikat, berkumpul, dan mengeluarkan pendapat"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Pemilihan dan penyampaian gagasan berkaitan dengan kebebasan berserikat, berkumpul, dan mengeluarkan pikiran sebagaimana Pasal 28, dengan pelaksanaan yang mengikuti aturan.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 19; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "audit_note": "Kisi-kisi menetapkan C2, meskipun indikator menggunakan kata “menganalisis”. Level dipertahankan sesuai dokumen sumber; ketidaksesuaian dicatat untuk konfirmasi guru.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 19,
+      "indicator_text": "Menganalisis penerapan pasal UUD 1945 di sekolah",
+      "type": "PG",
+      "question": "Sekolah mengadakan pemilihan pengurus kelas. Semua siswa diberi kesempatan mencalonkan diri dan menyampaikan gagasan, sedangkan prosesnya mengikuti aturan yang disepakati. Prinsip konstitusional yang paling dekat dengan praktik tersebut adalah ...",
+      "topic": "Menganalisis penerapan pasal UUD 1945 di sekolah"
+    },
+    {
+      "id": "PEN-A-20",
+      "indicator": "Menilai pentingnya pemenuhan hak warga negara untuk keadilan sosial",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar pemerintah dapat menghindari pengawasan"
+        },
+        {
+          "id": "B",
+          "text": "Melindungi martabat dan mewujudkan kesempatan adil"
+        },
+        {
+          "id": "C",
+          "text": "Agar kewajiban warga negara tidak lagi diperlukan"
+        },
+        {
+          "id": "D",
+          "text": "Agar setiap konflik diselesaikan dengan hukuman berat"
+        },
+        {
+          "id": "E",
+          "text": "Agar satu kelompok memperoleh keistimewaan permanen"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pemenuhan hak melindungi martabat dan memungkinkan warga berpartisipasi serta memperoleh kesempatan yang adil. Hak tetap berjalan berdampingan dengan kewajiban.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 20; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 20,
+      "indicator_text": "Menilai pentingnya pemenuhan hak warga negara untuk keadilan sosial",
+      "type": "PG",
+      "question": "Mengapa pemenuhan hak warga negara perlu dijamin dalam kehidupan bernegara?",
+      "topic": "Menilai pentingnya pemenuhan hak warga negara untuk keadilan sosial"
+    },
+    {
+      "id": "PEN-A-21",
+      "indicator": "Menganalisis pengingkaran kewajiban bela negara",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perbuatan tersebut hanya persoalan pribadi antarpelajar"
+        },
+        {
+          "id": "B",
+          "text": "Tawuran merupakan cara menyampaikan aspirasi yang dilindungi tanpa batas"
+        },
+        {
+          "id": "C",
+          "text": "Bela negara hanya berlaku bagi anggota TNI sehingga pelajar tidak terlibat"
+        },
+        {
+          "id": "D",
+          "text": "Tawuran mengabaikan kewajiban menjaga ketertiban dan keselamatan umum"
+        },
+        {
+          "id": "E",
+          "text": "Kerusakan fasilitas tidak berkaitan dengan kehidupan warga"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tawuran dan perusakan mengancam keselamatan warga serta merusak fasilitas bersama. Sikap tersebut bertentangan dengan kewajiban menaati hukum dan ikut menjaga ketertiban sebagai bagian dari tanggung jawab bela negara; bela negara tidak terbatas pada tugas militer.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 21; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 21,
+      "indicator_text": "Menganalisis pengingkaran kewajiban bela negara",
+      "type": "PG",
+      "question": "Sekelompok pelajar melakukan tawuran dan merusak halte yang digunakan masyarakat. Analisis yang paling tepat adalah ...",
+      "topic": "Menganalisis pengingkaran kewajiban bela negara"
+    },
+    {
+      "id": "PEN-A-22",
+      "indicator": "Menerapkan pencegahan tindakan melawan hukum berdasarkan Pasal 27–34",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengajak warga menyerang kelompok tersebut lebih dahulu"
+        },
+        {
+          "id": "B",
+          "text": "Amankan bukti dan laporkan ancaman"
+        },
+        {
+          "id": "C",
+          "text": "Membalas dengan merusak fasilitas milik kelompok lain"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikan informasi karena belum terjadi kerusakan"
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan identitas semua anggota grup ke media sosial"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mengutamakan keselamatan, menyimpan bukti secara sah, dan melapor melalui jalur yang tepat merupakan pencegahan yang bertanggung jawab. Main hakim sendiri dapat menimbulkan pelanggaran baru.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 22; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 22,
+      "indicator_text": "Menerapkan pencegahan tindakan melawan hukum berdasarkan Pasal 27–34",
+      "type": "PG",
+      "question": "Warga menemukan rencana perusakan fasilitas umum dalam grup pesan. Tindakan pencegahan yang bertanggung jawab adalah ...",
+      "topic": "Menerapkan pencegahan tindakan melawan hukum berdasarkan Pasal 27–34"
+    },
+    {
+      "id": "PEN-A-23",
+      "indicator": "Menganalisis pelanggaran hak berdasarkan Pasal 27–34",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hak untuk mengubah dasar negara"
+        },
+        {
+          "id": "B",
+          "text": "Hak untuk memiliki sumber daya alam"
+        },
+        {
+          "id": "C",
+          "text": "Hak membentuk lembaga pertahanan"
+        },
+        {
+          "id": "D",
+          "text": "Hak untuk menentukan anggaran negara"
+        },
+        {
+          "id": "E",
+          "text": "Bebas dari diskriminasi karena agama"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Penolakan berdasarkan agama merupakan perlakuan diskriminatif. Pasal 28I ayat (2) menjamin bebas dari perlakuan diskriminatif; Pasal 28D juga memuat perlakuan yang sama di hadapan hukum dan hak atas perlakuan kerja yang adil.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 23; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 23,
+      "indicator_text": "Menganalisis pelanggaran hak berdasarkan Pasal 27–34",
+      "type": "PG",
+      "question": "Sebuah perusahaan menolak pelamar yang memenuhi syarat hanya karena agama yang dianutnya. Hak konstitusional yang paling langsung berkaitan dengan kasus tersebut adalah ...",
+      "topic": "Menganalisis pelanggaran hak berdasarkan Pasal 27–34"
+    },
+    {
+      "id": "PEN-A-24",
+      "indicator": "Menganalisis pelanggaran hak berdasarkan Pasal 27–34 UUD 1945",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hak untuk memperoleh pekerjaan tanpa diskriminasi"
+        },
+        {
+          "id": "B",
+          "text": "Hak untuk menjadi anggota TNI"
+        },
+        {
+          "id": "C",
+          "text": "Hak untuk menentukan anggaran pendidikan nasional"
+        },
+        {
+          "id": "D",
+          "text": "Hak untuk menguasai sumber daya alam"
+        },
+        {
+          "id": "E",
+          "text": "Hak atas pendidikan dan akses yang setara"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Hambatan fisik yang membuat siswa tidak dapat mengakses ruang belajar secara setara berkaitan dengan hak atas pendidikan (Pasal 31) dan hak memperoleh kemudahan/perlakuan khusus untuk mencapai persamaan dan keadilan (Pasal 28H ayat (2)).",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 24; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 24,
+      "indicator_text": "Menganalisis pelanggaran hak berdasarkan Pasal 27–34 UUD 1945",
+      "type": "PG",
+      "question": "Sebuah sekolah belum menyediakan jalur akses yang dapat digunakan siswa pengguna kursi roda, sehingga siswa tersebut tidak dapat mencapai ruang kelas tertentu secara mandiri. Hak yang paling langsung terdampak adalah ...",
+      "topic": "Menganalisis pelanggaran hak berdasarkan Pasal 27–34 UUD 1945"
+    },
+    {
+      "id": "PEN-A-25",
+      "indicator": "Menganalisis pengingkaran kewajiban yang dilakukan",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Warga harus menerima akibat karena saluran air digunakan bersama"
+        },
+        {
+          "id": "B",
+          "text": "Doni mengingkari kewajiban menjaga lingkungan"
+        },
+        {
+          "id": "C",
+          "text": "Tindakan tersebut tidak terkait kepentingan orang lain"
+        },
+        {
+          "id": "D",
+          "text": "Kerugian warga merupakan akibat yang tidak perlu diperhatikan"
+        },
+        {
+          "id": "E",
+          "text": "Doni hanya menggunakan hak milik pribadi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Membuang limbah ke saluran umum secara sengaja berarti mengabaikan tanggung jawab menjaga lingkungan dan membahayakan warga. Tindakan itu bertentangan dengan hak masyarakat atas lingkungan hidup yang baik dan sehat (Pasal 28H ayat (1)) serta kewajiban menghormati hak orang lain (Pasal 28J).",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 25; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 25,
+      "indicator_text": "Menganalisis pengingkaran kewajiban yang dilakukan",
+      "type": "PG",
+      "question": "Doni sengaja membuang limbah ke saluran air umum agar biaya pembuangan lebih murah. Warga sekitar kemudian mengalami gangguan kesehatan. Kesimpulan yang paling tepat adalah ...",
+      "topic": "Menganalisis pengingkaran kewajiban yang dilakukan"
+    },
+    {
+      "id": "PEN-A-26",
+      "indicator": "Membandingkan pelanggaran hak dan pengingkaran kewajiban",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peristiwa I tidak diskriminatif karena perpustakaan milik sekolah"
+        },
+        {
+          "id": "B",
+          "text": "Peristiwa I merupakan kewajiban; peristiwa II merupakan hak"
+        },
+        {
+          "id": "C",
+          "text": "Peristiwa II dibenarkan karena siswa meminjam buku"
+        },
+        {
+          "id": "D",
+          "text": "I melanggar hak; II mengabaikan kewajiban fasilitas"
+        },
+        {
+          "id": "E",
+          "text": "Keduanya hanya konflik pribadi tanpa kaitan hak dan kewajiban"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Peristiwa I menghalangi akses secara diskriminatif. Peristiwa II merupakan pengabaian tanggung jawab menjaga barang pinjaman dan fasilitas belajar.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 26; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 26,
+      "indicator_text": "Membandingkan pelanggaran hak dan pengingkaran kewajiban",
+      "type": "PG",
+      "question": "Perhatikan dua peristiwa. (I) Seorang siswa menghalangi temannya menggunakan perpustakaan karena perbedaan suku. (II) Siswa lain mencoret-coret buku perpustakaan yang dipinjamnya. Pernyataan yang tepat adalah ...",
+      "topic": "Membandingkan pelanggaran hak dan pengingkaran kewajiban"
+    },
+    {
+      "id": "PEN-A-27",
+      "indicator": "Membandingkan pelanggaran hak dan pengingkaran kewajiban",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kritik damai dilindungi; pemaksaan dan perusakan tidak"
+        },
+        {
+          "id": "B",
+          "text": "Warga yang tidak ikut demonstrasi tidak memiliki hak"
+        },
+        {
+          "id": "C",
+          "text": "Perusakan dibenarkan karena dilakukan bersama-sama"
+        },
+        {
+          "id": "D",
+          "text": "Semua tindakan demonstrasi pasti melanggar hukum"
+        },
+        {
+          "id": "E",
+          "text": "Kebebasan berpendapat berarti bebas memaksa orang lain"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Hak menyampaikan pendapat tidak menghapus hak orang lain. Kritik damai berbeda dari pemaksaan dan perusakan; dua tindakan terakhir harus dinilai berdasarkan hukum yang berlaku.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 27; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 27,
+      "indicator_text": "Membandingkan pelanggaran hak dan pengingkaran kewajiban",
+      "type": "PG",
+      "question": "Dalam demonstrasi, peserta menyampaikan kritik damai di ruang yang diizinkan. Pada saat yang sama, sekelompok orang memaksa warga lain ikut dan merusak kendaraan. Penilaian yang paling tepat adalah ...",
+      "topic": "Membandingkan pelanggaran hak dan pengingkaran kewajiban"
+    },
+    {
+      "id": "PEN-A-28",
+      "indicator": "Menyimpulkan sikap warga negara sesuai hak dan kewajibannya",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirim ancaman agar usulan pribadi diterima"
+        },
+        {
+          "id": "B",
+          "text": "Menyebarkan identitas pribadi pejabat yang berbeda pendapat"
+        },
+        {
+          "id": "C",
+          "text": "Ikut konsultasi dan menyampaikan alasan dengan tertib"
+        },
+        {
+          "id": "D",
+          "text": "Menolak seluruh kebijakan tanpa membaca rancangan"
+        },
+        {
+          "id": "E",
+          "text": "Menghalangi warga lain memasuki forum"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Partisipasi yang bertanggung jawab memadukan hak menyampaikan pendapat dengan kewajiban menghormati hak orang lain dan menjaga proses yang tertib.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 28; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 28,
+      "indicator_text": "Menyimpulkan sikap warga negara sesuai hak dan kewajibannya",
+      "type": "PG",
+      "question": "Pemerintah daerah membuka konsultasi publik untuk rancangan kebijakan transportasi. Sikap warga yang paling sesuai dengan hak dan kewajibannya adalah ...",
+      "topic": "Menyimpulkan sikap warga negara sesuai hak dan kewajibannya"
+    },
+    {
+      "id": "PEN-A-29",
+      "indicator": "Menyimpulkan sikap sesuai hak dan kewajiban warga negara",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak seluruh kegiatan bahasa daerah karena bahasa Indonesia adalah bahasa negara"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus kegiatan budaya agar tidak ada perbedaan"
+        },
+        {
+          "id": "C",
+          "text": "Mewajibkan satu bahasa daerah dipakai oleh seluruh warga sekolah"
+        },
+        {
+          "id": "D",
+          "text": "Membenarkan ejekan selama bertujuan melestarikan budaya"
+        },
+        {
+          "id": "E",
+          "text": "Melestarikan bahasa daerah tanpa merendahkan budaya lain"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Pasal 32 mengatur pemajuan kebudayaan nasional dan penghormatan/pemeliharaan bahasa daerah. Pelestarian budaya tidak boleh dilakukan dengan mengejek atau meniadakan hak kelompok lain; sikap yang tepat adalah melestarikan sekaligus menghormati keberagaman.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 29; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 29,
+      "indicator_text": "Menyimpulkan sikap sesuai hak dan kewajiban warga negara",
+      "type": "PG",
+      "question": "Sekelompok siswa mengusulkan pekan bahasa daerah di sekolah. Namun, mereka juga meminta semua kelas wajib memakai satu bahasa daerah dan mengejek siswa yang menggunakan bahasa Indonesia atau bahasa daerah lain. Sikap yang paling sesuai dengan hak dan kewajiban warga negara adalah ...",
+      "topic": "Menyimpulkan sikap sesuai hak dan kewajiban warga negara"
+    },
+    {
+      "id": "PEN-A-30",
+      "indicator": "Mengevaluasi sikap warga negara sesuai hak dan kewajibannya",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seluruh tindakan dibenarkan karena kritik merupakan hak warga"
+        },
+        {
+          "id": "B",
+          "text": "Kritik boleh; data pribadi orang lain harus dihormati"
+        },
+        {
+          "id": "C",
+          "text": "Guru kehilangan hak privasi ketika bekerja di sekolah"
+        },
+        {
+          "id": "D",
+          "text": "Membuka data pribadi tidak masalah jika kebijakan yang dikritik keliru"
+        },
+        {
+          "id": "E",
+          "text": "Kritik tersebut tidak boleh disampaikan dalam keadaan apa pun"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menyampaikan kritik secara bertanggung jawab merupakan bentuk partisipasi dan penggunaan hak berpendapat. Menyebarkan nomor pribadi untuk memicu serangan melanggar penghormatan terhadap hak, martabat, dan rasa aman orang lain; Pasal 28J mewajibkan setiap orang menghormati HAM orang lain.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 30; Materi Unit B. Rujukan primer: UUD NRI Tahun 1945, Pasal 27–34, JDIH DPR RI (https://jdih.dpr.go.id/index/uu1945); pasal relevan dijelaskan di pembahasan.",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 30,
+      "indicator_text": "Mengevaluasi sikap warga negara sesuai hak dan kewajibannya",
+      "type": "PG",
+      "question": "Seorang siswa mengkritik kebijakan sekolah dengan argumen dan data yang dapat diperiksa. Namun, ia juga mengunggah nomor telepon pribadi guru agar warganet menyerangnya. Penilaian yang paling tepat adalah ...",
+      "topic": "Mengevaluasi sikap warga negara sesuai hak dan kewajibannya"
+    },
+    {
+      "id": "PEN-A-31",
+      "indicator": "Menjelaskan macam-macam gotong royong",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sambatan"
+        },
+        {
+          "id": "B",
+          "text": "Kompetisi warga"
+        },
+        {
+          "id": "C",
+          "text": "Kerja individual"
+        },
+        {
+          "id": "D",
+          "text": "Musyawarah kebijakan"
+        },
+        {
+          "id": "E",
+          "text": "Ronda/siskamling"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ronda atau siskamling adalah partisipasi warga dalam menjaga keamanan lingkungan secara terjadwal. Sambatan lebih merujuk pada bantuan tenaga dalam pekerjaan atau kegiatan warga.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 31; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 31,
+      "indicator_text": "Menjelaskan macam-macam gotong royong",
+      "type": "PG",
+      "question": "Warga satu kampung menyusun jadwal bergilir untuk menjaga keamanan lingkungan pada malam hari. Bentuk kegiatan tersebut paling tepat disebut ...",
+      "topic": "Menjelaskan macam-macam gotong royong"
+    },
+    {
+      "id": "PEN-A-32",
+      "indicator": "Menjelaskan perilaku gotong royong",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan satu siswa menyelesaikan semua pekerjaan"
+        },
+        {
+          "id": "B",
+          "text": "Memilih tugas mudah untuk diri sendiri tanpa berdiskusi"
+        },
+        {
+          "id": "C",
+          "text": "Membagi tugas dan saling membantu"
+        },
+        {
+          "id": "D",
+          "text": "Menolak pendapat anggota yang berbeda"
+        },
+        {
+          "id": "E",
+          "text": "Mengambil hasil kerja teman tanpa memberi kontribusi"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Gotong royong melibatkan pembagian tanggung jawab, kerja sama, dan saling membantu. Membebankan pekerjaan kepada satu anggota tidak memenuhi prinsip tersebut.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 32; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 32,
+      "indicator_text": "Menjelaskan perilaku gotong royong",
+      "type": "PG",
+      "question": "Perilaku yang paling menunjukkan gotong royong dalam tugas kelompok adalah ...",
+      "topic": "Menjelaskan perilaku gotong royong"
+    },
+    {
+      "id": "PEN-A-33",
+      "indicator": "Menjelaskan nilai-nilai gotong royong",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dominasi anggota paling berpengaruh"
+        },
+        {
+          "id": "B",
+          "text": "Individualisme"
+        },
+        {
+          "id": "C",
+          "text": "Musyawarah dan saling menghargai"
+        },
+        {
+          "id": "D",
+          "text": "Persaingan mutlak"
+        },
+        {
+          "id": "E",
+          "text": "Kepatuhan tanpa alasan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mendengar pendapat sebelum menyepakati pembagian tugas menunjukkan musyawarah dan penghargaan terhadap anggota kelompok.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 33; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 33,
+      "indicator_text": "Menjelaskan nilai-nilai gotong royong",
+      "type": "PG",
+      "question": "Nilai gotong royong yang tampak ketika anggota kelompok mau mendengar usulan berbeda sebelum menetapkan pembagian tugas adalah ...",
+      "topic": "Menjelaskan nilai-nilai gotong royong"
+    },
+    {
+      "id": "PEN-A-34",
+      "indicator": "Mengaplikasikan tindakan yang mencerminkan gotong royong",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyediakan peran aman sesuai kemampuan"
+        },
+        {
+          "id": "B",
+          "text": "Diberi tugas yang tidak penting agar tidak mengganggu"
+        },
+        {
+          "id": "C",
+          "text": "Dijadikan penonton saja"
+        },
+        {
+          "id": "D",
+          "text": "Diminta tetap mengangkat agar semua tugas sama"
+        },
+        {
+          "id": "E",
+          "text": "Dibebaskan dari seluruh kegiatan tanpa diajak berdiskusi"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Partisipasi inklusif mempertimbangkan kemampuan dan keselamatan tanpa merendahkan kontribusi. Kesamaan tidak berarti semua orang harus melakukan tugas fisik yang sama.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 34; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 34,
+      "indicator_text": "Mengaplikasikan tindakan yang mencerminkan gotong royong",
+      "type": "PG",
+      "question": "Saat kegiatan bersih sekolah, seorang siswa tidak dapat mengangkat barang berat karena kondisi fisik. Kontribusi yang paling tepat adalah ...",
+      "topic": "Mengaplikasikan tindakan yang mencerminkan gotong royong"
+    },
+    {
+      "id": "PEN-A-35",
+      "indicator": "Menerapkan prinsip gotong royong",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menggunakan dana tanpa persetujuan kelas"
+        },
+        {
+          "id": "B",
+          "text": "Menetapkan jumlah wajib yang sama tanpa mempertimbangkan kemampuan"
+        },
+        {
+          "id": "C",
+          "text": "Mencatat dan melaporkan dana secara transparan"
+        },
+        {
+          "id": "D",
+          "text": "Mengumumkan nama siswa yang memberi sumbangan paling sedikit"
+        },
+        {
+          "id": "E",
+          "text": "Memberi hak suara hanya kepada penyumbang terbesar"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Transparansi dan kesukarelaan menjaga kepercayaan. Sumbangan tidak boleh menjadi alasan untuk membedakan martabat atau hak berpartisipasi siswa.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 35; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 35,
+      "indicator_text": "Menerapkan prinsip gotong royong",
+      "type": "PG",
+      "question": "Dana kegiatan kelas berasal dari sumbangan sukarela. Agar gotong royong tetap adil, pengurus sebaiknya ...",
+      "topic": "Menerapkan prinsip gotong royong"
+    },
+    {
+      "id": "PEN-A-36",
+      "indicator": "Menerapkan sikap sesuai prinsip gotong royong",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyetujui agar bantuan terlihat transparan"
+        },
+        {
+          "id": "B",
+          "text": "Mengunggah semua data tanpa izin"
+        },
+        {
+          "id": "C",
+          "text": "Menolak seluruh bantuan karena ada risiko privasi"
+        },
+        {
+          "id": "D",
+          "text": "Melaporkan dana sambil menjaga privasi"
+        },
+        {
+          "id": "E",
+          "text": "Memberikan data hanya kepada siswa yang paling populer"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Akuntabilitas tidak mengharuskan membuka data pribadi penerima. Informasi penggunaan dana dan kriteria dapat dilaporkan tanpa mengorbankan privasi dan martabat.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 36; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 36,
+      "indicator_text": "Menerapkan sikap sesuai prinsip gotong royong",
+      "type": "PG",
+      "question": "Kelompok siswa merancang penggalangan bantuan. Salah satu anggota mengusulkan agar daftar penerima dipublikasikan lengkap dengan nomor telepon dan alamat rumah. Tanggapan yang tepat adalah ...",
+      "topic": "Menerapkan sikap sesuai prinsip gotong royong"
+    },
+    {
+      "id": "PEN-A-37",
+      "indicator": "Merefleksi manfaat gotong royong",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tugas berat harus selalu diberikan kepada siswa yang kuat"
+        },
+        {
+          "id": "B",
+          "text": "Evaluasi tidak diperlukan setelah kegiatan selesai"
+        },
+        {
+          "id": "C",
+          "text": "Siswa yang keberatan tidak memahami arti kerja sama"
+        },
+        {
+          "id": "D",
+          "text": "Kegiatan berhasil sepenuhnya karena halaman bersih"
+        },
+        {
+          "id": "E",
+          "text": "Hasil tercapai, tetapi pembagian tugas perlu diperbaiki"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Keberhasilan tidak hanya dinilai dari hasil fisik. Proses, pemerataan beban, keselamatan, dan pengalaman peserta juga perlu dievaluasi.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 37; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 37,
+      "indicator_text": "Merefleksi manfaat gotong royong",
+      "type": "PG",
+      "question": "Setelah kerja bakti, halaman menjadi bersih, tetapi beberapa siswa merasa selalu mendapat tugas berat karena pembagian tidak dibicarakan. Refleksi yang paling tepat adalah ...",
+      "topic": "Merefleksi manfaat gotong royong"
+    },
+    {
+      "id": "PEN-A-38",
+      "indicator": "Mengevaluasi sikap sesuai prinsip gotong royong",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak perlu diperbaiki jika proyek selesai tepat waktu"
+        },
+        {
+          "id": "B",
+          "text": "Pembagian tugas perlu dimusyawarahkan"
+        },
+        {
+          "id": "C",
+          "text": "Sudah ideal karena ketua selalu berhak menentukan semua tugas"
+        },
+        {
+          "id": "D",
+          "text": "Semua anggota harus mendapat tugas identik tanpa mempertimbangkan kemampuan"
+        },
+        {
+          "id": "E",
+          "text": "Ketua harus menyerahkan seluruh tugas kepada guru"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pembagian sesuai kemampuan adalah langkah positif, tetapi gotong royong juga menuntut partisipasi, komunikasi, dan keputusan yang dapat diterima anggota.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 38; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 38,
+      "indicator_text": "Mengevaluasi sikap sesuai prinsip gotong royong",
+      "type": "PG",
+      "question": "Dalam proyek kelas, ketua membagikan tugas berdasarkan kemampuan anggota, tetapi tidak meminta persetujuan dan tidak membuka ruang keberatan. Evaluasi yang paling tepat adalah ...",
+      "topic": "Mengevaluasi sikap sesuai prinsip gotong royong"
+    },
+    {
+      "id": "PEN-A-39",
+      "indicator": "Mengevaluasi kegiatan gotong royong dalam wacana",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panitia boleh melakukan apa saja demi target kegiatan"
+        },
+        {
+          "id": "B",
+          "text": "Kegiatan sudah berhasil karena area sekolah bersih"
+        },
+        {
+          "id": "C",
+          "text": "Sampah campuran selalu lebih mudah didaur ulang"
+        },
+        {
+          "id": "D",
+          "text": "Pembuangan di luar sekolah tidak berpengaruh terhadap lingkungan"
+        },
+        {
+          "id": "E",
+          "text": "Sampah dipindahkan; pengelolaannya perlu diperbaiki"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Evaluasi perlu mempertimbangkan dampak menyeluruh. Memindahkan sampah ke tempat lain tidak menyelesaikan masalah lingkungan dan dapat menimbulkan dampak baru.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 39; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 39,
+      "indicator_text": "Mengevaluasi kegiatan gotong royong dalam wacana",
+      "type": "PG",
+      "question": "Kegiatan pengumpulan sampah berhasil mengurangi sampah di satu area. Namun, panitia membuang sampah campuran ke lahan kosong di luar sekolah. Penilaian yang paling tepat adalah ...",
+      "topic": "Mengevaluasi kegiatan gotong royong dalam wacana"
+    },
+    {
+      "id": "PEN-A-40",
+      "indicator": "Mengevaluasi kegiatan gotong royong",
+      "level": "C5",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluasi beban, rotasi tutor, dan batasi durasi"
+        },
+        {
+          "id": "B",
+          "text": "Menghentikan semua kegiatan saling membantu"
+        },
+        {
+          "id": "C",
+          "text": "Menganggap penurunan nilai sebagai pengorbanan yang harus diterima"
+        },
+        {
+          "id": "D",
+          "text": "Membiarkan tutor yang tidak sanggup keluar tanpa pengganti"
+        },
+        {
+          "id": "E",
+          "text": "Mewajibkan tutor menambah jam tanpa dukungan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gotong royong harus berkelanjutan dan adil. Rotasi, batas beban, dan dukungan menjaga manfaat program tanpa membebani sebagian siswa secara berlebihan.",
+      "source": "Kisi-kisi Pendidikan Pancasila nomor 40; Materi Unit C. Rujukan penguatan karakter: Panduan Model Penguatan Pendidikan Karakter Kemendikbud (https://repositori.kemdikbud.go.id/24188/1/Panduan%20Model%20Penguatan%20Pendidikan%20Karakter%202019.pdf).",
+      "subject": "Pendidikan Pancasila",
+      "package": "A",
+      "indicator_id": 40,
+      "indicator_text": "Mengevaluasi kegiatan gotong royong",
+      "type": "PG",
+      "question": "Sekolah mengadakan program bantuan belajar antarteman. Program berlangsung rutin, tetapi siswa yang menjadi tutor mulai kelelahan dan nilai belajarnya turun. Perbaikan paling tepat adalah ...",
+      "topic": "Mengevaluasi kegiatan gotong royong"
+    }
+  ]
+}
+

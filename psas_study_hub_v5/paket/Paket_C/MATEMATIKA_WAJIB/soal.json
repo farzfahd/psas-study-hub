@@ -1,0 +1,1313 @@
+{
+  "subject": "MATEMATIKA_WAJIB",
+  "package": "C",
+  "question_count": 35,
+  "questions": [
+    {
+      "id": "MAT-C-01",
+      "type": "PG",
+      "indicator": "Menganalisis kedudukan dua garis dalam ruang",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bersilangan"
+        },
+        {
+          "id": "B",
+          "text": "Berimpit"
+        },
+        {
+          "id": "C",
+          "text": "Terletak pada satu bidang"
+        },
+        {
+          "id": "D",
+          "text": "Berpotongan tegak lurus"
+        },
+        {
+          "id": "E",
+          "text": "Sejajar"
+        }
+      ],
+      "answer": "E",
+      "explanation": "AD dan FG merupakan dua rusuk kubus yang memiliki arah sama dan tidak berpotongan, sehingga keduanya sejajar.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Perhatikan kubus ABCD.EFGH. Hubungan garis AD terhadap garis FG adalah ...",
+      "topic": "Menganalisis kedudukan dua garis dalam ruang",
+      "package": "C",
+      "indicator_id": 1
+    },
+    {
+      "id": "MAT-C-02",
+      "type": "PG",
+      "indicator": "Menentukan kedudukan titik terhadap bidang",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "E"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "H"
+        },
+        {
+          "id": "E",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Titik E terletak pada bidang atas EFGH dan berada di luar bidang alas ABCD. Titik A, C, dan D terletak pada bidang ABCD.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Pada kubus ABCD.EFGH, titik yang berada di luar bidang ABCD sekaligus berada pada bidang EFGH ialah ...",
+      "topic": "Menentukan kedudukan titik terhadap bidang",
+      "package": "C",
+      "indicator_id": 2
+    },
+    {
+      "id": "MAT-C-03",
+      "type": "PG",
+      "indicator": "Menentukan kedudukan garis terhadap bidang",
+      "level": "C2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memotong bidang pada satu titik"
+        },
+        {
+          "id": "B",
+          "text": "Berimpit dengan diagonal AC"
+        },
+        {
+          "id": "C",
+          "text": "Terletak seluruhnya pada bidang"
+        },
+        {
+          "id": "D",
+          "text": "Sejajar bidang ABCD"
+        },
+        {
+          "id": "E",
+          "text": "Tegak lurus bidang"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Rusuk pada bidang atas kubus sejajar dengan bidang alas karena tidak memiliki titik persekutuan dengan bidang ABCD dan arahnya sejajar dengan garis pada bidang itu.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Rusuk EH pada kubus ABCD.EFGH terhadap bidang ABCD berkedudukan ...",
+      "topic": "Menentukan kedudukan garis terhadap bidang",
+      "package": "C",
+      "indicator_id": 3
+    },
+    {
+      "id": "MAT-C-04",
+      "type": "PG",
+      "indicator": "Menentukan hubungan dua garis dalam ruang",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bersilangan"
+        },
+        {
+          "id": "B",
+          "text": "Sejajar"
+        },
+        {
+          "id": "C",
+          "text": "Berpotongan tegak lurus"
+        },
+        {
+          "id": "D",
+          "text": "Berimpit"
+        },
+        {
+          "id": "E",
+          "text": "Berpotongan pada satu titik"
+        }
+      ],
+      "answer": "B",
+      "explanation": "AE, DH, BF, dan CG adalah rusuk-rusuk tegak kubus dengan arah yang sama. Setiap pasangan rusuk tegak yang berbeda adalah sejajar.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Pada kubus ABCD.EFGH, pasangan garis BF dan CG merupakan dua garis ...",
+      "topic": "Menentukan hubungan dua garis dalam ruang",
+      "package": "C",
+      "indicator_id": 4
+    },
+    {
+      "id": "MAT-C-05",
+      "type": "PG",
+      "indicator": "Menghitung jarak dua titik dalam ruang",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "13 satuan"
+        },
+        {
+          "id": "B",
+          "text": "14 satuan"
+        },
+        {
+          "id": "C",
+          "text": "16 satuan"
+        },
+        {
+          "id": "D",
+          "text": "11 satuan"
+        },
+        {
+          "id": "E",
+          "text": "12 satuan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gunakan rumus jarak tiga dimensi: √[(3−0)²+(5−1)²+(14−2)²] = 13 satuan.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Diketahui titik P(0, 1, 2) dan Q(3, 5, 14). Panjang ruas garis PQ adalah ...",
+      "topic": "Menghitung jarak dua titik dalam ruang",
+      "package": "C",
+      "indicator_id": 5
+    },
+    {
+      "id": "MAT-C-06",
+      "type": "PG",
+      "indicator": "Menghitung jarak titik ke garis",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 satuan"
+        },
+        {
+          "id": "B",
+          "text": "15 satuan"
+        },
+        {
+          "id": "C",
+          "text": "17 satuan"
+        },
+        {
+          "id": "D",
+          "text": "8 satuan"
+        },
+        {
+          "id": "E",
+          "text": "16 satuan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kaki tegak lurus pada sumbu-x adalah H(0,0,0). Maka PH = √(8²+15²) = 17 satuan.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Titik P(0, 8, 15) dan garis ℓ adalah sumbu-x. Jarak titik P ke garis ℓ adalah ...",
+      "topic": "Menghitung jarak titik ke garis",
+      "package": "C",
+      "indicator_id": 6
+    },
+    {
+      "id": "MAT-C-07",
+      "type": "PG",
+      "indicator": "Menghitung jarak titik ke bidang",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 satuan"
+        },
+        {
+          "id": "B",
+          "text": "5 satuan"
+        },
+        {
+          "id": "C",
+          "text": "3 satuan"
+        },
+        {
+          "id": "D",
+          "text": "9 satuan"
+        },
+        {
+          "id": "E",
+          "text": "2 satuan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bidang z=-2 sejajar bidang XY. Jarak tegak lurus hanya selisih koordinat z, yaitu |-5−(-2)| = 3.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Titik P(-1, 4, -5) berada di luar bidang z = -2. Jarak terpendek P ke bidang tersebut adalah ...",
+      "topic": "Menghitung jarak titik ke bidang",
+      "package": "C",
+      "indicator_id": 7
+    },
+    {
+      "id": "MAT-C-08",
+      "type": "PG",
+      "indicator": "Menghitung jarak titik ke bidang alas limas",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 cm"
+        },
+        {
+          "id": "B",
+          "text": "10 cm"
+        },
+        {
+          "id": "C",
+          "text": "12 cm"
+        },
+        {
+          "id": "D",
+          "text": "15 cm"
+        },
+        {
+          "id": "E",
+          "text": "8 cm"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Jarak titik puncak ke bidang alas adalah ruas garis yang tegak lurus bidang alas, yaitu tinggi limas. Nilainya 15 cm.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Limas segi empat beraturan mempunyai sisi alas 8 cm dan tinggi 15 cm. Puncak tepat di atas pusat alas. Jarak puncak ke bidang alas ialah ...",
+      "topic": "Menghitung jarak titik ke bidang alas limas",
+      "package": "C",
+      "indicator_id": 8
+    },
+    {
+      "id": "MAT-C-09",
+      "type": "PG",
+      "indicator": "Menghitung jarak antara dua rusuk balok",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm"
+        },
+        {
+          "id": "C",
+          "text": "15 cm"
+        },
+        {
+          "id": "D",
+          "text": "9 cm"
+        },
+        {
+          "id": "E",
+          "text": "2 cm"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ruas BC menghubungkan titik pada AB ke titik pada CG serta tegak lurus terhadap kedua rusuk tersebut. Jadi jaraknya BC=7 cm.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Balok ABCD.EFGH mempunyai AB=8 cm, BC=7 cm, dan AE=9 cm. Jarak antara rusuk AB dan CG adalah ...",
+      "topic": "Menghitung jarak antara dua rusuk balok",
+      "package": "C",
+      "indicator_id": 9
+    },
+    {
+      "id": "MAT-C-10",
+      "type": "PG",
+      "indicator": "Menghitung jarak garis ke bidang",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 cm"
+        },
+        {
+          "id": "B",
+          "text": "9 cm"
+        },
+        {
+          "id": "C",
+          "text": "7 cm"
+        },
+        {
+          "id": "D",
+          "text": "4 cm"
+        },
+        {
+          "id": "E",
+          "text": "18 cm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "EF sejajar bidang ABCD. Jaraknya sama dengan tinggi balok AE, yaitu 9 cm.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Pada balok ABCD.EFGH, tinggi AE=9 cm. Jarak rusuk EF ke bidang alas ABCD adalah ...",
+      "topic": "Menghitung jarak garis ke bidang",
+      "package": "C",
+      "indicator_id": 10
+    },
+    {
+      "id": "MAT-C-11",
+      "type": "PG",
+      "indicator": "Menghitung jarak dua bidang sejajar",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "5 cm"
+        },
+        {
+          "id": "D",
+          "text": "9 cm"
+        },
+        {
+          "id": "E",
+          "text": "12 cm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kedua bidang merupakan alas dan atap balok. Ruas AE tegak lurus terhadap kedua bidang; panjangnya sama dengan tinggi balok, 7 cm.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 2,
+      "question": "Bidang ABCD dan EFGH pada sebuah balok sejajar. Jika tinggi balok 7 cm, jarak kedua bidang adalah ...",
+      "topic": "Menghitung jarak dua bidang sejajar",
+      "package": "C",
+      "indicator_id": 11
+    },
+    {
+      "id": "MAT-C-12",
+      "type": "PG",
+      "indicator": "Menerapkan permutasi dengan syarat posisi",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "720"
+        },
+        {
+          "id": "B",
+          "text": "40320"
+        },
+        {
+          "id": "C",
+          "text": "2520"
+        },
+        {
+          "id": "D",
+          "text": "5040"
+        },
+        {
+          "id": "E",
+          "text": "5760"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Posisi paling kanan sudah tetap untuk satu peserta. Sisa 7 orang disusun dalam (8-1)! = 5040 cara.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 2,
+      "question": "8 peserta akan berbaris untuk foto. Satu peserta tertentu harus berada di posisi paling kanan. Banyak susunan barisan yang mungkin adalah ...",
+      "topic": "Menerapkan permutasi dengan syarat posisi",
+      "package": "C",
+      "indicator_id": 12
+    },
+    {
+      "id": "MAT-C-13",
+      "type": "PG",
+      "indicator": "Menerapkan kombinasi dengan anggota wajib",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "3024"
+        },
+        {
+          "id": "B",
+          "text": "252"
+        },
+        {
+          "id": "C",
+          "text": "136"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        },
+        {
+          "id": "E",
+          "text": "126"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Satu anggota sudah pasti masuk. Pilih 4 anggota lain dari 9 siswa: C(9,4) = 126. Urutan anggota tim tidak diperhatikan.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 2,
+      "question": "Dari 10 siswa dipilih tim beranggotakan 5 orang. Jika seorang siswa tertentu wajib menjadi anggota, banyak tim yang dapat dibentuk adalah ...",
+      "topic": "Menerapkan kombinasi dengan anggota wajib",
+      "package": "C",
+      "indicator_id": 13
+    },
+    {
+      "id": "MAT-C-14",
+      "type": "PG",
+      "indicator": "Menghitung bilangan tanpa pengulangan angka",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "1680"
+        },
+        {
+          "id": "B",
+          "text": "4096"
+        },
+        {
+          "id": "C",
+          "text": "1800"
+        },
+        {
+          "id": "D",
+          "text": "1656"
+        },
+        {
+          "id": "E",
+          "text": "70"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Empat posisi diisi berurutan tanpa pengulangan: 8×(8−1)×(8−2)×(8−3) = 1680.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 2,
+      "question": "Banyak bilangan 4 digit yang dapat dibentuk dari 8 angka berbeda tanpa pengulangan ialah ...",
+      "topic": "Menghitung bilangan tanpa pengulangan angka",
+      "package": "C",
+      "indicator_id": 14
+    },
+    {
+      "id": "MAT-C-15",
+      "type": "PG",
+      "indicator": "Menghitung susunan kode dengan larangan",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "708"
+        },
+        {
+          "id": "B",
+          "text": "738"
+        },
+        {
+          "id": "C",
+          "text": "720"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        },
+        {
+          "id": "E",
+          "text": "840"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Angka yang tersedia setelah larangan berjumlah 7 dan mencakup 0. Digit pertama memiliki 6 pilihan bukan nol. Tiga posisi berikutnya diisi tanpa pengulangan: 6×(6)×(5)×(4) = 720.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 2,
+      "question": "Kode akses terdiri atas 4 digit berbeda yang dipilih dari angka 0 sampai 7. Angka 4 tidak boleh dipakai dan digit pertama tidak boleh 0. Banyak kode yang dapat dibuat adalah ...",
+      "topic": "Menghitung susunan kode dengan larangan",
+      "package": "C",
+      "indicator_id": 15
+    },
+    {
+      "id": "MAT-C-16",
+      "type": "PG",
+      "indicator": "Menerapkan permutasi dengan syarat berdampingan",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "720"
+        },
+        {
+          "id": "B",
+          "text": "120"
+        },
+        {
+          "id": "C",
+          "text": "480"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        },
+        {
+          "id": "E",
+          "text": "240"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Anggap dua buku sebagai satu blok. Ada 5 unit yang dapat disusun (5)! cara, sedangkan dua buku di dalam blok dapat bertukar posisi 2! cara. Total 2×(5)! = 240.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 2,
+      "question": "6 buku berbeda disusun berjajar. Dua buku tertentu harus selalu berdampingan. Banyak susunan yang mungkin adalah ...",
+      "topic": "Menerapkan permutasi dengan syarat berdampingan",
+      "package": "C",
+      "indicator_id": 16
+    },
+    {
+      "id": "MAT-C-17",
+      "type": "PG",
+      "indicator": "Menerapkan permutasi siklis bersyarat",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        },
+        {
+          "id": "E",
+          "text": "14"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Semua susunan melingkar: (5-1)!=24. Jika dua orang berdampingan, anggap sebagai satu blok: 2×(5-2)!=12. Jadi yang tidak berdampingan = 24−12=12.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 2,
+      "question": "5 orang duduk melingkar mengelilingi meja bundar. Dua orang tertentu tidak boleh duduk berdampingan. Banyak susunan yang mungkin adalah ...",
+      "topic": "Menerapkan permutasi siklis bersyarat",
+      "package": "C",
+      "indicator_id": 17
+    },
+    {
+      "id": "MAT-C-18",
+      "type": "PG",
+      "indicator": "Menentukan peluang dari ruang sampel",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "1/12"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        },
+        {
+          "id": "E",
+          "text": "3/8"
+        }
+      ],
+      "answer": "A",
+      "explanation": "P(gambar)=1/2. Dari 8 angka pada spinner, separuhnya genap, sehingga P(genap)=1/2. Karena kedua percobaan independen, peluang gabungan =1/2×1/2=1/4.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Sebuah koin seimbang dilempar bersamaan dengan spinner bernomor 1 sampai 8. Peluang memperoleh sisi gambar pada koin dan angka genap pada spinner adalah ...",
+      "topic": "Menentukan peluang dari ruang sampel",
+      "package": "C",
+      "indicator_id": 18
+    },
+    {
+      "id": "MAT-C-19",
+      "type": "PG",
+      "indicator": "Menentukan peluang pelemparan dua dadu",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4"
+        },
+        {
+          "id": "B",
+          "text": "1/6"
+        },
+        {
+          "id": "C",
+          "text": "1/18"
+        },
+        {
+          "id": "D",
+          "text": "1/9"
+        },
+        {
+          "id": "E",
+          "text": "1/12"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ada 4 pasangan berurutan yang jumlahnya 5, dari 36 hasil sama mungkin. Jadi peluangnya 4/36 = 1/9.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Dua dadu seimbang dilempar bersamaan. Peluang jumlah mata dadu sama dengan 5 adalah ...",
+      "topic": "Menentukan peluang pelemparan dua dadu",
+      "package": "C",
+      "indicator_id": 19
+    },
+    {
+      "id": "MAT-C-20",
+      "type": "PG",
+      "indicator": "Menentukan peluang kejadian majemuk",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/12"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "1/6"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        },
+        {
+          "id": "E",
+          "text": "1/2"
+        }
+      ],
+      "answer": "C",
+      "explanation": "P(koin angka)=1/2. Banyak angka dadu yang memenuhi syarat adalah 2 dari 6, jadi P(dadu)=2/6. Karena independen, peluangnya 1/2×2/6=1/6.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Sebuah koin dan sebuah dadu seimbang dilempar sekali. Peluang koin menunjukkan angka dan dadu menunjukkan bilangan kurang dari 3 adalah ...",
+      "topic": "Menentukan peluang kejadian majemuk",
+      "package": "C",
+      "indicator_id": 20
+    },
+    {
+      "id": "MAT-C-21",
+      "type": "PG",
+      "indicator": "Menerapkan peluang gabungan",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,17"
+        },
+        {
+          "id": "B",
+          "text": "0,85"
+        },
+        {
+          "id": "C",
+          "text": "0,55"
+        },
+        {
+          "id": "D",
+          "text": "0,95"
+        },
+        {
+          "id": "E",
+          "text": "0,10"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gunakan P(A∪B)=P(A)+P(B)−P(A∩B)=0.70+0.25−0.10=0.85.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Diketahui P(A)=0.70, P(B)=0.25, dan P(A∩B)=0.10. Nilai P(A∪B) adalah ...",
+      "topic": "Menerapkan peluang gabungan",
+      "package": "C",
+      "indicator_id": 21
+    },
+    {
+      "id": "MAT-C-22",
+      "type": "PG",
+      "indicator": "Menentukan peluang pengambilan kartu",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/26"
+        },
+        {
+          "id": "B",
+          "text": "1/13"
+        },
+        {
+          "id": "C",
+          "text": "1/52"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        },
+        {
+          "id": "E",
+          "text": "1/26"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Terdapat 2 kartu yang memenuhi (satu dari masing-masing jenis warna), dari 52 kartu. Peluang =2/52=1/26.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Satu kartu diambil acak dari 52 kartu remi standar tanpa joker. Peluang terambil kartu ratu hitam adalah ...",
+      "topic": "Menentukan peluang pengambilan kartu",
+      "package": "C",
+      "indicator_id": 22
+    },
+    {
+      "id": "MAT-C-23",
+      "type": "PG",
+      "indicator": "Menentukan peluang kejadian dan komplemen",
+      "level": "C4",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/12"
+        },
+        {
+          "id": "B",
+          "text": "31/36"
+        },
+        {
+          "id": "C",
+          "text": "5/6"
+        },
+        {
+          "id": "D",
+          "text": "35/36"
+        },
+        {
+          "id": "E",
+          "text": "11/12"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Lebih cepat menggunakan komplemen. Hasil yang tidak memenuhi adalah jumlah 2 atau 3, berjumlah 3 dari 36 kemungkinan. Jadi peluang yang diminta =1−3/36=33/36=11/12.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Dua dadu seimbang dilempar bersamaan. Peluang bahwa jumlah mata dadu lebih dari 3 adalah ...",
+      "topic": "Menentukan peluang kejadian dan komplemen",
+      "package": "C",
+      "indicator_id": 23
+    },
+    {
+      "id": "MAT-C-24",
+      "type": "PG",
+      "indicator": "Menentukan peluang irisan dua kejadian",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "5/6"
+        },
+        {
+          "id": "C",
+          "text": "1/6"
+        },
+        {
+          "id": "D",
+          "text": "2/3"
+        },
+        {
+          "id": "E",
+          "text": "1/3"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ruang sampel irisan berisi [5], yaitu 1 hasil dari 6 kemungkinan. Maka P(A∩B)=1/6=1/6.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Sebuah dadu seimbang dilempar sekali. A adalah kejadian muncul bilangan ganjil dan B adalah kejadian muncul bilangan sekurang-kurangnya 4. Peluang A∩B adalah ...",
+      "topic": "Menentukan peluang irisan dua kejadian",
+      "package": "C",
+      "indicator_id": 24
+    },
+    {
+      "id": "MAT-C-25",
+      "type": "PG",
+      "indicator": "Menentukan peluang pengambilan dengan pengembalian",
+      "level": "C3",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "30/64"
+        },
+        {
+          "id": "C",
+          "text": "19/64"
+        },
+        {
+          "id": "D",
+          "text": "9/64"
+        },
+        {
+          "id": "E",
+          "text": "3/8"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Karena bola dikembalikan, peluang merah pada kedua pengambilan tetap 3/8. Jadi peluangnya (3/8)²=9/64.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 2,
+      "question": "Sebuah kantong berisi 3 bola merah dan 5 bola biru. Satu bola diambil, dicatat warnanya, lalu dikembalikan. Proses dilakukan dua kali. Peluang kedua hasil berwarna merah ialah ...",
+      "topic": "Menentukan peluang pengambilan dengan pengembalian",
+      "package": "C",
+      "indicator_id": 25
+    },
+    {
+      "id": "MAT-C-26",
+      "type": "PGK",
+      "indicator": "Menganalisis jarak antargaris pada balok",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Jarak antara garis AB dan DH adalah 7 cm."
+        },
+        {
+          "label": "B",
+          "text": "Garis AB dan CG merupakan dua garis bersilangan."
+        },
+        {
+          "label": "C",
+          "text": "Jarak antara garis AB dan CG adalah 7 cm."
+        },
+        {
+          "label": "D",
+          "text": "Jarak antara garis AE dan BF adalah 9 cm."
+        },
+        {
+          "label": "E",
+          "text": "Garis AB sejajar dengan garis CG."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "AB dan CG bersilangan. Jarak AB–CG adalah BC=7 cm; jarak AB–DH juga 7 cm karena ruas AD tegak lurus keduanya. Jarak AE–BF adalah AB=8 cm. AB tidak sejajar CG. Garis AE dan BF berjarak AB=8 cm, bukan 9 cm; karena itu pernyataan D salah.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 5,
+      "question": "Balok ABCD.EFGH memiliki AB=8 cm, BC=7 cm, dan AE=9 cm. Pilih semua pernyataan yang benar.",
+      "topic": "Menganalisis jarak antargaris pada balok",
+      "package": "C",
+      "indicator_id": 26
+    },
+    {
+      "id": "MAT-C-27",
+      "type": "PGK",
+      "indicator": "Menganalisis jarak titik dan garis pada kubus",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Kaki tegak lurus dari A ke garis BD terletak di titik tengah BD."
+        },
+        {
+          "label": "B",
+          "text": "Jarak titik E ke garis BD adalah 10 cm."
+        },
+        {
+          "label": "C",
+          "text": "Jarak titik E ke garis BD sama dengan 5√6 cm."
+        },
+        {
+          "label": "D",
+          "text": "Panjang diagonal bidang BD adalah 10√2 cm."
+        },
+        {
+          "label": "E",
+          "text": "Jarak titik A ke garis BD adalah 5√2 cm."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Proyeksi A ke diagonal BD jatuh di titik tengah BD. Jarak A–BD = 10√2/2 cm, diagonal BD = 10√2 cm. Titik E berjarak tegak lurus dari bidang alas sejauh 10 cm, sehingga jarak E ke BD = √((10√2/2)²+10²)=10√6/2 cm.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 5,
+      "question": "Kubus ABCD.EFGH memiliki panjang rusuk 10 cm. Pilih semua pernyataan yang benar.",
+      "topic": "Menganalisis jarak titik dan garis pada kubus",
+      "package": "C",
+      "indicator_id": 27
+    },
+    {
+      "id": "MAT-C-28",
+      "type": "PGK",
+      "indicator": "Menganalisis jarak dan sudut pada kubus",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Panjang diagonal bidang AC adalah 12√2 cm."
+        },
+        {
+          "label": "B",
+          "text": "Proyeksi diagonal ruang AG pada bidang ABCD adalah diagonal BD."
+        },
+        {
+          "label": "C",
+          "text": "Panjang diagonal ruang AG adalah 12√3 cm."
+        },
+        {
+          "label": "D",
+          "text": "sin θ = 1/√2."
+        },
+        {
+          "label": "E",
+          "text": "tan θ = 1/√2."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "Proyeksi AG pada bidang alas adalah AC. AC=12√2 cm dan AG=12√3 cm. Pada segitiga ACG, sin θ=CG/AG=1/√3 (bukan 1/√2), sedangkan tan θ=CG/AC=1/√2. Proyeksi titik G pada bidang alas adalah C, sehingga proyeksi AG adalah AC, bukan BD; karena itu pernyataan A salah.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 5,
+      "question": "Kubus memiliki panjang rusuk 12 cm. Sudut θ adalah sudut antara diagonal ruang AG dan bidang alas ABCD. Pilih semua pernyataan yang benar.",
+      "topic": "Menganalisis jarak dan sudut pada kubus",
+      "package": "C",
+      "indicator_id": 28
+    },
+    {
+      "id": "MAT-C-29",
+      "type": "PGK",
+      "indicator": "Menganalisis ukuran pada limas segi empat",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Jarak pusat alas ke salah satu titik sudut alas adalah 4√2 cm."
+        },
+        {
+          "label": "B",
+          "text": "Tinggi sisi tegak (apotema limas) adalah 5 cm."
+        },
+        {
+          "label": "C",
+          "text": "Volume limas adalah 64 cm³."
+        },
+        {
+          "label": "D",
+          "text": "Luas permukaan seluruh limas adalah 80 cm²."
+        },
+        {
+          "label": "E",
+          "text": "Luas alas limas adalah 64 cm²."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Luas alas=64 cm². Jarak pusat alas ke sudut=4√2 cm. Apotema=√(3²+(8/2)²)=5 cm. Volume=⅓×64×3=64 cm³. Luas empat sisi tegak=80 cm², sehingga luas permukaan total=144 cm²; pernyataan D salah.",
+      "source": "OpenStax, Calculus Volume 3, §§2.2 dan 2.5: koordinat 3D, garis, bidang, dan jarak ruang.",
+      "score": 5,
+      "question": "Sebuah limas segi empat beraturan mempunyai sisi alas 8 cm dan tinggi 3 cm. Puncak berada tepat di atas pusat alas. Pilih semua pernyataan yang benar.",
+      "topic": "Menganalisis ukuran pada limas segi empat",
+      "package": "C",
+      "indicator_id": 29
+    },
+    {
+      "id": "MAT-C-30",
+      "type": "PGK",
+      "indicator": "Menerapkan aturan penjumlahan",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Banyak pilihan rute adalah 8."
+        },
+        {
+          "label": "B",
+          "text": "Banyak pilihan rute adalah 3×5=15."
+        },
+        {
+          "label": "C",
+          "text": "Aturan yang tepat adalah aturan penjumlahan karena dipilih satu alternatif. "
+        },
+        {
+          "label": "D",
+          "text": "Terdapat 3 pilihan bus dan 5 pilihan kereta yang berbeda."
+        },
+        {
+          "label": "E",
+          "text": "Penumpang harus menggunakan bus dan kereta dalam satu perjalanan sekaligus."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Bus dan kereta merupakan dua kelompok alternatif yang berbeda. Karena hanya satu rute dipilih, banyak pilihan=3+5=8. Perkalian dipakai bila dua tahap harus dilakukan bersama.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 1,
+      "question": "Dari kota P ke Q tersedia 3 rute bus berbeda atau 5 rute kereta berbeda. Penumpang memilih satu rute saja. Pilih semua pernyataan yang benar.",
+      "topic": "Menerapkan aturan penjumlahan",
+      "package": "C",
+      "indicator_id": 30
+    },
+    {
+      "id": "MAT-C-31",
+      "type": "PGK",
+      "indicator": "Menerapkan aturan perkalian",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Banyak paket dihitung dengan menjumlahkan semua pilihan: baju + celana + sepatu."
+        },
+        {
+          "label": "B",
+          "text": "Setiap pilihan baju dapat dipasangkan dengan 2 celana dan 4 pasang sepatu."
+        },
+        {
+          "label": "C",
+          "text": "Banyak paket yang dapat dibuat adalah 24."
+        },
+        {
+          "label": "D",
+          "text": "Pemilihan terdiri atas tiga tahap yang digabungkan."
+        },
+        {
+          "label": "E",
+          "text": "Jika pilihan baju bertambah satu menjadi 4, banyak paket menjadi 32."
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Tiga pilihan harus digabung dalam satu paket, sehingga aturan perkalian digunakan: 3×2×4=24. Jika baju menjadi 4, jumlahnya 4×2×4=32.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 5,
+      "question": "Toko menawarkan 3 model baju, 2 model celana, dan 4 pasang sepatu. Satu paket berisi satu dari setiap jenis. Pilih semua pernyataan yang benar.",
+      "topic": "Menerapkan aturan perkalian",
+      "package": "C",
+      "indicator_id": 31
+    },
+    {
+      "id": "MAT-C-32",
+      "type": "PGK",
+      "indicator": "Menganalisis permutasi dengan syarat",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Tanpa syarat, banyak susunan adalah 6! = 720."
+        },
+        {
+          "label": "B",
+          "text": "Setelah posisi ujung dipilih, 6 peserta lain dapat disusun dalam 6! cara."
+        },
+        {
+          "label": "C",
+          "text": "Ada dua pilihan posisi ujung untuk peserta tersebut."
+        },
+        {
+          "label": "D",
+          "text": "Syarat posisi ujung tidak mengurangi banyak susunan."
+        },
+        {
+          "label": "E",
+          "text": "Dengan syarat, banyak susunan adalah 1440."
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Raka dapat berada di kiri atau kanan (2 pilihan). Setelah posisinya tetap, siswa lain tersusun (6)! cara. Total=2×(6)!=1440. Tanpa syarat jumlahnya 7!=5040. Tanpa syarat, 7 siswa dapat disusun dalam 7!=5040 cara, bukan 6!=720; karena itu pernyataan D salah.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.1–7.3: aturan perkalian, permutasi, dan kombinasi.",
+      "score": 5,
+      "question": "7 siswa berbeda akan berbaris. Raka harus menempati salah satu posisi ujung. Pilih semua pernyataan yang benar.",
+      "topic": "Menganalisis permutasi dengan syarat",
+      "package": "C",
+      "indicator_id": 32
+    },
+    {
+      "id": "MAT-C-33",
+      "type": "PGK",
+      "indicator": "Menentukan peluang dari data frekuensi empiris",
+      "level": "C3",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Dalam 100 pengamatan berikutnya, kejadian pasti muncul tepat 30 kali."
+        },
+        {
+          "label": "B",
+          "text": "Frekuensi harapan dalam 100 pengamatan adalah 30 kali."
+        },
+        {
+          "label": "C",
+          "text": "Peluang empiris tersebut sama dengan 0.30 atau 30%."
+        },
+        {
+          "label": "D",
+          "text": "Peluang empiris kejadian tersebut adalah 12/40."
+        },
+        {
+          "label": "E",
+          "text": "Peluang empiris diperoleh dari frekuensi kejadian dibagi seluruh pengamatan."
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Peluang empiris=12/40=0.30. Frekuensi harapan dalam 100 pengamatan=0.30×100=30. Nilai harapan bukan kepastian bahwa hasil tepat sebanyak itu.",
+      "source": "OpenStax, Contemporary Mathematics, §7.5: peluang teoretis dan empiris.",
+      "score": 5,
+      "question": "Dalam 40 kali pengamatan, lampu hijau menyala sebanyak 12 kali. Berdasarkan model empiris itu, pilih semua pernyataan yang benar.",
+      "topic": "Menentukan peluang dari data frekuensi empiris",
+      "package": "C",
+      "indicator_id": 33
+    },
+    {
+      "id": "MAT-C-34",
+      "type": "PGK",
+      "indicator": "Menentukan peluang berdasarkan sifat bilangan",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Banyak anggota B adalah 3."
+        },
+        {
+          "label": "B",
+          "text": "P(A∪B)=2/3."
+        },
+        {
+          "label": "C",
+          "text": "Banyak anggota A (bilangan genap) adalah 9."
+        },
+        {
+          "label": "D",
+          "text": "Kejadian A dan B saling lepas."
+        },
+        {
+          "label": "E",
+          "text": "A∩B={6, 12, 18}."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explanation": "n(A)=9, n(B)=3, dan irisan=[6, 12, 18] dengan 3 anggota. Maka n(A∪B)=9 dan P(A∪B)=9/18=1/2. Karena irisan tidak kosong, kedua kejadian tidak saling lepas. Gabungan A dan B berisi 9 hasil dari 18, sehingga peluangnya 9/18=1/2, bukan 2/3; karena itu pernyataan B salah.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 5,
+      "question": "Satu bilangan dipilih acak dari 1 sampai 18. A adalah kejadian terpilih bilangan genap; B adalah kejadian terpilih kelipatan 6. Pilih semua pernyataan yang benar.",
+      "topic": "Menentukan peluang berdasarkan sifat bilangan",
+      "package": "C",
+      "indicator_id": 34
+    },
+    {
+      "id": "MAT-C-35",
+      "type": "PGK",
+      "indicator": "Menerapkan kombinasi dan peluang pemilihan tim",
+      "level": "C4",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Banyak semua tim yang mungkin adalah C(11,3)=165."
+        },
+        {
+          "label": "B",
+          "text": "Dua tim dianggap berbeda jika urutan nama anggotanya ditukar."
+        },
+        {
+          "label": "C",
+          "text": "Banyak tim yang memenuhi syarat adalah 21×4=84."
+        },
+        {
+          "label": "D",
+          "text": "Banyak cara memilih 2 siswa putri adalah C(7,2)=21."
+        },
+        {
+          "label": "E",
+          "text": "Banyak cara memilih 1 siswa putra adalah C(4,1)=4."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Karena tidak ada jabatan, urutan tidak diperhatikan. Pilih 2 siswi dan 1 siswa: C(7,2)×C(4,1)=84. Seluruh tim=C(11,3)=165. Peluang=84/165=28/55.",
+      "source": "OpenStax, Contemporary Mathematics, §§7.5–7.9: peluang, komplemen, gabungan, irisan, dan peluang dengan kombinasi.",
+      "score": 5,
+      "question": "Ada 7 siswi dan 4 siswa. Dipilih tim 3 orang tanpa jabatan, dengan tepat 2 siswi dan 1 siswa. Pilih semua pernyataan yang benar.",
+      "topic": "Menerapkan kombinasi dan peluang pemilihan tim",
+      "package": "C",
+      "indicator_id": 35
+    }
+  ]
+}
+

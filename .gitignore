@@ -1,0 +1,36 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Data source archives not needed by the deployed runtime.
+question_bank.json
+QUESTION_PREVIEW.md
+MATERI_RINGKAS.md
+CONTENT_MAPPING.md
+SOURCES.md
+DESIGN_REFERENCE.md
+OPENCODE_PROMPT.md
+
+# Keep only the v5 JSON question bundles used by src/content/studyHub.ts.
+psas_study_hub_v5/materi/
+psas_study_hub_v5/quality/
+psas_study_hub_v5/**/KUNCI_PEMBAHASAN.md
+psas_study_hub_v5/**/SOAL_TANPA_KUNCI.md
+psas_study_hub_v5/**/SEMUA_MAPEL.json
+
+# Keep only the v6 topic Markdown files used by the application.
+psas_materi_per_topik_v6/AUDIT/
+psas_materi_per_topik_v6/*.csv
+psas_materi_per_topik_v6/README.md
+psas_materi_per_topik_v6/INDEX_MATERI.md
+psas_materi_per_topik_v6/DAFTAR_SUMBER_DAN_CATATAN.md
+
+# The runtime imports only the PAI question-bank JSON from NEW.
+NEW/*
+!NEW/subject_modules/
+NEW/subject_modules/*
+!NEW/subject_modules/pai-xii/
+NEW/subject_modules/pai-xii/*
+!NEW/subject_modules/pai-xii/question_bank_pai_xii.json
+

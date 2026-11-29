@@ -1,0 +1,4578 @@
+{
+  "title": "Bank Soal Latihan PSAS PAI Kelas XII Semester Ganjil 2026",
+  "version": "2.0.0",
+  "language": "id-ID",
+  "question_count": 120,
+  "package_count": {
+    "A": 40,
+    "B": 40,
+    "C": 40
+  },
+  "format": "single_choice_5_options",
+  "notes": [
+    "Dibuat ulang: 120 soal orisinal, 40 indikator x 3 paket.",
+    "Setiap indikator muncul satu kali dalam Paket A, B, dan C; skenario, sudut uji, serta konstruksi soal divariasikan.",
+    "Setiap soal memiliki lima pilihan A–E dan tepat satu kunci; tidak ada opsi “semua benar/semua salah”.",
+    "Distribusi kunci dibuat sedikit tidak merata dan berbeda antar paket; urutannya diacak, tanpa pengulangan berurutan atau siklus huruf sederhana.",
+    "Untuk indikator yang sama, tidak ada satu huruf kunci yang sama di ketiga paket sekaligus.",
+    "Konten disandarkan pada buku nasional kelas X, XI, XII dan sumber eksternal yang disebut dalam SOURCES.md.",
+    "Latihan ini merupakan bahan belajar, bukan fatwa hukum atau pengganti arahan guru."
+  ],
+  "sources": {
+    "PAI_X": {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SMA/SMK Kelas X",
+      "authors": "Ahmad Taufik dan Nurwastuti Setyowati",
+      "year": 2021,
+      "publisher": "Pusat Kurikulum dan Perbukuan, Kemdikbudristek",
+      "isbn": "978-602-244-547-0",
+      "url": "https://repositori.kemendikdasmen.go.id/36307/1/Islam-BS-KLS-X.pdf",
+      "sections": "Bab 2, hlm. 30–58: definisi Syu’abul Iman hlm. 36; tiga ranah dan contoh cabang hlm. 38–43; tanda orang beriman hlm. 44–48; hikmah dan manfaat hlm. 49–51; rangkuman hlm. 53."
+    },
+    "PAI_XI_BAB2": {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SMA/SMK Kelas XI",
+      "authors": "Abd. Rahman dan Hery Nugroho",
+      "year": 2021,
+      "publisher": "Pusat Perbukuan, Kemdikbudristek",
+      "isbn": "978-602-244-684-2",
+      "url": "Buku yang diunggah pengguna: Islam-BS-KLS-XI.pdf",
+      "sections": "Bab 2, hlm. 33–64: memenuhi janji, mensyukuri nikmat, memelihara lisan, dan menutupi aib orang lain."
+    },
+    "PAI_XI_BAB6": {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SMA/SMK Kelas XI",
+      "authors": "Abd. Rahman dan Hery Nugroho",
+      "year": 2021,
+      "publisher": "Pusat Perbukuan, Kemdikbudristek",
+      "isbn": "978-602-244-684-2",
+      "url": "Buku yang diunggah pengguna: Islam-BS-KLS-XI.pdf",
+      "sections": "Bab 6, hlm. 175–210: Q.S. al-Mā’idah/5:32 dibahas mulai hlm. 192; pesan ayat, memelihara kehidupan, menjauhi kekerasan, toleransi, peduli sosial, dan cinta damai."
+    },
+    "PAI_XI_BAB7": {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SMA/SMK Kelas XI",
+      "authors": "Abd. Rahman dan Hery Nugroho",
+      "year": 2021,
+      "publisher": "Pusat Perbukuan, Kemdikbudristek",
+      "isbn": "978-602-244-684-2",
+      "url": "Buku yang diunggah pengguna: Islam-BS-KLS-XI.pdf",
+      "sections": "Bab 7, hlm. 211–232: menjaga kehormatan, ikhlas, malu (haya’), dan zuhud; malu dibahas sekitar hlm. 220–222, rangkuman hlm. 227."
+    },
+    "PAI_XI_BAB9": {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SMA/SMK Kelas XI",
+      "authors": "Abd. Rahman dan Hery Nugroho",
+      "year": 2021,
+      "publisher": "Pusat Perbukuan, Kemdikbudristek",
+      "isbn": "978-602-244-684-2",
+      "url": "Buku yang diunggah pengguna: Islam-BS-KLS-XI.pdf",
+      "sections": "Bab 9, hlm. 257–292: pengertian dan tujuan pernikahan; hukum menikah hlm. 265–267; rukun nikah hlm. 267–270; hak dan kewajiban hlm. 274–276; talak, iddah, dan rujuk hlm. 278–283."
+    },
+    "PAI_XII_BAB10": {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SMA/SMK/MA Kelas XII",
+      "authors": "Rohmat Chozin dan Untoro",
+      "year": 2022,
+      "publisher": "Pusat Perbukuan, Kemdikbudristek dan Kementerian Agama",
+      "isbn": "978-602-244-677-4",
+      "url": "Buku yang diunggah pengguna: Islam_BS_KLS_XII_(1).pdf",
+      "sections": "Bab 10, hlm. 283–333: perkembangan organisasi Islam, Sarekat Islam, Muhammadiyah, NU, Persis, dan peranan organisasi/ulama dalam perjuangan kemerdekaan."
+    },
+    "FATWA_SILATURAHMI": {
+      "title": "Fatwa Tarjih Muhammadiyah 17/2013: Sumpah dan Kafaratnya",
+      "authors": "Majelis Tarjih dan Tajdid PP Muhammadiyah",
+      "year": 2013,
+      "publisher": "Himpunan Putusan Tarjih / Muhammadiyah",
+      "isbn": "",
+      "url": "https://hpt.muhammadiyah.or.id/wiki/putusan/fatwa-17-2013-sumpah-dan-kafaratnya",
+      "sections": "Fatwa 17/2013 membahas sumpah untuk tidak menghubungi seseorang lagi dan menyatakan bahwa itu berarti bersumpah meninggalkan sesuatu yang wajib, yaitu bersilaturahim atau menjalin hubungan baik. Digunakan sebagai posisi Tarjih Muhammadiyah, bukan klaim universal lintas semua pendekatan fikih."
+    },
+    "NU_TETANGGA": {
+      "title": "Adab Bertetangga dalam Catatan Hadits Imam Al-Ghazali",
+      "authors": "M. Tatam Wijaya / NU Online",
+      "year": 2019,
+      "publisher": "NU Online",
+      "isbn": "",
+      "url": "https://islam.nu.or.id/tasawuf-dan-akhlak/adab-bertetangga-dalam-catatan-hadits-imam-al-ghazali-hyKpc",
+      "sections": "Hak tetangga Muslim maupun non-Muslim; memuliakan tetangga, tidak menyakiti, membantu ketika diminta, menjenguk saat sakit, menghibur saat musibah, dan memberi ucapan selamat saat mendapat kebaikan."
+    },
+    "KEMENAG_SILATURAHMI": {
+      "title": "Aku Suka Belajar: Hadis tentang Silaturahmi",
+      "authors": "Kementerian Agama Republik Indonesia",
+      "year": "tanpa tahun pada metadata yang diperiksa",
+      "publisher": "Kementerian Agama RI",
+      "isbn": "",
+      "url": "https://cms2025.kemenag.go.id/storage/files/Alquran%20Hadis%20Kelas%204.pdf",
+      "sections": "Menguraikan makna silaturahmi dan manfaatnya, termasuk mempererat hubungan, mendapat keridaan Allah, dan hadis tentang kelapangan rezeki serta keberkahan umur. Dipakai sebagai penguat manfaat, bukan sumber utama jenjang SMA."
+    },
+    "PERSIS_HISTORY": {
+      "title": "100 Tahun Persatuan Islam",
+      "authors": "Persatuan Islam (PERSIS)",
+      "year": 2023,
+      "publisher": "Persatuan Islam (PERSIS)",
+      "isbn": "",
+      "url": "https://persis.or.id/kajian/read/100-tahun-persatuan-islam",
+      "sections": "Mengonfirmasi PERSIS didirikan di Bandung pada 12 September 1923 oleh Haji Zamzam dan Haji Muhammad Yunus; Ahmad Hassan merupakan tokoh/guru penting PERSIS."
+    },
+    "SDI_HISTORY": {
+      "title": "Pendidikan Agama Islam: Pendidikan Islam di Indonesia",
+      "authors": "Dzulkifli Hadi Imawan",
+      "year": 2020,
+      "publisher": "Universitas Islam Indonesia (repositori)",
+      "isbn": "978-602-450-440-3",
+      "url": "https://dspace.uii.ac.id/bitstream/handle/123456789/51773/3.1-Pendidikan%20Agama%20Islam%202020%20%28optimized%29.pdf?sequence=1",
+      "sections": "Bab 6, hlm. 87–88: SDI di Surakarta didirikan oleh Haji Samanhudi; H.O.S. Tjokroaminoto kemudian melanjutkan perkembangan organisasi dan mengganti nama menjadi Sarekat Islam."
+    }
+  },
+  "questions": [
+    {
+      "id": "PAI-A-01",
+      "package": "A",
+      "indicator_id": 1,
+      "topic": "Kandungan Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Dalam Q.S. al-Mā’idah/5:32, tindakan menyelamatkan satu jiwa digambarkan memiliki nilai yang sangat besar. Pesan utama yang dapat ditarik dari pernyataan itu ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "pertolongan hanya bernilai jika penerimanya berasal dari kelompok sendiri"
+        },
+        {
+          "id": "B",
+          "text": "menjaga kehidupan manusia merupakan tanggung jawab yang luhur"
+        },
+        {
+          "id": "C",
+          "text": "perselisihan sebaiknya diselesaikan dengan menunjukkan kekuatan fisik"
+        },
+        {
+          "id": "D",
+          "text": "perbedaan kelompok dapat menjadi alasan mengabaikan nyawa orang lain"
+        },
+        {
+          "id": "E",
+          "text": "keselamatan seseorang hanya perlu diperhatikan keluarganya sendiri"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buku PAI XI Bab 6 menjelaskan dua pesan ayat: menjauhi kekerasan dan memelihara kehidupan manusia.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-02",
+      "package": "A",
+      "indicator_id": 2,
+      "topic": "Makna memelihara kehidupan",
+      "type": "single_choice",
+      "question": "Di dekat gerbang sekolah, seorang pengendara terjatuh dan arus kendaraan masih ramai. Tindakan awal yang paling tepat untuk menghargai kehidupannya adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengamankan area dari bahaya dan meminta bantuan yang sesuai"
+        },
+        {
+          "id": "B",
+          "text": "merekam kejadian terlebih dahulu sebelum memperhatikan keselamatan"
+        },
+        {
+          "id": "C",
+          "text": "menunggu sampai ada orang yang mengenal korban datang menolong"
+        },
+        {
+          "id": "D",
+          "text": "mengangkat korban tanpa memeriksa kemungkinan cedera serius"
+        },
+        {
+          "id": "E",
+          "text": "mengumpulkan penonton agar kejadian segera diketahui banyak orang"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Memelihara kehidupan diwujudkan melalui kepedulian dan langkah aman untuk memperoleh pertolongan yang tepat.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-03",
+      "package": "A",
+      "indicator_id": 3,
+      "topic": "Larangan membunuh",
+      "type": "single_choice",
+      "question": "Perilaku berikut yang paling bertentangan dengan pesan Q.S. al-Mā’idah/5:32 adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "melaporkan ancaman kekerasan kepada guru piket"
+        },
+        {
+          "id": "B",
+          "text": "mendampingi teman yang menjadi korban perundungan"
+        },
+        {
+          "id": "C",
+          "text": "melukai orang lain karena berbeda pandangan secara sengaja"
+        },
+        {
+          "id": "D",
+          "text": "meminta bantuan orang dewasa ketika situasi membahayakan dan menjauhkan siswa dari sumber ancaman"
+        },
+        {
+          "id": "E",
+          "text": "mengajak dua pihak yang berselisih untuk berdamai"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Materi Bab 6 mengaitkan ayat dengan larangan kekerasan dan kewajiban menjaga kehidupan.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-04",
+      "package": "A",
+      "indicator_id": 4,
+      "topic": "Nilai kemanusiaan",
+      "type": "single_choice",
+      "question": "Perhatikan empat tindakan berikut: (1) menolong korban tanpa melihat asal kelompoknya; (2) mengabaikan orang terluka karena berbeda organisasi; (3) mengutamakan keselamatan saat terjadi keributan; (4) menyebarkan rekaman kekerasan untuk hiburan. Kombinasi yang mencerminkan nilai kemanusiaan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) dan (3)"
+        },
+        {
+          "id": "B",
+          "text": "(1) dan (2)"
+        },
+        {
+          "id": "C",
+          "text": "(1), (2), dan (4)"
+        },
+        {
+          "id": "D",
+          "text": "(2) dan (4)"
+        },
+        {
+          "id": "E",
+          "text": "(2), (3), dan (4)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Menghargai kehidupan tampak pada pertolongan tanpa diskriminasi dan tindakan yang mengutamakan keselamatan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-05",
+      "package": "A",
+      "indicator_id": 5,
+      "topic": "Penerapan di lingkungan sekolah",
+      "type": "single_choice",
+      "question": "Saat praktikum, cairan dari sebuah botol tumpah di lantai laboratorium dan labelnya tidak terbaca. Apa respons paling bertanggung jawab?",
+      "options": [
+        {
+          "id": "A",
+          "text": "meminta siswa lain mencium cairan untuk mengenali jenisnya"
+        },
+        {
+          "id": "B",
+          "text": "membiarkan area terbuka sambil menunggu cairan mengering"
+        },
+        {
+          "id": "C",
+          "text": "mengamankan area lalu melapor kepada guru atau laboran"
+        },
+        {
+          "id": "D",
+          "text": "mencampurkan cairan dengan air sebelum mengetahui sifatnya"
+        },
+        {
+          "id": "E",
+          "text": "mengelap cairan dengan tangan agar praktikum cepat berlanjut"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Keselamatan siswa perlu diamankan terlebih dahulu; penanganan bahan yang tidak dikenal harus diserahkan kepada pihak yang kompeten.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-06",
+      "package": "A",
+      "indicator_id": 6,
+      "topic": "Penyelesaian konflik sesuai Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Dua kelompok siswa berselisih setelah pesan dalam grup kelas disalahartikan. Langkah yang paling sejalan dengan nilai menjaga kehidupan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "membalas pesan dengan ancaman agar pihak lain berhenti"
+        },
+        {
+          "id": "B",
+          "text": "mengajak teman satu kelompok menekan pihak yang berbeda"
+        },
+        {
+          "id": "C",
+          "text": "meminta semua anggota memilih kelompok yang dianggap paling kuat"
+        },
+        {
+          "id": "D",
+          "text": "menghadirkan penengah dan memeriksa fakta sebelum bermusyawarah"
+        },
+        {
+          "id": "E",
+          "text": "menyebarkan tangkapan layar disertai ejekan kepada salah satu pihak"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Musyawarah dan mediasi membantu meredakan konflik tanpa ancaman atau kekerasan.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-07",
+      "package": "A",
+      "indicator_id": 7,
+      "topic": "Hikmah Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Mengapa pemahaman Q.S. al-Mā’idah/5:32 penting bagi kehidupan bersama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "karena menumbuhkan kepedulian, cinta damai, serta tanggung jawab sosial"
+        },
+        {
+          "id": "B",
+          "text": "karena mengutamakan kepentingan pribadi daripada keselamatan umum"
+        },
+        {
+          "id": "C",
+          "text": "karena membuat keselamatan hanya menjadi urusan aparat tanpa melibatkan kepedulian warga"
+        },
+        {
+          "id": "D",
+          "text": "karena mengharuskan orang menghindari semua perbedaan pendapat"
+        },
+        {
+          "id": "E",
+          "text": "karena membenarkan tindakan keras demi menjaga nama kelompok"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Buku menghubungkan ayat dengan toleransi, kepedulian sosial, cinta damai, dan tanggung jawab.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-08",
+      "package": "A",
+      "indicator_id": 8,
+      "topic": "Implementasi nilai ayat Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Nadia melihat seorang teman pingsan ketika upacara. Ia meminta petugas UKS membantu, memberi ruang agar korban mendapat udara, dan mengajak siswa lain tidak berkerumun. Sikap Nadia menunjukkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "keinginan menjadikan keadaan darurat sebagai tontonan sekolah"
+        },
+        {
+          "id": "B",
+          "text": "sikap menghindari tanggung jawab dengan menyerahkan semua hal"
+        },
+        {
+          "id": "C",
+          "text": "keputusan yang seharusnya diserahkan kepada teman sebaya tanpa menghubungi petugas"
+        },
+        {
+          "id": "D",
+          "text": "penerapan nilai memelihara kehidupan melalui tindakan yang aman"
+        },
+        {
+          "id": "E",
+          "text": "tindakan yang hanya dilakukan agar mendapat pujian dari teman"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ilustrasi menunjukkan upaya mencari pertolongan, mengurangi risiko, dan menjaga keselamatan korban.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-A-09",
+      "package": "A",
+      "indicator_id": 9,
+      "topic": "Pengertian Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Dalam buku PAI Kelas X, Syu’abul Iman dijelaskan sebagai …",
+      "options": [
+        {
+          "id": "A",
+          "text": "daftar urutan ibadah haji yang wajib dilakukan setiap muslim"
+        },
+        {
+          "id": "B",
+          "text": "kumpulan kisah para nabi yang disusun menurut masa hidupnya"
+        },
+        {
+          "id": "C",
+          "text": "aturan pembagian harta peninggalan berdasarkan hubungan keluarga"
+        },
+        {
+          "id": "D",
+          "text": "nama lain untuk enam kitab yang wajib diyakini umat Islam"
+        },
+        {
+          "id": "E",
+          "text": "cabang-cabang iman yang terwujud dalam amalan dan perilaku"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku Kelas X menyebut 77 cabang iman; setiap cabang berupa amalan atau perbuatan orang beriman.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-A-10",
+      "package": "A",
+      "indicator_id": 10,
+      "topic": "Cabang iman",
+      "type": "single_choice",
+      "question": "Manakah contoh cabang iman yang termasuk ranah lisan atau ucapan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "menahan iri ketika teman memperoleh prestasi"
+        },
+        {
+          "id": "B",
+          "text": "menolong orang yang kesulitan membawa barang"
+        },
+        {
+          "id": "C",
+          "text": "mengucapkan perkataan yang benar dan bermanfaat"
+        },
+        {
+          "id": "D",
+          "text": "meyakini datangnya hari akhir dengan sepenuh hati"
+        },
+        {
+          "id": "E",
+          "text": "menjaga kebersihan lingkungan melalui kerja bakti"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Buku Kelas X membedakan ranah hati, lisan, dan perbuatan anggota badan; ucapan baik termasuk ranah lisan.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-A-11",
+      "package": "A",
+      "indicator_id": 11,
+      "topic": "Rukun iman dan Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Hubungan rukun iman dan Syu’abul Iman dapat dijelaskan dengan tepat sebagai berikut …",
+      "options": [
+        {
+          "id": "A",
+          "text": "cabang iman menggantikan enam rukun yang telah ditetapkan"
+        },
+        {
+          "id": "B",
+          "text": "rukun iman adalah pilar; cabang iman tampak dalam amalan"
+        },
+        {
+          "id": "C",
+          "text": "rukun iman hanya mengatur ucapan, bukan keyakinan dan tindakan"
+        },
+        {
+          "id": "D",
+          "text": "77 cabang iman merupakan daftar nama kitab yang harus dihafal"
+        },
+        {
+          "id": "E",
+          "text": "rukun iman dan cabang iman tidak memiliki hubungan dalam perilaku"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rangkuman buku Kelas X menjelaskan enam pilar iman dan 77 cabang yang berupa amalan/perilaku.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-A-12",
+      "package": "A",
+      "indicator_id": 12,
+      "topic": "Karakteristik orang beriman",
+      "type": "single_choice",
+      "question": "Seorang siswa mendengar ayat Al-Qur’an dibacakan, lalu terdorong memahami dan mengamalkannya. Sikap itu sesuai salah satu tanda orang beriman dalam buku Kelas X, yaitu …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ia menilai kualitas iman semua orang hanya dari penampilan"
+        },
+        {
+          "id": "B",
+          "text": "ia menghindari nasihat agar keyakinannya tidak dipertanyakan"
+        },
+        {
+          "id": "C",
+          "text": "ia merasa cukup mengetahui arti ayat tanpa perlu menerapkannya"
+        },
+        {
+          "id": "D",
+          "text": "ia mengutamakan pujian orang daripada memperbaiki amalnya"
+        },
+        {
+          "id": "E",
+          "text": "hatinya tergerak ketika nama Allah disebut dan ayat dibacakan dengan khusyuk"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Bab 2 Kelas X menyebut hati orang beriman bergetar saat nama Allah disebut dan terdorong mengamalkan ayat.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-A-13",
+      "package": "A",
+      "indicator_id": 13,
+      "topic": "Penerapan iman dalam kehidupan",
+      "type": "single_choice",
+      "question": "Dalam proyek kelompok, Raka dipercaya menyimpan dana pembelian alat. Ia mencatat transaksi dan mengembalikan sisa uang beserta bukti belanja. Perilaku ini menunjukkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "tawakal yang berarti tidak perlu membuat perencanaan kerja"
+        },
+        {
+          "id": "B",
+          "text": "zuhud karena menolak menggunakan seluruh fasilitas sekolah"
+        },
+        {
+          "id": "C",
+          "text": "amanah dan tanggung jawab sebagai wujud iman"
+        },
+        {
+          "id": "D",
+          "text": "malu yang membuat seseorang menghindari tugas bersama"
+        },
+        {
+          "id": "E",
+          "text": "riya karena semua tindakan harus diumumkan kepada teman"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Buku Kelas XI Bab 2 dan buku Kelas X mengaitkan iman dengan amanah, kejujuran, dan tanggung jawab.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X",
+        "PAI_XI_BAB2"
+      ]
+    },
+    {
+      "id": "PAI-A-14",
+      "package": "A",
+      "indicator_id": 14,
+      "topic": "Rasa malu dan tanggung jawab",
+      "type": "single_choice",
+      "question": "Fikri tidak menyontek meskipun ada kesempatan. Ia juga berani meminta penjelasan ketika belum memahami materi. Analisis yang tepat tentang rasa malu dan tanggung jawab ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "tanggung jawab cukup ditunjukkan dengan menghindari semua tantangan"
+        },
+        {
+          "id": "B",
+          "text": "orang yang beriman tidak perlu mengakui ketika belum memahami pelajaran"
+        },
+        {
+          "id": "C",
+          "text": "rasa malu hanya berkaitan dengan penampilan di hadapan orang lain"
+        },
+        {
+          "id": "D",
+          "text": "rasa malu seharusnya membuatnya diam saat membutuhkan bantuan"
+        },
+        {
+          "id": "E",
+          "text": "haya’ mencegah keburukan, tetapi tidak menghalangi tindakan baik"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Bab 7 Kelas XI menjelaskan haya’ mendorong kebaikan dan menghindarkan keburukan; sifat malu berbeda dari rasa takut melakukan hal baik.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB7"
+      ]
+    },
+    {
+      "id": "PAI-A-15",
+      "package": "A",
+      "indicator_id": 15,
+      "topic": "Manfaat Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Salah satu pengaruh Syu’abul Iman terhadap kehidupan seseorang menurut buku Kelas X adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menghapus kebutuhan untuk berusaha ketika menghadapi kesulitan"
+        },
+        {
+          "id": "B",
+          "text": "membantu membentuk hidup yang lebih baik dan berkualitas"
+        },
+        {
+          "id": "C",
+          "text": "membuat seseorang bebas dari tanggung jawab sosial sehari-hari"
+        },
+        {
+          "id": "D",
+          "text": "menggantikan kewajiban belajar dan bekerja dengan berdiam diri"
+        },
+        {
+          "id": "E",
+          "text": "menjamin semua keinginan duniawi terpenuhi tanpa proses"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bab 2 Kelas X menyebut iman menuntun seseorang memilih perbuatan baik dan menghindari perbuatan buruk.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-A-16",
+      "package": "A",
+      "indicator_id": 16,
+      "topic": "Analisis perilaku beriman",
+      "type": "single_choice",
+      "question": "Laras menemukan dompet di ruang perpustakaan. Ia menyerahkannya kepada petugas dan tidak mengambil uang di dalamnya. Nilai cabang iman yang paling tampak adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menutup aib dengan menyembunyikan penemuan dari petugas"
+        },
+        {
+          "id": "B",
+          "text": "mencari pujian di depan kelas"
+        },
+        {
+          "id": "C",
+          "text": "jujur dan menjaga amanah"
+        },
+        {
+          "id": "D",
+          "text": "tawakal dengan membiarkan dompet tetap berada di lantai"
+        },
+        {
+          "id": "E",
+          "text": "zuhud dengan menghindari semua benda yang bukan miliknya"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kejujuran dan amanah disebut sebagai perilaku yang mencerminkan iman serta tanggung jawab.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_X",
+        "PAI_XI_BAB2"
+      ]
+    },
+    {
+      "id": "PAI-A-17",
+      "package": "A",
+      "indicator_id": 17,
+      "topic": "Hukum silaturahmi",
+      "type": "single_choice",
+      "question": "Menurut rujukan Tarjih Muhammadiyah yang digunakan dalam materi ini, menjaga silaturahmi dipandang sebagai …",
+      "options": [
+        {
+          "id": "A",
+          "text": "kewajiban untuk menjaga hubungan baik"
+        },
+        {
+          "id": "B",
+          "text": "kegiatan yang boleh dihentikan setiap kali berbeda pendapat"
+        },
+        {
+          "id": "C",
+          "text": "kebiasaan saat hari raya"
+        },
+        {
+          "id": "D",
+          "text": "tanggung jawab yang hanya berlaku bagi anggota keluarga serumah"
+        },
+        {
+          "id": "E",
+          "text": "perbuatan yang tidak berkaitan dengan ajaran agama"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Fatwa Tarjih yang dirujuk menyebut silaturahim sebagai sesuatu yang wajib dijaga dalam konteks pembahasannya.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "FATWA_SILATURAHMI"
+      ]
+    },
+    {
+      "id": "PAI-A-18",
+      "package": "A",
+      "indicator_id": 18,
+      "topic": "Toleransi bertetangga",
+      "type": "single_choice",
+      "question": "Keluarga Arman memiliki tetangga yang berbeda agama. Ketika tetangga itu sakit, tindakan yang sesuai adab bertetangga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "membantu hanya jika ia bersedia mengikuti kegiatan keagamaan"
+        },
+        {
+          "id": "B",
+          "text": "menghindari keluarga tersebut agar tidak perlu berinteraksi"
+        },
+        {
+          "id": "C",
+          "text": "membicarakan kondisi kesehatannya kepada warga tanpa izin"
+        },
+        {
+          "id": "D",
+          "text": "menolak menyapa karena keyakinannya tidak sama"
+        },
+        {
+          "id": "E",
+          "text": "menanyakan keadaan dan menawarkan bantuan secara patut"
+        }
+      ],
+      "answer": "E",
+      "explanation": "NU Online menjelaskan hak bertetangga juga berlaku kepada tetangga non-Muslim, termasuk menjenguk dan membantu.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-A-19",
+      "package": "A",
+      "indicator_id": 19,
+      "topic": "Larangan menyakiti tetangga",
+      "type": "single_choice",
+      "question": "Perilaku yang termasuk menyakiti tetangga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengurangi volume suara ketika tetangga sedang beristirahat"
+        },
+        {
+          "id": "B",
+          "text": "menawarkan bantuan kepada tetangga"
+        },
+        {
+          "id": "C",
+          "text": "meminta izin sebelum menggunakan bagian jalan milik bersama"
+        },
+        {
+          "id": "D",
+          "text": "mengalirkan air limbah ke halaman rumah tetangga"
+        },
+        {
+          "id": "E",
+          "text": "memberi kabar ketika ada kebocoran yang berdampak ke rumahnya"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Rujukan NU Online menyebut gangguan terhadap rumah, halaman, kenyamanan, dan keselamatan tetangga sebagai hal yang harus dihindari.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-A-20",
+      "package": "A",
+      "indicator_id": 20,
+      "topic": "Penerapan adab bermasyarakat",
+      "type": "single_choice",
+      "question": "Dalam rapat pemuda kampung, dua peserta menyampaikan usul yang berbeda. Sikap yang paling mencerminkan adab bermasyarakat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "memaksakan keputusan ketua tanpa memberi ruang tanggapan"
+        },
+        {
+          "id": "B",
+          "text": "menghentikan pembicaraan pihak yang pendapatnya berbeda"
+        },
+        {
+          "id": "C",
+          "text": "memilih usul teman dekat tanpa menilai kebutuhan warga"
+        },
+        {
+          "id": "D",
+          "text": "menyebarkan komentar pribadi agar salah satu peserta malu"
+        },
+        {
+          "id": "E",
+          "text": "mendengar tiap pihak lalu bermusyawarah mencari keputusan secara bersama"
+        }
+      ],
+      "answer": "E",
+      "explanation": "PAI XI Bab 6 menekankan toleransi, penghormatan, musyawarah, dan kerukunan dalam kehidupan bersama.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6",
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-A-21",
+      "package": "A",
+      "indicator_id": 21,
+      "topic": "Menjaga hak tetangga",
+      "type": "single_choice",
+      "question": "Seorang tetangga meminta bantuan mengangkat barang karena sedang sakit. Hak tetangga yang dijalankan ketika kita menolongnya adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mewajibkan pemberian hadiah setelah menerima bantuan"
+        },
+        {
+          "id": "B",
+          "text": "meminta bantuan tanpa memperhatikan kemampuan orang lain"
+        },
+        {
+          "id": "C",
+          "text": "memperoleh pertolongan ketika membutuhkan bantuan"
+        },
+        {
+          "id": "D",
+          "text": "menentukan seluruh keputusan rumah tangga kita"
+        },
+        {
+          "id": "E",
+          "text": "mengatur kegiatan pribadi setiap penghuni di sekitarnya"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hadis tentang hak tetangga yang dimuat NU Online menyebut bantuan ketika tetangga meminta pertolongan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-A-22",
+      "package": "A",
+      "indicator_id": 22,
+      "topic": "Pengertian tetangga",
+      "type": "single_choice",
+      "question": "Dalam materi adab bertetangga, istilah tetangga paling tepat merujuk pada …",
+      "options": [
+        {
+          "id": "A",
+          "text": "kerabat yang memiliki hubungan darah"
+        },
+        {
+          "id": "B",
+          "text": "orang yang tinggal di sekitar tempat tinggal kita"
+        },
+        {
+          "id": "C",
+          "text": "orang yang memiliki pekerjaan dan tingkat pendidikan serupa"
+        },
+        {
+          "id": "D",
+          "text": "orang yang tinggal di kota yang sama meskipun sangat berjauhan"
+        },
+        {
+          "id": "E",
+          "text": "orang yang bekerja di gedung yang sama tanpa kedekatan tempat tinggal"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rujukan NU Online membahas tetangga berdasarkan kedekatan lingkungan tempat tinggal, termasuk apartemen atau rumah susun.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-A-23",
+      "package": "A",
+      "indicator_id": 23,
+      "topic": "Tolong-menolong",
+      "type": "single_choice",
+      "question": "Tetangga lanjut usia meminta bantuan untuk membeli obat, sedangkan kita sedang tidak memiliki kendaraan. Tindakan tolong-menolong yang paling tepat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menjanjikan bantuan tetapi sengaja tidak menindaklanjutinya"
+        },
+        {
+          "id": "B",
+          "text": "membicarakan kesulitannya sebagai bahan candaan"
+        },
+        {
+          "id": "C",
+          "text": "menolak tanpa memberi penjelasan atau alternatif"
+        },
+        {
+          "id": "D",
+          "text": "mencari bantuan lain yang tersedia di lingkungan"
+        },
+        {
+          "id": "E",
+          "text": "meminta imbalan berlebihan sebelum mencari pertolongan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tolong-menolong dilakukan sesuai kemampuan; jika tidak dapat membantu langsung, seseorang dapat menghubungkan tetangga dengan bantuan lain.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-A-24",
+      "package": "A",
+      "indicator_id": 24,
+      "topic": "Manfaat silaturahmi",
+      "type": "single_choice",
+      "question": "Hadis tentang silaturahmi yang dikutip dalam bahan Kemenag menyebut salah satu manfaatnya berupa …",
+      "options": [
+        {
+          "id": "A",
+          "text": "kepastian bahwa semua perselisihan keluarga segera hilang"
+        },
+        {
+          "id": "B",
+          "text": "kemudahan memperoleh kedudukan tanpa usaha dan tanggung jawab"
+        },
+        {
+          "id": "C",
+          "text": "kelapangan rezeki serta umur yang diberkahi"
+        },
+        {
+          "id": "D",
+          "text": "jaminan bebas dari musibah"
+        },
+        {
+          "id": "E",
+          "text": "kebebasan untuk mengabaikan kewajiban kepada kerabat"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bahan Kemenag mengutip hadis tentang orang yang menyambung kekerabatan dilapangkan rezekinya dan ditambahkan keberkahan umurnya.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "KEMENAG_SILATURAHMI"
+      ]
+    },
+    {
+      "id": "PAI-A-25",
+      "package": "A",
+      "indicator_id": 25,
+      "topic": "Pengertian pernikahan",
+      "type": "single_choice",
+      "question": "Pengertian pernikahan menurut uraian Bab 9 PAI Kelas XI paling tepat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "akad yang membentuk ikatan serta hak dan kewajiban pasangan"
+        },
+        {
+          "id": "B",
+          "text": "acara keluarga yang dinilai terutama dari kemewahan pelaksanaannya"
+        },
+        {
+          "id": "C",
+          "text": "perjanjian sementara yang berakhir sesuai kehendak salah satu pihak"
+        },
+        {
+          "id": "D",
+          "text": "kesepakatan adat untuk mengadakan pesta bersama keluarga besar"
+        },
+        {
+          "id": "E",
+          "text": "hubungan sosial yang tidak memerlukan ketentuan syariat"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Buku mendefinisikan pernikahan sebagai ikatan lahir batin melalui akad menurut aturan syariat yang menimbulkan hak dan kewajiban.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-26",
+      "package": "A",
+      "indicator_id": 26,
+      "topic": "Hukum pernikahan",
+      "type": "single_choice",
+      "question": "Menurut penjelasan buku PAI Kelas XI, seseorang telah mampu secara lahir dan batin, serta khawatir terjerumus zina jika tidak menikah. Hukum menikah baginya adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "haram karena belum melaksanakan resepsi keluarga"
+        },
+        {
+          "id": "B",
+          "text": "makruh karena sudah memiliki keinginan menikah"
+        },
+        {
+          "id": "C",
+          "text": "sunah karena masih mampu mengendalikan diri"
+        },
+        {
+          "id": "D",
+          "text": "wajib"
+        },
+        {
+          "id": "E",
+          "text": "mubah karena tidak ada faktor yang memengaruhi"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku menjelaskan hukum wajib bagi orang yang mampu dan khawatir terjerumus ke dalam perzinaan jika tidak menikah.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-27",
+      "package": "A",
+      "indicator_id": 27,
+      "topic": "Tujuan pernikahan",
+      "type": "single_choice",
+      "question": "Q.S. ar-Rūm/30:21 menyebut sakinah, mawaddah, dan rahmah sebagai nilai dalam pernikahan. Tujuan yang tercermin dari ayat tersebut ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menjadikan persaingan sebagai dasar hubungan pasangan"
+        },
+        {
+          "id": "B",
+          "text": "mengutamakan pandangan masyarakat daripada kesejahteraan keluarga"
+        },
+        {
+          "id": "C",
+          "text": "menempatkan kekayaan sebagai ukuran utama keharmonisan"
+        },
+        {
+          "id": "D",
+          "text": "menghindari komunikasi agar tidak terjadi perbedaan"
+        },
+        {
+          "id": "E",
+          "text": "membangun ketenteraman dengan cinta dan kasih sayang"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ayat tersebut menjelaskan pasangan diciptakan agar memperoleh ketenteraman, serta dijadikan rasa cinta dan kasih sayang.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-28",
+      "package": "A",
+      "indicator_id": 28,
+      "topic": "Rukun nikah",
+      "type": "single_choice",
+      "question": "Dalam akad nikah, calon pasangan, wali, dan dua saksi sudah hadir. Unsur rukun yang masih harus dilaksanakan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "pembacaan sambutan dari keluarga besar"
+        },
+        {
+          "id": "B",
+          "text": "pembuatan dokumentasi acara pernikahan"
+        },
+        {
+          "id": "C",
+          "text": "penyerahan undangan kepada para tamu"
+        },
+        {
+          "id": "D",
+          "text": "sighat ijab dan kabul"
+        },
+        {
+          "id": "E",
+          "text": "pemasangan dekorasi di tempat akad"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku PAI XI mencantumkan lima rukun: calon suami, calon istri, wali, dua saksi, dan sighat ijab kabul.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-29",
+      "package": "A",
+      "indicator_id": 29,
+      "topic": "Hak dan kewajiban suami istri",
+      "type": "single_choice",
+      "question": "Seorang suami mengatur nafkah keluarga sesuai kemampuan dan berinteraksi dengan istrinya secara ma’ruf. Hal itu termasuk …",
+      "options": [
+        {
+          "id": "A",
+          "text": "syarat tambahan yang menggantikan wali dalam akad nikah"
+        },
+        {
+          "id": "B",
+          "text": "talak yang mengakhiri perkawinan"
+        },
+        {
+          "id": "C",
+          "text": "pelaksanaan kewajiban suami dalam rumah tangga"
+        },
+        {
+          "id": "D",
+          "text": "hak untuk menentukan semua keputusan tanpa musyawarah"
+        },
+        {
+          "id": "E",
+          "text": "pengalihan seluruh tanggung jawab keluarga kepada istri"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bab 9 menjelaskan kewajiban suami antara lain memberi nafkah dan bergaul dengan istri secara baik.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-30",
+      "package": "A",
+      "indicator_id": 30,
+      "topic": "Pernikahan dalam kehidupan",
+      "type": "single_choice",
+      "question": "Dua orang yang akan menikah membicarakan kesiapan, tanggung jawab, dan cara menyelesaikan perbedaan sebelum membangun rumah tangga. Sikap ini menunjukkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "anggapan bahwa pernikahan cukup disiapkan melalui resepsi"
+        },
+        {
+          "id": "B",
+          "text": "kesadaran bahwa pernikahan membawa komitmen dan hak-kewajiban"
+        },
+        {
+          "id": "C",
+          "text": "keinginan menyerahkan seluruh urusan rumah tangga kepada orang lain"
+        },
+        {
+          "id": "D",
+          "text": "upaya menghindari semua bentuk komunikasi dengan keluarga"
+        },
+        {
+          "id": "E",
+          "text": "keyakinan bahwa tanggung jawab hanya dimulai setelah memiliki anak"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buku menekankan komitmen, tanggung jawab, persatuan, dan pemenuhan hak-kewajiban dalam pernikahan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-31",
+      "package": "A",
+      "indicator_id": 31,
+      "topic": "Perceraian dalam Islam",
+      "type": "single_choice",
+      "question": "Masa iddah dalam pembahasan talak dan perceraian berarti …",
+      "options": [
+        {
+          "id": "A",
+          "text": "masa persiapan calon pasangan sebelum akad serta penyepakatan rencana keluarga besar"
+        },
+        {
+          "id": "B",
+          "text": "masa untuk menentukan jumlah mahar dalam pernikahan"
+        },
+        {
+          "id": "C",
+          "text": "masa yang harus dilalui sebelum seseorang melamar"
+        },
+        {
+          "id": "D",
+          "text": "masa ketika wali menentukan pasangan pengganti"
+        },
+        {
+          "id": "E",
+          "text": "masa tunggu perempuan setelah cerai sebelum menikah lagi"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku PAI XI mendefinisikan iddah sebagai masa menanti bagi perempuan setelah perceraian sebelum menikah lagi.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-32",
+      "package": "A",
+      "indicator_id": 32,
+      "topic": "Analisis permasalahan rumah tangga",
+      "type": "single_choice",
+      "question": "Pasangan suami istri menghadapi masalah pembagian tanggung jawab rumah tangga. Keduanya kemudian berdiskusi, mendengarkan kebutuhan masing-masing, dan menyepakati pembagian yang adil. Sikap itu paling sesuai dengan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "prinsip saling memahami hak dan kewajiban"
+        },
+        {
+          "id": "B",
+          "text": "tidak mendengarkan pasangan"
+        },
+        {
+          "id": "C",
+          "text": "cara menyelesaikan masalah dengan ancaman dan tekanan"
+        },
+        {
+          "id": "D",
+          "text": "keinginan menyerahkan semua keputusan kepada tetangga"
+        },
+        {
+          "id": "E",
+          "text": "anggapan bahwa persoalan rumah tangga harus disembunyikan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Materi hak dan kewajiban mengarahkan pasangan untuk saling memahami serta menjalankan tanggung jawab keluarga.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-A-33",
+      "package": "A",
+      "indicator_id": 33,
+      "topic": "Latar belakang organisasi Islam",
+      "type": "single_choice",
+      "question": "Pada masa kolonial, sejumlah organisasi Islam berkembang untuk menjawab kebutuhan masyarakat. Latar belakang yang paling sesuai dengan pembahasan Bab 10 adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "keinginan menghapus seluruh kegiatan pendidikan masyarakat"
+        },
+        {
+          "id": "B",
+          "text": "kebutuhan membentuk kelompok yang melarang kerja sama antardaerah"
+        },
+        {
+          "id": "C",
+          "text": "upaya memisahkan ulama dari persoalan sosial kebangsaan"
+        },
+        {
+          "id": "D",
+          "text": "keinginan membatasi kegiatan keagamaan hanya di rumah pribadi"
+        },
+        {
+          "id": "E",
+          "text": "kebutuhan mengorganisasi dakwah, pendidikan, dan kepentingan umat secara terarah"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Bab 10 membahas peran organisasi untuk dakwah, pendidikan, penguatan umat, dan perjuangan kemerdekaan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-A-34",
+      "package": "A",
+      "indicator_id": 34,
+      "topic": "Sarekat Islam",
+      "type": "single_choice",
+      "question": "Tokoh yang dikenal mendirikan Sarekat Dagang Islam (SDI) di Surakarta, cikal bakal Sarekat Islam, adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Haji Samanhudi"
+        },
+        {
+          "id": "B",
+          "text": "K.H. Hasyim Asy’ari"
+        },
+        {
+          "id": "C",
+          "text": "Haji Zamzam"
+        },
+        {
+          "id": "D",
+          "text": "K.H. Wahab Hasbullah"
+        },
+        {
+          "id": "E",
+          "text": "K.H. Ahmad Dahlan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Sumber sejarah Universitas Islam Indonesia mencatat SDI di Surakarta didirikan Haji Samanhudi; H.O.S. Tjokroaminoto berperan dalam perkembangan SI.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "SDI_HISTORY"
+      ]
+    },
+    {
+      "id": "PAI-A-35",
+      "package": "A",
+      "indicator_id": 35,
+      "topic": "Muhammadiyah",
+      "type": "single_choice",
+      "question": "Sebelum kemerdekaan, salah satu kontribusi Muhammadiyah yang menonjol dalam bidang pendidikan dan sosial adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menggantikan seluruh pesantren dengan kantor perdagangan"
+        },
+        {
+          "id": "B",
+          "text": "membentuk lembaga pemungutan pajak untuk pemerintah kolonial"
+        },
+        {
+          "id": "C",
+          "text": "mendirikan pasukan swasta untuk menguasai wilayah perkebunan"
+        },
+        {
+          "id": "D",
+          "text": "mengelola perusahaan monopoli bahan pangan masyarakat"
+        },
+        {
+          "id": "E",
+          "text": "mendirikan sekolah dan layanan sosial bagi masyarakat"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Bab 10 menjelaskan Muhammadiyah mendirikan sekolah umum dan agama, rumah sakit, panti asuhan, serta perpustakaan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-A-36",
+      "package": "A",
+      "indicator_id": 36,
+      "topic": "Nahdlatul Ulama",
+      "type": "single_choice",
+      "question": "Nahdlatul Ulama didirikan di Surabaya pada tahun …",
+      "options": [
+        {
+          "id": "A",
+          "text": "1923"
+        },
+        {
+          "id": "B",
+          "text": "1926"
+        },
+        {
+          "id": "C",
+          "text": "1945"
+        },
+        {
+          "id": "D",
+          "text": "1905"
+        },
+        {
+          "id": "E",
+          "text": "1912"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bagian ringkasan Bab 10 menyebut NU didirikan di Surabaya pada 31 Januari 1926.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-A-37",
+      "package": "A",
+      "indicator_id": 37,
+      "topic": "Persatuan Islam (PERSIS)",
+      "type": "single_choice",
+      "question": "Dua tokoh yang memprakarsai berdirinya Persatuan Islam (PERSIS) di Bandung adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Haji Zamzam dan Haji Muhammad Yunus"
+        },
+        {
+          "id": "B",
+          "text": "K.H. Ahmad Dahlan dan K.H. Mas Mansur"
+        },
+        {
+          "id": "C",
+          "text": "Haji Samanhudi dan H.O.S. Tjokroaminoto"
+        },
+        {
+          "id": "D",
+          "text": "K.H. Hasyim Asy’ari dan K.H. Wahab Hasbullah"
+        },
+        {
+          "id": "E",
+          "text": "K.H. Abdul Halim dan K.H. Ahmad Sanusi"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Uraian rinci Bab 10 menyebut kelompok yang dipimpin Zamzam dan Muhammad Yunus; sejarah resmi PERSIS mengonfirmasi keduanya sebagai pendiri.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10",
+        "PERSIS_HISTORY"
+      ]
+    },
+    {
+      "id": "PAI-A-38",
+      "package": "A",
+      "indicator_id": 38,
+      "topic": "Tokoh organisasi Islam",
+      "type": "single_choice",
+      "question": "Pasangan tokoh dan peran yang tepat dalam perkembangan Sarekat Islam adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "K.H. Wahab Hasbullah — pendiri Persatuan Islam"
+        },
+        {
+          "id": "B",
+          "text": "K.H. Ahmad Dahlan — pendiri Muhammadiyah di Yogyakarta pada 18 November 1912"
+        },
+        {
+          "id": "C",
+          "text": "K.H. Hasyim Asy’ari — pendiri Muhammadiyah"
+        },
+        {
+          "id": "D",
+          "text": "Haji Zamzam — pendiri Sarekat Dagang Islam"
+        },
+        {
+          "id": "E",
+          "text": "H.O.S. Tjokroaminoto — pemimpin perkembangan Sarekat Islam"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku Kelas XII dan sumber sejarah SDI/SI menjelaskan peran H.O.S. Tjokroaminoto dalam perkembangan dan kepemimpinan SI.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XII_BAB10",
+        "SDI_HISTORY"
+      ]
+    },
+    {
+      "id": "PAI-A-39",
+      "package": "A",
+      "indicator_id": 39,
+      "topic": "Persatuan umat Islam",
+      "type": "single_choice",
+      "question": "Sejumlah organisasi Islam memiliki pendekatan yang berbeda, tetapi sama-sama mendukung kemerdekaan Indonesia. Pelajaran utama dari keadaan tersebut adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "bersatu untuk tujuan bersama sambil menghormati perbedaan"
+        },
+        {
+          "id": "B",
+          "text": "perjuangan kebangsaan sebaiknya dilakukan tanpa koordinasi"
+        },
+        {
+          "id": "C",
+          "text": "organisasi yang berbeda tidak dapat memberi kontribusi pada bangsa"
+        },
+        {
+          "id": "D",
+          "text": "perbedaan pandangan harus diselesaikan dengan membubarkan organisasi"
+        },
+        {
+          "id": "E",
+          "text": "persatuan hanya mungkin jika semua organisasi memiliki pemikiran sama"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bab 10 menjelaskan berbagai organisasi dan ulama berperan dalam perjuangan, meskipun terdapat perbedaan pandangan.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-A-40",
+      "package": "A",
+      "indicator_id": 40,
+      "topic": "Keteladanan tokoh Islam",
+      "type": "single_choice",
+      "question": "Nilai perjuangan yang dapat diteladani dari ulama dan organisasi Islam dalam masa kemerdekaan ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengejar kedudukan pribadi melalui perselisihan antarkelompok"
+        },
+        {
+          "id": "B",
+          "text": "mendidik masyarakat dan menjaga persatuan bangsa"
+        },
+        {
+          "id": "C",
+          "text": "memutus hubungan antarorganisasi"
+        },
+        {
+          "id": "D",
+          "text": "menghindari pendidikan agar masyarakat bergantung pada tokoh"
+        },
+        {
+          "id": "E",
+          "text": "mendahulukan kepentingan kelompok di atas kepentingan bangsa"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bab 10 menonjolkan pendidikan, dakwah, kepedulian umat, kerja sama, dan perjuangan kebangsaan sebagai keteladanan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-B-01",
+      "package": "B",
+      "indicator_id": 1,
+      "topic": "Kandungan Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Sebuah kelas mengadakan diskusi tentang makna “siapa yang memelihara kehidupan seorang manusia, seolah-olah ia memelihara kehidupan seluruh manusia” dalam Q.S. al-Mā’idah/5:32. Kesimpulan yang tepat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "keselamatan dapat dikorbankan demi memenangkan perdebatan"
+        },
+        {
+          "id": "B",
+          "text": "nilai kehidupan manusia harus dijaga dan dihormati"
+        },
+        {
+          "id": "C",
+          "text": "nyawa orang lain tidak berkaitan dengan tanggung jawab sosial"
+        },
+        {
+          "id": "D",
+          "text": "kekerasan bisa dipakai untuk menyelesaikan perbedaan"
+        },
+        {
+          "id": "E",
+          "text": "pertolongan hanya diberikan kepada orang yang dikenal"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bab 6 PAI XI menjelaskan bahwa ayat menegaskan pentingnya memelihara kehidupan manusia.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-02",
+      "package": "B",
+      "indicator_id": 2,
+      "topic": "Makna memelihara kehidupan",
+      "type": "single_choice",
+      "question": "Saat kegiatan olahraga, seorang peserta mengalami cedera dan tampak kesakitan. Sikap yang menunjukkan penghargaan terhadap kehidupannya ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "memindahkan korban secara tergesa tanpa memeriksa kondisinya"
+        },
+        {
+          "id": "B",
+          "text": "mengajak penonton mendekat untuk melihat kondisi korban"
+        },
+        {
+          "id": "C",
+          "text": "meminta korban segera berdiri agar pertandingan tidak tertunda"
+        },
+        {
+          "id": "D",
+          "text": "menghentikan kegiatan dan memanggil petugas kesehatan"
+        },
+        {
+          "id": "E",
+          "text": "meninggalkan korban karena bukan anggota tim sendiri"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Menjaga kehidupan menuntut tindakan yang mengutamakan keselamatan dan bantuan yang tepat.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-03",
+      "package": "B",
+      "indicator_id": 3,
+      "topic": "Larangan membunuh",
+      "type": "single_choice",
+      "question": "Seorang siswa mengancam akan memukul temannya karena kalah dalam pemilihan ketua kelas. Tindakan tersebut bertentangan dengan ajaran ayat karena …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menerima hasil pemilihan setelah proses yang disepakati"
+        },
+        {
+          "id": "B",
+          "text": "menggunakan ancaman dan kekerasan terhadap orang lain"
+        },
+        {
+          "id": "C",
+          "text": "mengajak teman mencari penyelesaian tanpa saling melukai"
+        },
+        {
+          "id": "D",
+          "text": "meminta guru memeriksa dugaan pelanggaran secara terbuka"
+        },
+        {
+          "id": "E",
+          "text": "menyampaikan ketidakpuasan melalui dialog yang sopan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Q.S. al-Mā’idah/5:32 dibahas dalam Bab 6 sebagai dasar untuk menjauhi kekerasan dan menjaga kehidupan.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-04",
+      "package": "B",
+      "indicator_id": 4,
+      "topic": "Nilai kemanusiaan",
+      "type": "single_choice",
+      "question": "Perhatikan sikap berikut: (1) memberi pertolongan tanpa membedakan agama; (2) mengutamakan keselamatan pihak yang terlibat konflik; (3) membalas penghinaan dengan kekerasan; (4) menjaga ucapan agar tidak memperkeruh keadaan. Sikap yang sejalan dengan nilai kemanusiaan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2) dan (3)"
+        },
+        {
+          "id": "B",
+          "text": "(3) dan (4)"
+        },
+        {
+          "id": "C",
+          "text": "(1), (3), dan (4)"
+        },
+        {
+          "id": "D",
+          "text": "(1) dan (3)"
+        },
+        {
+          "id": "E",
+          "text": "(1), (2), dan (4)"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Toleransi, peduli sosial, cinta damai, dan tanggung jawab merupakan penerapan materi Bab 6.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-05",
+      "package": "B",
+      "indicator_id": 5,
+      "topic": "Penerapan di lingkungan sekolah",
+      "type": "single_choice",
+      "question": "Di ruang kelas tercium bau kabel terbakar dari stopkontak. Tindakan paling bertanggung jawab untuk menjaga keselamatan warga sekolah adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menutup stopkontak dengan kertas sebelum melanjutkan pelajaran"
+        },
+        {
+          "id": "B",
+          "text": "membiarkan penggunaan listrik berlangsung sambil mengamati"
+        },
+        {
+          "id": "C",
+          "text": "menjauhkan siswa dan melaporkan keadaan kepada petugas sekolah"
+        },
+        {
+          "id": "D",
+          "text": "meminta siswa mencoba beberapa sakelar untuk mencari sumbernya"
+        },
+        {
+          "id": "E",
+          "text": "mencabut kabel dengan tangan basah agar sumber bau berhenti"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Prinsip memelihara kehidupan menuntut pengurangan bahaya dan pelaporan kepada pihak yang dapat menanganinya.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-06",
+      "package": "B",
+      "indicator_id": 6,
+      "topic": "Penyelesaian konflik sesuai Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Kesalahpahaman antarkelas memicu saling ejek di media sosial. Cara penyelesaian yang paling mencerminkan nilai Q.S. al-Mā’idah/5:32 adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "membuat akun anonim untuk membalas ejekan dengan hinaan"
+        },
+        {
+          "id": "B",
+          "text": "menghentikan provokasi lalu meminta pendamping memediasi secara baik"
+        },
+        {
+          "id": "C",
+          "text": "mengunggah identitas pihak lain agar mendapat tekanan"
+        },
+        {
+          "id": "D",
+          "text": "mengajak teman menyerbu kelas yang dianggap bersalah"
+        },
+        {
+          "id": "E",
+          "text": "mendorong kedua kelompok bertemu tanpa aturan atau penengah"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pencegahan kekerasan dapat dilakukan melalui musyawarah dan mediasi yang aman.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-07",
+      "package": "B",
+      "indicator_id": 7,
+      "topic": "Hikmah Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Penerapan nilai Q.S. al-Mā’idah/5:32 di tengah masyarakat dapat menghasilkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "hubungan sosial yang membatasi pertolongan pada kerabat"
+        },
+        {
+          "id": "B",
+          "text": "persaingan antarkelompok yang mengabaikan kepentingan umum"
+        },
+        {
+          "id": "C",
+          "text": "lingkungan yang lebih peduli dan mengutamakan keselamatan"
+        },
+        {
+          "id": "D",
+          "text": "budaya saling curiga terhadap warga yang berbeda pendapat"
+        },
+        {
+          "id": "E",
+          "text": "kebiasaan menggunakan ancaman untuk menjaga ketertiban"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Buku PAI XI mengaitkan pesan ayat dengan toleransi, perdamaian, dan persatuan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-08",
+      "package": "B",
+      "indicator_id": 8,
+      "topic": "Implementasi nilai ayat Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Dalam perjalanan pulang, Seno melihat kerumunan di dekat persimpangan. Ia tidak ikut merekam, tetapi membantu mengatur jarak aman dan menghubungi layanan darurat setelah melihat orang terjatuh. Tindakan Seno merupakan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "cara mengambil alih seluruh kewenangan petugas darurat"
+        },
+        {
+          "id": "B",
+          "text": "upaya menghindari masalah dengan berpura-pura tidak melihat"
+        },
+        {
+          "id": "C",
+          "text": "tindakan yang hanya bertujuan menarik perhatian orang sekitar"
+        },
+        {
+          "id": "D",
+          "text": "contoh penerapan kepedulian untuk melindungi keselamatan orang di sekitar"
+        },
+        {
+          "id": "E",
+          "text": "bentuk keingintahuan yang tidak terkait dengan nilai kemanusiaan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ilustrasi menekankan pertolongan, pengurangan risiko, dan pencarian bantuan yang tepat.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-B-09",
+      "package": "B",
+      "indicator_id": 9,
+      "topic": "Pengertian Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Pernyataan yang paling tepat tentang istilah Syu’abul Iman dalam buku PAI Kelas X adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "nama bagi enam rukun Islam yang menjadi dasar ibadah"
+        },
+        {
+          "id": "B",
+          "text": "nama untuk lima waktu salat"
+        },
+        {
+          "id": "C",
+          "text": "istilah bagi kelompok ulama yang menyusun ilmu tajwid"
+        },
+        {
+          "id": "D",
+          "text": "sebutan bagi kitab-kitab yang diturunkan kepada para rasul"
+        },
+        {
+          "id": "E",
+          "text": "cabang-cabang iman yang tampak dalam amalan"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku Kelas X menyebut 77 cabang iman, dan setiap cabang merupakan amalan atau perbuatan mukmin.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-B-10",
+      "package": "B",
+      "indicator_id": 10,
+      "topic": "Cabang iman",
+      "type": "single_choice",
+      "question": "Nadia meyakini bahwa Allah mengetahui perbuatannya dan berusaha menghindari iri hati kepada teman. Contoh cabang iman tersebut termasuk ranah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "niat, akidah, dan hati"
+        },
+        {
+          "id": "B",
+          "text": "ketentuan adat yang mengatur kegiatan masyarakat"
+        },
+        {
+          "id": "C",
+          "text": "keterampilan sosial untuk memimpin organisasi"
+        },
+        {
+          "id": "D",
+          "text": "ucapan lisan yang disampaikan kepada orang lain"
+        },
+        {
+          "id": "E",
+          "text": "aktivitas fisik yang dilakukan di tempat umum"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Buku Kelas X mengelompokkan cabang iman ke ranah hati, lisan, dan anggota badan; keyakinan dan menghindari dengki berada pada ranah hati.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-B-11",
+      "package": "B",
+      "indicator_id": 11,
+      "topic": "Rukun iman dan Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Seseorang beriman kepada Allah, malaikat, kitab, rasul, hari akhir, serta qada dan qadar. Ia lalu mewujudkan keyakinan itu melalui jujur, amanah, dan menepati janji. Hubungan kedua hal itu adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "cabang iman menggantikan enam rukun ketika seseorang sudah dewasa"
+        },
+        {
+          "id": "B",
+          "text": "rukun iman hanya berlaku dalam hati dan tidak memengaruhi tindakan"
+        },
+        {
+          "id": "C",
+          "text": "amalan cabang iman tidak berhubungan dengan kualitas keimanan"
+        },
+        {
+          "id": "D",
+          "text": "perilaku baik dapat menggugurkan kewajiban meyakini rukun iman"
+        },
+        {
+          "id": "E",
+          "text": "rukun iman sebagai pilar dan cabang iman sebagai amalan"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku Kelas X menyebut enam pilar iman dan 77 cabang berupa amalan/perilaku yang menyertai keyakinan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-B-12",
+      "package": "B",
+      "indicator_id": 12,
+      "topic": "Karakteristik orang beriman",
+      "type": "single_choice",
+      "question": "Setelah berusaha keras untuk menyelesaikan tugas, seorang siswa berdoa dan menyerahkan hasilnya kepada Allah tanpa berhenti berusaha. Hal ini sesuai tanda orang beriman berupa …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menilai keberhasilan hanya dari pujian yang diterima"
+        },
+        {
+          "id": "B",
+          "text": "mengandalkan keberuntungan tanpa melakukan persiapan"
+        },
+        {
+          "id": "C",
+          "text": "menyalahkan keadaan ketika hasil belum sesuai harapan"
+        },
+        {
+          "id": "D",
+          "text": "bertawakal setelah bekerja keras dan berdoa"
+        },
+        {
+          "id": "E",
+          "text": "menghindari tugas agar tidak menghadapi kemungkinan gagal"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bab 2 Kelas X menyebut tawakal dilakukan setelah bekerja keras dan berdoa kepada Allah.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-B-13",
+      "package": "B",
+      "indicator_id": 13,
+      "topic": "Penerapan iman dalam kehidupan",
+      "type": "single_choice",
+      "question": "Ketika dipercaya mengelola daftar iuran kelas, Intan mencatat semua pembayaran secara terbuka dan tidak menggunakan uang tersebut untuk kepentingan pribadi. Perbuatan ini merupakan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "penerapan malu dengan menghindari semua komunikasi"
+        },
+        {
+          "id": "B",
+          "text": "perilaku riya karena laporan perlu dibuat secara tertib"
+        },
+        {
+          "id": "C",
+          "text": "tindakan zuhud dengan menolak mengelola kebutuhan kelas"
+        },
+        {
+          "id": "D",
+          "text": "bentuk tawakal dengan tidak perlu mencatat transaksi"
+        },
+        {
+          "id": "E",
+          "text": "pelaksanaan amanah dan kejujuran sebagai bukti iman"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku PAI XI Bab 2 dan buku PAI X menghubungkan iman dengan memenuhi janji, amanah, dan kejujuran.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X",
+        "PAI_XI_BAB2"
+      ]
+    },
+    {
+      "id": "PAI-B-14",
+      "package": "B",
+      "indicator_id": 14,
+      "topic": "Rasa malu dan tanggung jawab",
+      "type": "single_choice",
+      "question": "Saat melihat temannya menyontek, Bima merasa tidak pantas ikut melakukan hal itu. Ia kemudian mengingatkan temannya dengan sopan. Hubungan haya’ dengan tanggung jawab terlihat karena …",
+      "options": [
+        {
+          "id": "A",
+          "text": "tanggung jawab hanya berlaku jika guru sedang mengawasi"
+        },
+        {
+          "id": "B",
+          "text": "orang yang malu tidak perlu memperbaiki kesalahan orang lain"
+        },
+        {
+          "id": "C",
+          "text": "rasa malu mendorong menjauhi dosa dan mengajak pada kebaikan"
+        },
+        {
+          "id": "D",
+          "text": "rasa malu seharusnya membuat seseorang tidak berani menegur"
+        },
+        {
+          "id": "E",
+          "text": "haya’ berarti takut menghadapi semua bentuk interaksi sosial"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bab 7 Kelas XI menyebut malu sebagai cabang iman yang menggerakkan seseorang melakukan kebaikan dan menghindari keburukan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB7"
+      ]
+    },
+    {
+      "id": "PAI-B-15",
+      "package": "B",
+      "indicator_id": 15,
+      "topic": "Manfaat Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Seseorang menghadapi kegagalan lomba, tetapi tetap tenang, sabar, dan memperbaiki persiapannya. Perilaku tersebut mencerminkan salah satu manfaat iman, yaitu …",
+      "options": [
+        {
+          "id": "A",
+          "text": "memastikan seseorang selalu menang dalam perlombaan"
+        },
+        {
+          "id": "B",
+          "text": "menghilangkan seluruh masalah yang dihadapi manusia"
+        },
+        {
+          "id": "C",
+          "text": "membuat seseorang tidak perlu meminta bantuan orang lain"
+        },
+        {
+          "id": "D",
+          "text": "membebaskan seseorang dari kewajiban memperbaiki diri"
+        },
+        {
+          "id": "E",
+          "text": "menumbuhkan ketenangan saat menghadapi ujian"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku PAI X menyebut iman menumbuhkan jiwa yang tenang, sabar, dan tawakal ketika menghadapi masalah.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-B-16",
+      "package": "B",
+      "indicator_id": 16,
+      "topic": "Analisis perilaku beriman",
+      "type": "single_choice",
+      "question": "Rizal mendapat kesempatan mengubah nilai kehadiran pada sistem kelas agar temannya tidak terkena sanksi. Ia menolak dan menyampaikan data sebenarnya. Analisis yang tepat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rizal menjaga amanah dan tidak mengkhianati kepercayaan"
+        },
+        {
+          "id": "B",
+          "text": "Rizal melakukan riya karena tidak mengikuti permintaan teman"
+        },
+        {
+          "id": "C",
+          "text": "Rizal menunjukkan sikap takut yang menghambat kebaikan"
+        },
+        {
+          "id": "D",
+          "text": "Rizal menghindari tanggung jawab dengan menyerahkan keputusan"
+        },
+        {
+          "id": "E",
+          "text": "Rizal mengutamakan kepentingan kelompok di atas kejujuran"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Amanah, jujur, dan tidak mengkhianati kepercayaan termasuk perilaku yang dikaitkan dengan cabang iman.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_X",
+        "PAI_XI_BAB2"
+      ]
+    },
+    {
+      "id": "PAI-B-17",
+      "package": "B",
+      "indicator_id": 17,
+      "topic": "Hukum silaturahmi",
+      "type": "single_choice",
+      "question": "Dalam penjelasan Tarjih Muhammadiyah yang menjadi rujukan latihan, hukum menjaga silaturahmi dinyatakan sebagai …",
+      "options": [
+        {
+          "id": "A",
+          "text": "haram dilakukan kepada kerabat yang berbeda agama"
+        },
+        {
+          "id": "B",
+          "text": "wajib untuk menjaga hubungan baik"
+        },
+        {
+          "id": "C",
+          "text": "mubah saat hari raya"
+        },
+        {
+          "id": "D",
+          "text": "makruh karena dapat menambah urusan sosial"
+        },
+        {
+          "id": "E",
+          "text": "sunah hanya jika kerabat tinggal dekat"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Himpunan penjelasan Tarjih merujuk Fatwa 17/2013 yang menyebut silaturahim sebagai sesuatu yang wajib dijaga dalam konteks fatwa tersebut.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "FATWA_SILATURAHMI"
+      ]
+    },
+    {
+      "id": "PAI-B-18",
+      "package": "B",
+      "indicator_id": 18,
+      "topic": "Toleransi bertetangga",
+      "type": "single_choice",
+      "question": "Tetangga keluarga Rafi beragama lain dan sedang merayakan hari besar. Sikap yang paling sesuai dengan adab bertetangga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengharuskan tetangga mengikuti tradisi keluarga Rafi"
+        },
+        {
+          "id": "B",
+          "text": "menghindari pertolongan darurat karena perbedaan agama"
+        },
+        {
+          "id": "C",
+          "text": "mengganggu acara karena berbeda agama"
+        },
+        {
+          "id": "D",
+          "text": "menghormati tetangga dan menjaga hubungan baik"
+        },
+        {
+          "id": "E",
+          "text": "memutus komunikasi agar tidak ada interaksi sosial"
+        }
+      ],
+      "answer": "D",
+      "explanation": "NU Online menegaskan hak bertetangga juga harus dipenuhi kepada tetangga non-Muslim.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-B-19",
+      "package": "B",
+      "indicator_id": 19,
+      "topic": "Larangan menyakiti tetangga",
+      "type": "single_choice",
+      "question": "Tindakan yang sebaiknya dihindari agar tidak menyakiti tetangga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menawarkan bantuan ketika tetangga mengalami kesulitan"
+        },
+        {
+          "id": "B",
+          "text": "mengintip urusan pribadi dan menyebarkan kekurangannya"
+        },
+        {
+          "id": "C",
+          "text": "mengurangi suara kendaraan pada malam hari"
+        },
+        {
+          "id": "D",
+          "text": "meminta izin saat perlu melewati halaman miliknya"
+        },
+        {
+          "id": "E",
+          "text": "menyampaikan salam ketika bertemu di lingkungan rumah"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rujukan NU Online mencantumkan menjaga kehormatan, privasi, dan kenyamanan tetangga sebagai bagian dari hak bertetangga.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-B-20",
+      "package": "B",
+      "indicator_id": 20,
+      "topic": "Penerapan adab bermasyarakat",
+      "type": "single_choice",
+      "question": "Warga mengadakan kerja bakti, tetapi beberapa remaja berbeda pendapat tentang pembagian tugas. Sikap yang mencerminkan adab bermasyarakat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "berunding dan membagi tugas berdasarkan kesepakatan bersama secara terbuka"
+        },
+        {
+          "id": "B",
+          "text": "meninggalkan kegiatan sambil menyalahkan panitia"
+        },
+        {
+          "id": "C",
+          "text": "menyindir peserta yang menyampaikan pendapat berbeda"
+        },
+        {
+          "id": "D",
+          "text": "membuat kelompok sendiri untuk menolak keputusan warga"
+        },
+        {
+          "id": "E",
+          "text": "mengambil tugas yang ringan tanpa memberi tahu anggota lain"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Menghargai pendapat dan menyelesaikan persoalan melalui musyawarah mendukung kerukunan masyarakat.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB6",
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-B-21",
+      "package": "B",
+      "indicator_id": 21,
+      "topic": "Menjaga hak tetangga",
+      "type": "single_choice",
+      "question": "Tetangga baru saja pulang dari rumah sakit setelah menjalani perawatan. Perbuatan yang termasuk pemenuhan hak tetangga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menilai kondisi ekonominya dari biaya perawatan"
+        },
+        {
+          "id": "B",
+          "text": "meminta ia segera mengikuti kegiatan warga"
+        },
+        {
+          "id": "C",
+          "text": "menjenguk atau menanyakan kondisinya dengan sopan"
+        },
+        {
+          "id": "D",
+          "text": "menyebarkan rincian penyakitnya kepada orang lain"
+        },
+        {
+          "id": "E",
+          "text": "menunggu ia mengundang seluruh tetangga terlebih dahulu"
+        }
+      ],
+      "answer": "C",
+      "explanation": "NU Online mencantumkan menjenguk tetangga yang sakit sebagai bagian dari hak tetangga.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-B-22",
+      "package": "B",
+      "indicator_id": 22,
+      "topic": "Pengertian tetangga",
+      "type": "single_choice",
+      "question": "Dua keluarga tinggal di lantai berbeda pada satu gedung apartemen. Menurut pembahasan adab bertetangga, hubungan mereka dapat disebut bertetangga karena …",
+      "options": [
+        {
+          "id": "A",
+          "text": "tetangga harus berasal dari daerah asal yang sama"
+        },
+        {
+          "id": "B",
+          "text": "kedekatan tempat tinggal juga dapat terjadi secara vertikal"
+        },
+        {
+          "id": "C",
+          "text": "penghuni gedung wajib memiliki pekerjaan yang serupa"
+        },
+        {
+          "id": "D",
+          "text": "status sebagai tetangga ditentukan oleh hubungan kekerabatan"
+        },
+        {
+          "id": "E",
+          "text": "hubungan tetangga hanya berlaku untuk rumah yang berdempetan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "NU Online menjelaskan lingkungan bertetangga masa kini dapat mencakup penghuni apartemen atau rumah susun di atas dan bawah.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-B-23",
+      "package": "B",
+      "indicator_id": 23,
+      "topic": "Tolong-menolong",
+      "type": "single_choice",
+      "question": "Tetangga meminta bantuan meminjam pompa air karena rumahnya kebanjiran ringan. Jika alat tersedia dan aman dipinjamkan, sikap yang tepat ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "meminjamkan alat dan menjelaskan cara pemakaian dengan baik"
+        },
+        {
+          "id": "B",
+          "text": "meminjamkan alat tanpa memberi tahu kondisi dan risikonya"
+        },
+        {
+          "id": "C",
+          "text": "menolak sambil mempermalukannya di depan warga"
+        },
+        {
+          "id": "D",
+          "text": "mengunggah permintaannya ke media sosial sebagai bahan candaan"
+        },
+        {
+          "id": "E",
+          "text": "meminta imbalan yang tidak sebanding dengan bantuan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Hak tetangga dalam hadis yang dikutip NU Online mencakup memberi bantuan dan pinjaman ketika diperlukan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-B-24",
+      "package": "B",
+      "indicator_id": 24,
+      "topic": "Manfaat silaturahmi",
+      "type": "single_choice",
+      "question": "Keluarga yang rutin menyapa, mengunjungi, dan membantu kerabat membangun manfaat sosial berupa …",
+      "options": [
+        {
+          "id": "A",
+          "text": "hubungan yang bergantung pada pemberian materi"
+        },
+        {
+          "id": "B",
+          "text": "persaingan untuk menunjukkan siapa yang paling sering berkunjung"
+        },
+        {
+          "id": "C",
+          "text": "jaminan bahwa tidak akan pernah muncul perbedaan pendapat"
+        },
+        {
+          "id": "D",
+          "text": "hubungan kekeluargaan yang erat dan saling mendukung"
+        },
+        {
+          "id": "E",
+          "text": "kewajiban untuk selalu menyetujui semua keputusan keluarga"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Sumber Tarjih dan Kemenag menjelaskan silaturahmi sebagai menyambung kasih sayang serta memperkuat hubungan antar kerabat.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "FATWA_SILATURAHMI",
+        "KEMENAG_SILATURAHMI"
+      ]
+    },
+    {
+      "id": "PAI-B-25",
+      "package": "B",
+      "indicator_id": 25,
+      "topic": "Pengertian pernikahan",
+      "type": "single_choice",
+      "question": "Dalam pengertian syariat yang dicantumkan pada Bab 9 PAI Kelas XI, nikah adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "janji sosial yang dapat diubah tanpa ketentuan"
+        },
+        {
+          "id": "B",
+          "text": "akad yang membolehkan hubungan suami istri menurut syariat"
+        },
+        {
+          "id": "C",
+          "text": "kesepakatan dua keluarga untuk mengadakan pesta adat sebagai inti dari ikatan perkawinan"
+        },
+        {
+          "id": "D",
+          "text": "hubungan yang tidak melahirkan hak dan tanggung jawab"
+        },
+        {
+          "id": "E",
+          "text": "pertemuan keluarga untuk menentukan pembagian warisan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buku mengutip definisi nikah sebagai akad yang menjadikan bolehnya laki-laki dan perempuan melakukan hubungan suami istri.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-26",
+      "package": "B",
+      "indicator_id": 26,
+      "topic": "Hukum pernikahan",
+      "type": "single_choice",
+      "question": "Dua orang sama-sama memiliki kemampuan menikah. Salah seorang khawatir terjerumus zina jika tidak menikah, sedangkan yang lain mampu mengendalikan diri. Menurut klasifikasi pada buku, hukum menikah bagi orang pertama adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mubah karena tidak ada faktor yang memengaruhi"
+        },
+        {
+          "id": "B",
+          "text": "haram karena belum memiliki pengalaman berumah tangga"
+        },
+        {
+          "id": "C",
+          "text": "sunah karena ia masih memiliki kemampuan"
+        },
+        {
+          "id": "D",
+          "text": "makruh karena ia ingin membangun keluarga"
+        },
+        {
+          "id": "E",
+          "text": "wajib"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku membedakan wajib bagi orang mampu yang khawatir terjerumus zina dan sunah bagi orang mampu yang masih dapat mengendalikan diri.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-27",
+      "package": "B",
+      "indicator_id": 27,
+      "topic": "Tujuan pernikahan",
+      "type": "single_choice",
+      "question": "Dalam Q.S. ar-Rūm/30:21, pasangan diciptakan agar manusia memperoleh ketenteraman serta dianugerahi mawaddah dan rahmah. Pernyataan yang paling sesuai ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "pernikahan diarahkan pada ketenteraman, cinta, dan kasih sayang pasangan"
+        },
+        {
+          "id": "B",
+          "text": "perbedaan karakter harus dihilangkan sebelum akad berlangsung"
+        },
+        {
+          "id": "C",
+          "text": "pernikahan bertujuan memperoleh pengakuan sosial semata"
+        },
+        {
+          "id": "D",
+          "text": "pasangan sebaiknya menghindari rasa kasih agar tidak bergantung"
+        },
+        {
+          "id": "E",
+          "text": "keharmonisan rumah tangga ditentukan oleh status ekonomi"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Q.S. ar-Rūm/30:21 dalam Bab 9 menjadi dalil tujuan membentuk keluarga sakinah, mawaddah, dan rahmah.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-28",
+      "package": "B",
+      "indicator_id": 28,
+      "topic": "Rukun nikah",
+      "type": "single_choice",
+      "question": "Daftar berikut memuat calon suami, calon istri, wali, dua saksi, dan mahar. Unsur yang tercantum tetapi bukan salah satu dari lima rukun nikah dalam daftar buku ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "dua orang saksi"
+        },
+        {
+          "id": "B",
+          "text": "calon istri"
+        },
+        {
+          "id": "C",
+          "text": "calon suami"
+        },
+        {
+          "id": "D",
+          "text": "mahar"
+        },
+        {
+          "id": "E",
+          "text": "wali"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku menyebut lima rukun nikah adalah calon suami, calon istri, wali, dua saksi, dan sighat ijab kabul; mahar dibahas sebagai ketentuan tersendiri.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-29",
+      "package": "B",
+      "indicator_id": 29,
+      "topic": "Hak dan kewajiban suami istri",
+      "type": "single_choice",
+      "question": "Dalam Bab 9, kewajiban suami terhadap istri yang secara jelas disebutkan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "memutuskan semua persoalan tanpa mempertimbangkan keluarga"
+        },
+        {
+          "id": "B",
+          "text": "memberikan nafkah sesuai kemampuan dan bergaul secara ma’ruf dengan baik"
+        },
+        {
+          "id": "C",
+          "text": "menyerahkan seluruh urusan pendidikan anak kepada istri"
+        },
+        {
+          "id": "D",
+          "text": "mengabaikan tempat tinggal selama kebutuhan resepsi terpenuhi"
+        },
+        {
+          "id": "E",
+          "text": "membatasi hubungan istri dengan keluarga besarnya"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buku merinci kewajiban suami antara lain memberi tempat tinggal layak, nafkah sesuai kemampuan, dan berinteraksi dengan baik.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-30",
+      "package": "B",
+      "indicator_id": 30,
+      "topic": "Pernikahan dalam kehidupan",
+      "type": "single_choice",
+      "question": "Sebelum akad, calon pasangan menyepakati untuk saling menghormati, memenuhi hak, dan bertanggung jawab atas keluarga. Hal ini mencerminkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "keharusan menyerahkan urusan keluarga kepada orang luar"
+        },
+        {
+          "id": "B",
+          "text": "cara menghindari hak dan kewajiban setelah akad"
+        },
+        {
+          "id": "C",
+          "text": "keinginan menjadikan kemewahan sebagai ukuran pernikahan"
+        },
+        {
+          "id": "D",
+          "text": "komitmen membangun rumah tangga sesuai ketentuan pernikahan"
+        },
+        {
+          "id": "E",
+          "text": "anggapan bahwa pernikahan hanya menyatukan dua keluarga besar"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tujuan pembelajaran Bab 9 menekankan komitmen, tanggung jawab, persatuan, dan menepati janji.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-31",
+      "package": "B",
+      "indicator_id": 31,
+      "topic": "Perceraian dalam Islam",
+      "type": "single_choice",
+      "question": "Talak raj’i dalam pembahasan buku PAI XI memiliki ciri utama berupa …",
+      "options": [
+        {
+          "id": "A",
+          "text": "merupakan masa tunggu sebelum seorang perempuan menikah pertama kali"
+        },
+        {
+          "id": "B",
+          "text": "masih memungkinkan rujuk selama ketentuan masa iddah dipenuhi"
+        },
+        {
+          "id": "C",
+          "text": "dilakukan sebelum akad agar pernikahan dapat dibatalkan"
+        },
+        {
+          "id": "D",
+          "text": "selalu berarti talak ketiga yang memutus hubungan selamanya"
+        },
+        {
+          "id": "E",
+          "text": "tidak dapat dirujuk dalam keadaan apa pun"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bab 9 membedakan talak raj’i dan ba’in; rujuk pada talak raj’i memiliki ketentuan khusus.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-32",
+      "package": "B",
+      "indicator_id": 32,
+      "topic": "Analisis permasalahan rumah tangga",
+      "type": "single_choice",
+      "question": "Suami dan istri berbeda pendapat tentang pengelolaan keuangan. Salah satu pihak mengusulkan mencatat kebutuhan bersama dan membicarakan prioritas sebelum mengambil keputusan. Sikap ini menunjukkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "keinginan menyalahkan pasangan tanpa memeriksa kebutuhan dan mendengar penjelasannya"
+        },
+        {
+          "id": "B",
+          "text": "tindakan yang mengabaikan tujuan membentuk keluarga harmonis"
+        },
+        {
+          "id": "C",
+          "text": "menyelesaikan masalah lewat komunikasi yang bertanggung jawab"
+        },
+        {
+          "id": "D",
+          "text": "upaya menghindari kewajiban yang sudah disepakati"
+        },
+        {
+          "id": "E",
+          "text": "penerapan hak untuk menguasai seluruh penghasilan keluarga"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bab 9 menekankan hak-kewajiban, pergaulan ma’ruf, tanggung jawab, dan komitmen pasangan.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-B-33",
+      "package": "B",
+      "indicator_id": 33,
+      "topic": "Latar belakang organisasi Islam",
+      "type": "single_choice",
+      "question": "Mengapa organisasi Islam mulai berkembang pada masa pergerakan nasional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "menghimpun umat untuk dakwah, pendidikan, dan kegiatan sosial"
+        },
+        {
+          "id": "B",
+          "text": "untuk menghindari keterlibatan umat dalam perubahan sosial"
+        },
+        {
+          "id": "C",
+          "text": "untuk menyatukan semua kegiatan ekonomi di bawah pemerintah kolonial"
+        },
+        {
+          "id": "D",
+          "text": "untuk menggantikan semua peran keluarga dalam masyarakat"
+        },
+        {
+          "id": "E",
+          "text": "untuk membatasi akses masyarakat terhadap pendidikan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bab 10 menjelaskan organisasi sosial-keagamaan memiliki peranan dalam pendidikan, dakwah, sosial, dan perjuangan kemerdekaan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-B-34",
+      "package": "B",
+      "indicator_id": 34,
+      "topic": "Sarekat Islam",
+      "type": "single_choice",
+      "question": "Haji Samanhudi dikenal dalam sejarah pergerakan Islam Indonesia karena …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mendirikan pesantren Persis di Bangil pada masa perkembangan organisasi"
+        },
+        {
+          "id": "B",
+          "text": "mendirikan Muhammadiyah di Yogyakarta pada awal abad ke-20"
+        },
+        {
+          "id": "C",
+          "text": "memprakarsai Nahdlatul Ulama di Surabaya pada tahun 1926"
+        },
+        {
+          "id": "D",
+          "text": "memprakarsai organisasi SDI di Surakarta"
+        },
+        {
+          "id": "E",
+          "text": "mendirikan PERSIS di Bandung"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Sumber sejarah UII menyebut SDI Surakarta didirikan Haji Samanhudi; H.O.S. Tjokroaminoto kemudian mengembangkan SI.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "SDI_HISTORY"
+      ]
+    },
+    {
+      "id": "PAI-B-35",
+      "package": "B",
+      "indicator_id": 35,
+      "topic": "Muhammadiyah",
+      "type": "single_choice",
+      "question": "Sebelum kemerdekaan, Muhammadiyah berupaya meningkatkan kecerdasan masyarakat. Kegiatan yang paling sesuai dengan peran tersebut adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "beralih ke perdagangan"
+        },
+        {
+          "id": "B",
+          "text": "menghentikan pembaruan metode pendidikan masyarakat"
+        },
+        {
+          "id": "C",
+          "text": "membuka sekolah umum dan sekolah agama"
+        },
+        {
+          "id": "D",
+          "text": "menjadikan kegiatan sosial sebagai sarana persaingan politik"
+        },
+        {
+          "id": "E",
+          "text": "membatasi pendidikan hanya untuk anggota organisasi"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Buku PAI XII menyebut pendirian sekolah umum dan agama sebagai bagian penting peran Muhammadiyah.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-B-36",
+      "package": "B",
+      "indicator_id": 36,
+      "topic": "Nahdlatul Ulama",
+      "type": "single_choice",
+      "question": "Informasi sejarah yang benar tentang Nahdlatul Ulama adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "NU berdiri di Jakarta pada 22 Oktober 1945"
+        },
+        {
+          "id": "B",
+          "text": "NU berdiri di Solo pada 16 Oktober 1905"
+        },
+        {
+          "id": "C",
+          "text": "NU berdiri di Yogyakarta pada 18 November 1912"
+        },
+        {
+          "id": "D",
+          "text": "NU berdiri di Bandung pada 12 September 1923"
+        },
+        {
+          "id": "E",
+          "text": "NU berdiri di Surabaya pada 31 Januari 1926"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku PAI XII Bab 10 mencatat tanggal berdiri NU 31 Januari 1926 di Surabaya.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-B-37",
+      "package": "B",
+      "indicator_id": 37,
+      "topic": "Persatuan Islam (PERSIS)",
+      "type": "single_choice",
+      "question": "Sejarah PERSIS mencatat organisasi ini bermula dari kelompok kajian keagamaan yang dipimpin oleh …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hasyim Asy’ari dan Wahab Hasbullah"
+        },
+        {
+          "id": "B",
+          "text": "Samanhudi dan Tjokroaminoto"
+        },
+        {
+          "id": "C",
+          "text": "Zamzam dan Muhammad Yunus"
+        },
+        {
+          "id": "D",
+          "text": "Abdul Halim dan Ahmad Sanusi"
+        },
+        {
+          "id": "E",
+          "text": "Ahmad Dahlan dan Mas Mansur"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Uraian rinci Bab 10 menyebut kelompok yang dipimpin Zamzam dan Muhammad Yunus; situs PERSIS mengonfirmasi keduanya.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10",
+        "PERSIS_HISTORY"
+      ]
+    },
+    {
+      "id": "PAI-B-38",
+      "package": "B",
+      "indicator_id": 38,
+      "topic": "Tokoh organisasi Islam",
+      "type": "single_choice",
+      "question": "K.H. Ahmad Dahlan dikenal sebagai tokoh yang mendirikan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nahdlatul Ulama"
+        },
+        {
+          "id": "B",
+          "text": "Sarekat Dagang Islam"
+        },
+        {
+          "id": "C",
+          "text": "Persatuan Islam"
+        },
+        {
+          "id": "D",
+          "text": "Muhammadiyah"
+        },
+        {
+          "id": "E",
+          "text": "Masyumi"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bab 10 menyebut Muhammadiyah didirikan di Yogyakarta oleh K.H. Ahmad Dahlan pada 18 November 1912.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-B-39",
+      "package": "B",
+      "indicator_id": 39,
+      "topic": "Persatuan umat Islam",
+      "type": "single_choice",
+      "question": "Pada masa perjuangan kemerdekaan, sejumlah organisasi dan pesantren bekerja dengan tujuan besar yang sama. Bentuk persatuan yang paling tepat dicontohkan oleh …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menolak kerja sama karena setiap organisasi memiliki ciri sendiri"
+        },
+        {
+          "id": "B",
+          "text": "mengoordinasikan peran untuk mendukung perjuangan bangsa"
+        },
+        {
+          "id": "C",
+          "text": "mengutamakan perdebatan internal daripada kepentingan bersama"
+        },
+        {
+          "id": "D",
+          "text": "membatasi bantuan hanya untuk anggota organisasi tertentu"
+        },
+        {
+          "id": "E",
+          "text": "menghindari tujuan kebangsaan karena berbeda pendekatan dakwah"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bab 10 menunjukkan organisasi dan pesantren memiliki peran terorganisasi dalam perjuangan kemerdekaan.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-B-40",
+      "package": "B",
+      "indicator_id": 40,
+      "topic": "Keteladanan tokoh Islam",
+      "type": "single_choice",
+      "question": "Apa nilai yang dapat diteladani dari peran Muhammadiyah dan NU dalam bidang pendidikan dan sosial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengutamakan popularitas dibanding layanan masyarakat"
+        },
+        {
+          "id": "B",
+          "text": "membatasi manfaat organisasi untuk kalangan sendiri"
+        },
+        {
+          "id": "C",
+          "text": "menghindari kerja sama ketika kebutuhan masyarakat meningkat"
+        },
+        {
+          "id": "D",
+          "text": "mengukur keberhasilan hanya dari banyaknya jabatan pengurus serta kedudukan yang diperoleh"
+        },
+        {
+          "id": "E",
+          "text": "memakai organisasi untuk mencerdaskan dan melayani masyarakat"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Bab 10 mencatat sekolah, madrasah, pesantren, rumah sakit, panti asuhan, dan kegiatan sosial sebagai bentuk kontribusi organisasi.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-C-01",
+      "package": "C",
+      "indicator_id": 1,
+      "topic": "Kandungan Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Seorang siswa diminta menjelaskan mengapa Q.S. al-Mā’idah/5:32 sering dikaitkan dengan kepedulian terhadap keselamatan. Jawaban yang paling sesuai isi materi adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ayat menempatkan kepentingan kelompok di atas keselamatan jiwa"
+        },
+        {
+          "id": "B",
+          "text": "ayat menganjurkan masyarakat menghindari orang yang membutuhkan"
+        },
+        {
+          "id": "C",
+          "text": "ayat mengajarkan agar pertolongan hanya diberikan kepada keluarga"
+        },
+        {
+          "id": "D",
+          "text": "ayat mengingatkan besarnya nilai menjaga kehidupan manusia"
+        },
+        {
+          "id": "E",
+          "text": "ayat membolehkan kekerasan ketika seseorang berbeda pendapat"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku PAI XI Bab 6 merangkum pesan ayat sebagai larangan kekerasan dan perintah memelihara kehidupan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-02",
+      "package": "C",
+      "indicator_id": 2,
+      "topic": "Makna memelihara kehidupan",
+      "type": "single_choice",
+      "question": "Ketika terjadi kecelakaan kecil di lapangan sekolah, beberapa siswa mengerumuni korban. Tindakan yang lebih menghargai kehidupan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "meninggalkan lokasi tanpa memberi tahu siapa pun"
+        },
+        {
+          "id": "B",
+          "text": "memberi ruang bagi korban dan memanggil petugas UKS"
+        },
+        {
+          "id": "C",
+          "text": "merekam wajah korban agar teman lain mengenalinya"
+        },
+        {
+          "id": "D",
+          "text": "memindahkan korban ramai-ramai tanpa arahan"
+        },
+        {
+          "id": "E",
+          "text": "menyalahkan korban sebelum mengetahui kejadiannya secara lengkap dari saksi atau petugas"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menolong korban perlu disertai langkah yang aman agar pertolongan tidak menambah risiko.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-03",
+      "package": "C",
+      "indicator_id": 3,
+      "topic": "Larangan membunuh",
+      "type": "single_choice",
+      "question": "Seorang siswa sengaja mendorong temannya hingga jatuh karena ingin membalas ejekan. Mengapa tindakan itu bertentangan dengan kandungan Q.S. al-Mā’idah/5:32?",
+      "options": [
+        {
+          "id": "A",
+          "text": "tindakan itu memakai kekerasan dan membahayakan orang lain dengan sengaja"
+        },
+        {
+          "id": "B",
+          "text": "tindakan itu menunjukkan keberanian menyampaikan pendapat"
+        },
+        {
+          "id": "C",
+          "text": "tindakan itu berusaha mengakhiri perbedaan secara damai"
+        },
+        {
+          "id": "D",
+          "text": "tindakan itu mendorong teman melaporkan masalah kepada guru"
+        },
+        {
+          "id": "E",
+          "text": "tindakan itu mengajak pihak lain melakukan musyawarah"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pesan yang dibahas dalam buku adalah menjauhi kekerasan dan menjaga kehidupan manusia.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-04",
+      "package": "C",
+      "indicator_id": 4,
+      "topic": "Nilai kemanusiaan",
+      "type": "single_choice",
+      "question": "Dalam kegiatan bakti sosial, panitia membagikan bantuan kepada warga tanpa membedakan suku dan agama. Prinsip yang tercermin dari tindakan tersebut adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "membatasi kepedulian hanya kepada kelompok sendiri"
+        },
+        {
+          "id": "B",
+          "text": "mengutamakan penerima bantuan yang memiliki jabatan"
+        },
+        {
+          "id": "C",
+          "text": "menjaga martabat manusia serta kehidupan"
+        },
+        {
+          "id": "D",
+          "text": "menilai kebutuhan seseorang berdasarkan asal daerah"
+        },
+        {
+          "id": "E",
+          "text": "menggantikan musyawarah dengan keputusan sepihak"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nilai kemanusiaan dalam Bab 6 diwujudkan melalui toleransi, kepedulian sosial, dan penghormatan terhadap kehidupan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-05",
+      "package": "C",
+      "indicator_id": 5,
+      "topic": "Penerapan di lingkungan sekolah",
+      "type": "single_choice",
+      "question": "Ketika sirene kebakaran berbunyi di sekolah, seorang siswa melihat asap keluar dari ruang penyimpanan. Tindakan yang paling tepat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengikuti prosedur evakuasi dan segera memberi tahu petugas sekolah"
+        },
+        {
+          "id": "B",
+          "text": "menunggu teman memastikan api sebelum bergerak ke tempat aman"
+        },
+        {
+          "id": "C",
+          "text": "kembali ke ruang untuk mengambil barang pribadi"
+        },
+        {
+          "id": "D",
+          "text": "membuka pintu ruangan berasap untuk mencari sumber api"
+        },
+        {
+          "id": "E",
+          "text": "mengajak siswa lain mendekat agar dapat merekam keadaan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Penerapan nilai menjaga kehidupan mengutamakan keselamatan, evakuasi, dan pemberitahuan kepada pihak berwenang.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-06",
+      "package": "C",
+      "indicator_id": 6,
+      "topic": "Penyelesaian konflik sesuai Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Dua kelompok warga berselisih tentang penggunaan lapangan. Agar masalah selesai tanpa mengancam keselamatan, langkah terbaik adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menghalangi akses lapangan untuk semua warga tanpa kesepakatan"
+        },
+        {
+          "id": "B",
+          "text": "membuat ancaman agar kelompok lain mundur"
+        },
+        {
+          "id": "C",
+          "text": "menguasai lapangan lebih dulu dengan mengerahkan massa"
+        },
+        {
+          "id": "D",
+          "text": "menyusun jadwal lewat dialog bersama pengurus"
+        },
+        {
+          "id": "E",
+          "text": "menyebarkan tuduhan kepada kelompok yang berbeda pendapat"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Musyawarah dan mediasi merupakan cara menyelesaikan konflik tanpa ancaman atau kekerasan.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-07",
+      "package": "C",
+      "indicator_id": 7,
+      "topic": "Hikmah Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Jika pesan Q.S. al-Mā’idah/5:32 diterapkan secara konsisten di lingkungan sekolah, dampak yang diharapkan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "tumbuhnya sikap peduli dan rasa aman antarsiswa"
+        },
+        {
+          "id": "B",
+          "text": "berkurangnya kemauan menolong siswa dari kelas lain"
+        },
+        {
+          "id": "C",
+          "text": "munculnya kebiasaan membalas kesalahan dengan kekerasan"
+        },
+        {
+          "id": "D",
+          "text": "meningkatnya persaingan untuk menunjukkan kekuatan"
+        },
+        {
+          "id": "E",
+          "text": "terbentuknya kelompok yang menutup diri dari lingkungan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Buku menautkan ayat dengan sikap toleransi, peduli sosial, cinta damai, dan tanggung jawab.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-08",
+      "package": "C",
+      "indicator_id": 8,
+      "topic": "Implementasi nilai ayat Q.S. al-Mā’idah: 32",
+      "type": "single_choice",
+      "question": "Ketika seorang teman mengalami serangan asma, Farah tidak memberinya minuman sembarangan. Ia segera menghubungi guru, mengambil obat milik korban yang memang telah disiapkan, dan menjaga area tetap lapang. Tindakan Farah menunjukkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "sikap yang menunda pertolongan hingga keadaan memburuk"
+        },
+        {
+          "id": "B",
+          "text": "keinginan menjadikan keadaan darurat sebagai perhatian umum"
+        },
+        {
+          "id": "C",
+          "text": "upaya menggantikan peran tenaga kesehatan secara mandiri"
+        },
+        {
+          "id": "D",
+          "text": "keputusan yang mengabaikan kebutuhan korban"
+        },
+        {
+          "id": "E",
+          "text": "kepedulian yang disertai usaha menjaga keselamatan korban dengan tepat"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ilustrasi menunjukkan kepedulian, bantuan yang sesuai, dan upaya mengurangi risiko bagi korban.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-09",
+      "package": "C",
+      "indicator_id": 9,
+      "topic": "Pengertian Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Syu’abul Iman disebut cabang iman karena setiap cabangnya …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menggantikan kewajiban pokok dalam rukun iman"
+        },
+        {
+          "id": "B",
+          "text": "amalan yang menjadi cabang keimanan"
+        },
+        {
+          "id": "C",
+          "text": "hanya berupa ilmu yang dipelajari tanpa diamalkan"
+        },
+        {
+          "id": "D",
+          "text": "berisi tata cara pembagian harta keluarga"
+        },
+        {
+          "id": "E",
+          "text": "merupakan nama kelompok organisasi keagamaan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buku PAI X menjelaskan bahwa 77 cabang iman berupa amalan atau perbuatan yang dilakukan mukmin.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-C-10",
+      "package": "C",
+      "indicator_id": 10,
+      "topic": "Cabang iman",
+      "type": "single_choice",
+      "question": "Perbuatan menyingkirkan benda tajam dari jalan agar tidak mencelakai orang lain termasuk cabang iman pada ranah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "keyakinan hati dan niat batin"
+        },
+        {
+          "id": "B",
+          "text": "perasaan yang tidak diwujudkan melalui tindakan"
+        },
+        {
+          "id": "C",
+          "text": "anggota badan atau tindakan nyata"
+        },
+        {
+          "id": "D",
+          "text": "lisan atau ucapan yang disampaikan"
+        },
+        {
+          "id": "E",
+          "text": "pengetahuan tentang sejarah organisasi"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hadis yang dicantumkan dalam buku Kelas X menyebut menyingkirkan gangguan dari jalan sebagai cabang iman; tindakan ini termasuk amal anggota badan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-C-11",
+      "package": "C",
+      "indicator_id": 11,
+      "topic": "Rukun iman dan Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Seorang siswa menyebut enam rukun iman sebagai pokok keyakinan, sedangkan 77 cabang iman sebagai bentuk amal. Penjelasan itu …",
+      "options": [
+        {
+          "id": "A",
+          "text": "tidak tepat karena rukun iman digantikan oleh cabang iman"
+        },
+        {
+          "id": "B",
+          "text": "sesuai hanya jika semua cabang berupa ucapan lisan"
+        },
+        {
+          "id": "C",
+          "text": "keliru karena cabang iman tidak berkaitan dengan amal"
+        },
+        {
+          "id": "D",
+          "text": "sesuai dengan penjelasan buku PAI Kelas X"
+        },
+        {
+          "id": "E",
+          "text": "keliru karena rukun iman hanya berjumlah lima"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Rangkuman buku Kelas X mencantumkan enam pilar iman dan 77 cabang yang terbagi ke ranah hati, lisan, dan anggota badan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-C-12",
+      "package": "C",
+      "indicator_id": 12,
+      "topic": "Karakteristik orang beriman",
+      "type": "single_choice",
+      "question": "Setelah menyelesaikan tugas dengan sungguh-sungguh, seorang siswa menerima hasil yang belum sesuai harapan. Ia tetap berdoa, tawakal, dan menyusun perbaikan. Sikap ini mencerminkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "keyakinan bahwa usaha tidak diperlukan dalam hidup"
+        },
+        {
+          "id": "B",
+          "text": "keimanan yang tampak dalam tawakal dan ketekunan"
+        },
+        {
+          "id": "C",
+          "text": "keinginan untuk menghindari semua tanggung jawab"
+        },
+        {
+          "id": "D",
+          "text": "ketidakpedulian terhadap hasil dari usaha sendiri"
+        },
+        {
+          "id": "E",
+          "text": "sikap menyalahkan orang lain atas kekurangan diri"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buku Kelas X menyebut tawakal setelah usaha dan doa serta kesabaran ketika menghadapi ujian sebagai tanda dan manfaat iman.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-C-13",
+      "package": "C",
+      "indicator_id": 13,
+      "topic": "Penerapan iman dalam kehidupan",
+      "type": "single_choice",
+      "question": "Aisyah menjaga perkataannya ketika berdiskusi dan tidak menyebarkan rahasia teman yang dipercayakan kepadanya. Perilaku itu mencerminkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mencari pujian dengan menyampaikan semua rahasia"
+        },
+        {
+          "id": "B",
+          "text": "menolak berkomunikasi untuk menghindari perbedaan pendapat"
+        },
+        {
+          "id": "C",
+          "text": "menghindari tanggung jawab ketika teman meminta bantuan"
+        },
+        {
+          "id": "D",
+          "text": "menilai keimanan teman dari banyaknya unggahan"
+        },
+        {
+          "id": "E",
+          "text": "menjaga lisan dan menutupi aib sebagai bukti iman"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku PAI XI Bab 2 secara khusus membahas memelihara lisan dan menutupi aib orang lain sebagai bukti beriman.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB2"
+      ]
+    },
+    {
+      "id": "PAI-C-14",
+      "package": "C",
+      "indicator_id": 14,
+      "topic": "Rasa malu dan tanggung jawab",
+      "type": "single_choice",
+      "question": "Seorang anggota OSIS menolak menyebarkan foto temannya yang memalukan. Ia juga melaporkan pelanggaran melalui jalur yang tepat. Hubungan rasa malu dan tanggung jawab dalam perilaku itu adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mempermalukan pelaku agar ia merasa jera"
+        },
+        {
+          "id": "B",
+          "text": "menjaga kehormatan sekaligus bertindak benar ketika ada masalah tanpa menyebarkan foto"
+        },
+        {
+          "id": "C",
+          "text": "menyembunyikan semua pelanggaran agar tidak menimbulkan konflik"
+        },
+        {
+          "id": "D",
+          "text": "membiarkan masalah agar tidak perlu berbicara kepada siapa pun"
+        },
+        {
+          "id": "E",
+          "text": "menghindari tanggung jawab karena takut dianggap ikut campur"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Haya’ mendorong seseorang menjauhi hal tercela; tanggung jawab mengarahkan penyelesaian masalah melalui cara yang patut.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB7",
+        "PAI_XI_BAB2"
+      ]
+    },
+    {
+      "id": "PAI-C-15",
+      "package": "C",
+      "indicator_id": 15,
+      "topic": "Manfaat Syu’abul Iman",
+      "type": "single_choice",
+      "question": "Menurut Bab 2 PAI Kelas X, iman dapat membantu seseorang menghadapi masalah dengan sikap …",
+      "options": [
+        {
+          "id": "A",
+          "text": "memaksakan kehendak agar masalah cepat berakhir"
+        },
+        {
+          "id": "B",
+          "text": "pasrah tanpa melakukan usaha yang diperlukan"
+        },
+        {
+          "id": "C",
+          "text": "gelisah serta menyalahkan orang lain"
+        },
+        {
+          "id": "D",
+          "text": "tenang, sabar, dan bertawakal"
+        },
+        {
+          "id": "E",
+          "text": "menghindari semua keputusan yang sulit"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku menyebut iman menumbuhkan jiwa tenang dan sikap tawakal serta sabar dalam menghadapi ujian.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_X"
+      ]
+    },
+    {
+      "id": "PAI-C-16",
+      "package": "C",
+      "indicator_id": 16,
+      "topic": "Analisis perilaku beriman",
+      "type": "single_choice",
+      "question": "Doni dipercaya mengumpulkan tugas teman-temannya. Ia tidak mengubah data keterlambatan meskipun diminta sahabatnya. Penilaian paling tepat terhadap tindakan Doni ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ia menempatkan kejujuran dan amanah di atas kepentingan pribadi"
+        },
+        {
+          "id": "B",
+          "text": "ia menunjukkan malu yang membuatnya enggan mengambil keputusan"
+        },
+        {
+          "id": "C",
+          "text": "ia menghindari tanggung jawab dengan menyerahkan tugas kepada teman"
+        },
+        {
+          "id": "D",
+          "text": "ia mengutamakan persahabatan dengan menyembunyikan fakta"
+        },
+        {
+          "id": "E",
+          "text": "ia mengamalkan cabang iman dengan mengubah informasi agar tidak merugikan orang"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Buku PAI X dan XI menempatkan jujur, amanah, dan tidak mengkhianati kepercayaan sebagai perilaku beriman.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_X",
+        "PAI_XI_BAB2"
+      ]
+    },
+    {
+      "id": "PAI-C-17",
+      "package": "C",
+      "indicator_id": 17,
+      "topic": "Hukum silaturahmi",
+      "type": "single_choice",
+      "question": "Berdasarkan penjelasan Fatwa Tarjih yang dirujuk, menyambung hubungan baik dengan kerabat dan kenalan merupakan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "pilihan sosial yang boleh diputus hanya karena perbedaan pendapat"
+        },
+        {
+          "id": "B",
+          "text": "kebiasaan tanpa nilai agama"
+        },
+        {
+          "id": "C",
+          "text": "kegiatan yang dilarang jika dilakukan di luar hari raya"
+        },
+        {
+          "id": "D",
+          "text": "silaturahim yang wajib dijaga"
+        },
+        {
+          "id": "E",
+          "text": "hubungan yang hanya diperlukan ketika membutuhkan bantuan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Fatwa Tarjih menyebut silaturahim sebagai sesuatu yang wajib dalam konteks pembahasannya dan menjelaskan bentuknya lewat salam, bantuan, atau kunjungan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "FATWA_SILATURAHMI"
+      ]
+    },
+    {
+      "id": "PAI-C-18",
+      "package": "C",
+      "indicator_id": 18,
+      "topic": "Toleransi bertetangga",
+      "type": "single_choice",
+      "question": "Seorang tetangga berbeda agama meminta bantuan ketika terjadi kebocoran gas di rumahnya. Sikap yang sesuai prinsip memuliakan tetangga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menunda pertolongan sampai keluarganya yang datang"
+        },
+        {
+          "id": "B",
+          "text": "mengamankan keadaan dan menghubungi petugas yang tepat dengan segera"
+        },
+        {
+          "id": "C",
+          "text": "mengambil foto keadaan rumah untuk dibagikan"
+        },
+        {
+          "id": "D",
+          "text": "meminta tetangga mengikuti keyakinan kita sebelum dibantu"
+        },
+        {
+          "id": "E",
+          "text": "menolak bantuan karena perbedaan keyakinan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "NU Online menjelaskan kewajiban memenuhi hak tetangga termasuk non-Muslim; keselamatan dan pertolongan tidak dibatasi perbedaan agama.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-C-19",
+      "package": "C",
+      "indicator_id": 19,
+      "topic": "Larangan menyakiti tetangga",
+      "type": "single_choice",
+      "question": "Perbuatan yang bertentangan dengan larangan menyakiti tetangga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menyebarkan data pribadi tetangga tanpa izin"
+        },
+        {
+          "id": "B",
+          "text": "memberi salam saat bertemu di jalan lingkungan"
+        },
+        {
+          "id": "C",
+          "text": "menjenguk tetangga yang sedang sakit"
+        },
+        {
+          "id": "D",
+          "text": "meminta izin sebelum menggunakan fasilitas bersama"
+        },
+        {
+          "id": "E",
+          "text": "menghubungi tetangga ketika ada bahaya yang mengancam"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Menjaga privasi dan kehormatan tetangga termasuk hak yang dibahas dalam rujukan adab bertetangga NU Online.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-C-20",
+      "package": "C",
+      "indicator_id": 20,
+      "topic": "Penerapan adab bermasyarakat",
+      "type": "single_choice",
+      "question": "Dalam musyawarah lingkungan, seorang remaja tidak setuju dengan hasil akhir tetapi tetap menerima keputusan yang disepakati. Sikap ini menunjukkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menghindari kehidupan sosial karena ada perbedaan"
+        },
+        {
+          "id": "B",
+          "text": "menolak tanggung jawab terhadap keputusan bersama"
+        },
+        {
+          "id": "C",
+          "text": "meminta keputusan dibatalkan tanpa alasan yang jelas"
+        },
+        {
+          "id": "D",
+          "text": "menghormati proses musyawarah dan menjaga kerukunan"
+        },
+        {
+          "id": "E",
+          "text": "menganggap pendapat pribadi harus selalu dimenangkan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku PAI XI Bab 6 mengaitkan penghormatan, penerimaan hasil musyawarah, dan penyelesaian masalah dengan kerukunan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB6"
+      ]
+    },
+    {
+      "id": "PAI-C-21",
+      "package": "C",
+      "indicator_id": 21,
+      "topic": "Menjaga hak tetangga",
+      "type": "single_choice",
+      "question": "Tetangga mendapat kabar gembira karena anaknya lulus seleksi perguruan tinggi. Salah satu hak tetangga yang patut dipenuhi ialah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengabaikan kabar tersebut agar tidak terlibat urusan orang lain"
+        },
+        {
+          "id": "B",
+          "text": "menyebarkan hasil seleksi kepada orang tanpa izin"
+        },
+        {
+          "id": "C",
+          "text": "membandingkan keberhasilan anaknya dengan anak lain"
+        },
+        {
+          "id": "D",
+          "text": "meminta sebagian hadiah sebagai balasan"
+        },
+        {
+          "id": "E",
+          "text": "mengucapkan selamat dan ikut menghargai kegembiraannya dengan sopan"
+        }
+      ],
+      "answer": "E",
+      "explanation": "NU Online mengutip hak tetangga untuk diberi ucapan selamat ketika memperoleh kebaikan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-C-22",
+      "package": "C",
+      "indicator_id": 22,
+      "topic": "Pengertian tetangga",
+      "type": "single_choice",
+      "question": "Seseorang tinggal di rumah susun dan berinteraksi dengan penghuni unit di atas serta di bawahnya. Dalam pembahasan NU Online, penghuni tersebut …",
+      "options": [
+        {
+          "id": "A",
+          "text": "hanya dianggap tetangga bila memiliki agama yang sama"
+        },
+        {
+          "id": "B",
+          "text": "tidak memiliki hak bertetangga karena tinggal bertingkat"
+        },
+        {
+          "id": "C",
+          "text": "tidak termasuk tetangga karena tidak tinggal di sisi kiri rumah"
+        },
+        {
+          "id": "D",
+          "text": "termasuk lingkungan tetangga karena kedekatan tempat tinggal secara vertikal"
+        },
+        {
+          "id": "E",
+          "text": "baru menjadi tetangga jika berasal dari keluarga yang sama"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Artikel NU Online menjelaskan bahwa lingkungan tetangga pada masa kini dapat meluas secara vertikal seperti di apartemen atau rumah susun.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-C-23",
+      "package": "C",
+      "indicator_id": 23,
+      "topic": "Tolong-menolong",
+      "type": "single_choice",
+      "question": "Ketika tetangga mengalami kesulitan ekonomi sementara, bentuk pertolongan yang paling patut adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menyebarkan kondisinya agar menjadi pelajaran bagi warga"
+        },
+        {
+          "id": "B",
+          "text": "menawarkan bantuan sesuai kemampuan tanpa merendahkan"
+        },
+        {
+          "id": "C",
+          "text": "menolong dengan syarat ia mengumumkan rasa terima kasih"
+        },
+        {
+          "id": "D",
+          "text": "menghindari keluarga tersebut agar tidak dimintai bantuan"
+        },
+        {
+          "id": "E",
+          "text": "menunda bantuan sampai ia dapat membalas dengan nilai sama"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hak tetangga mencakup membantu saat dibutuhkan; bantuan dilakukan dengan cara yang menjaga kehormatan penerima.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "NU_TETANGGA"
+      ]
+    },
+    {
+      "id": "PAI-C-24",
+      "package": "C",
+      "indicator_id": 24,
+      "topic": "Manfaat silaturahmi",
+      "type": "single_choice",
+      "question": "Selain mempererat hubungan keluarga, silaturahmi menurut hadis yang dikutip Kemenag juga dikaitkan dengan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "kebebasan memutus hubungan dengan kerabat yang jauh"
+        },
+        {
+          "id": "B",
+          "text": "penghapusan seluruh kewajiban sosial kepada orang lain"
+        },
+        {
+          "id": "C",
+          "text": "rezeki yang lapang beserta umur yang diberkahi"
+        },
+        {
+          "id": "D",
+          "text": "kepastian semua anggota keluarga akan memiliki pendapat sama"
+        },
+        {
+          "id": "E",
+          "text": "jaminan bahwa seseorang tidak mengalami kesulitan ekonomi"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bahan Kemenag memuat hadis tentang bertambahnya keberkahan dalam rezeki dan usia bagi orang yang menyambung kekerabatan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "KEMENAG_SILATURAHMI"
+      ]
+    },
+    {
+      "id": "PAI-C-25",
+      "package": "C",
+      "indicator_id": 25,
+      "topic": "Pengertian pernikahan",
+      "type": "single_choice",
+      "question": "Pernikahan menurut uraian Bab 9 bukan hanya akad, tetapi juga ikatan yang menimbulkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "kebebasan membatalkan kesepakatan tanpa ketentuan"
+        },
+        {
+          "id": "B",
+          "text": "hubungan yang tidak memerlukan tanggung jawab berkelanjutan"
+        },
+        {
+          "id": "C",
+          "text": "hak sepihak keluarga penyelenggara pesta"
+        },
+        {
+          "id": "D",
+          "text": "hak dan kewajiban bagi masing-masing pihak"
+        },
+        {
+          "id": "E",
+          "text": "kewajiban untuk mengikuti seluruh keputusan masyarakat"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku mendefinisikan pernikahan sebagai akad yang membentuk ikatan serta hak dan kewajiban pasangan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-26",
+      "package": "C",
+      "indicator_id": 26,
+      "topic": "Hukum pernikahan",
+      "type": "single_choice",
+      "question": "Dalam buku PAI Kelas XI, hukum menikah menjadi makruh pada keadaan seseorang yang …",
+      "options": [
+        {
+          "id": "A",
+          "text": "ingin menikah tetapi bekal nafkah belum memadai"
+        },
+        {
+          "id": "B",
+          "text": "mampu dan khawatir terjerumus zina jika tidak menikah"
+        },
+        {
+          "id": "C",
+          "text": "tidak memiliki faktor yang mendorong atau menghalangi nikah"
+        },
+        {
+          "id": "D",
+          "text": "mampu serta dapat menjaga diri dari godaan zina"
+        },
+        {
+          "id": "E",
+          "text": "berniat menyakiti pasangan melalui pernikahan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Buku menyebut makruh ketika seseorang memiliki keinginan tetapi hanya memiliki bekal biaya pernikahan dan belum memiliki bekal nafkah.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-27",
+      "package": "C",
+      "indicator_id": 27,
+      "topic": "Tujuan pernikahan",
+      "type": "single_choice",
+      "question": "Apa makna sakinah dalam tujuan pernikahan sebagaimana dikaitkan dengan Q.S. ar-Rūm/30:21?",
+      "options": [
+        {
+          "id": "A",
+          "text": "kebebasan untuk mengabaikan kebutuhan pasangan"
+        },
+        {
+          "id": "B",
+          "text": "ketenteraman dalam kehidupan pasangan"
+        },
+        {
+          "id": "C",
+          "text": "persaingan untuk memperoleh kedudukan sosial"
+        },
+        {
+          "id": "D",
+          "text": "hubungan yang bebas dari kewajiban dan komitmen"
+        },
+        {
+          "id": "E",
+          "text": "kesamaan kekayaan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Q.S. ar-Rūm/30:21 menyebut tujuan memperoleh ketenteraman serta mawaddah dan rahmah.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-28",
+      "package": "C",
+      "indicator_id": 28,
+      "topic": "Rukun nikah",
+      "type": "single_choice",
+      "question": "Dalam suatu akad, wali telah menyampaikan ijab dan calon suami menjawab kabul dengan jelas serta bersambung. Bagian rukun nikah yang sedang dilaksanakan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "pemilihan pasangan berdasarkan keturunan"
+        },
+        {
+          "id": "B",
+          "text": "daftar tamu"
+        },
+        {
+          "id": "C",
+          "text": "penentuan mahar setelah resepsi"
+        },
+        {
+          "id": "D",
+          "text": "penetapan wali setelah akad selesai"
+        },
+        {
+          "id": "E",
+          "text": "sighat atau ijab kabul"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Sighat berupa ijab dan kabul merupakan salah satu dari lima rukun nikah dalam Bab 9.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-29",
+      "package": "C",
+      "indicator_id": 29,
+      "topic": "Hak dan kewajiban suami istri",
+      "type": "single_choice",
+      "question": "Istri menjaga kehormatan diri dan harta keluarga, sementara suami memberi nafkah sesuai kemampuan. Situasi ini memperlihatkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "pemenuhan kewajiban masing-masing dalam rumah tangga"
+        },
+        {
+          "id": "B",
+          "text": "penggantian akad dengan kesepakatan lisan sehari-hari"
+        },
+        {
+          "id": "C",
+          "text": "penyerahan seluruh urusan keluarga kepada wali"
+        },
+        {
+          "id": "D",
+          "text": "pembagian tugas yang tidak berkaitan dengan pernikahan"
+        },
+        {
+          "id": "E",
+          "text": "penghapusan hak salah satu pasangan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bab 9 menguraikan kewajiban suami dan istri, termasuk nafkah, menjaga kehormatan, serta pengelolaan keluarga.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-30",
+      "package": "C",
+      "indicator_id": 30,
+      "topic": "Pernikahan dalam kehidupan",
+      "type": "single_choice",
+      "question": "Calon pasangan memilih menunda rencana pernikahan sampai keduanya siap menjalankan hak dan tanggung jawab serta memenuhi ketentuan hukum. Keputusan itu menunjukkan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "anggapan bahwa pernikahan hanya ditentukan oleh persetujuan teman"
+        },
+        {
+          "id": "B",
+          "text": "keyakinan bahwa pesta lebih penting daripada kesiapan pasangan"
+        },
+        {
+          "id": "C",
+          "text": "upaya menghindari semua bentuk hubungan keluarga"
+        },
+        {
+          "id": "D",
+          "text": "kesiapan berkomitmen dan bertanggung jawab dalam pernikahan"
+        },
+        {
+          "id": "E",
+          "text": "keputusan yang mengabaikan ketentuan pernikahan dalam Islam"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Buku Bab 9 menekankan komitmen, tanggung jawab, serta kepatuhan terhadap ketentuan pernikahan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C3",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-31",
+      "package": "C",
+      "indicator_id": 31,
+      "topic": "Perceraian dalam Islam",
+      "type": "single_choice",
+      "question": "Menurut uraian Bab 9 PAI Kelas XI, istilah rujuk merujuk pada …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengucapkan talak untuk ketiga kalinya"
+        },
+        {
+          "id": "B",
+          "text": "menetapkan masa tunggu sebelum akad pertama"
+        },
+        {
+          "id": "C",
+          "text": "menikahi seseorang tanpa wali dan saksi"
+        },
+        {
+          "id": "D",
+          "text": "mengakhiri masa iddah tanpa ketentuan apa pun"
+        },
+        {
+          "id": "E",
+          "text": "kembali kepada istri dalam iddah talak raj’i sesuai ketentuan syariat"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku mendefinisikan rujuk sebagai mengembalikan istri yang masih dalam masa iddah talak raj’i, bukan ba’in.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-32",
+      "package": "C",
+      "indicator_id": 32,
+      "topic": "Analisis permasalahan rumah tangga",
+      "type": "single_choice",
+      "question": "Dalam rumah tangga, salah satu pihak merasa keberatan karena keputusan diambil tanpa mendengarkan pendapatnya. Penyelesaian yang sejalan dengan nilai tanggung jawab keluarga adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengulang keputusan sepihak agar masalah segera selesai"
+        },
+        {
+          "id": "B",
+          "text": "menyampaikan masalah keluarga kepada publik untuk mencari dukungan"
+        },
+        {
+          "id": "C",
+          "text": "membuka dialog dan mempertimbangkan hak serta kondisi kedua pihak secara adil"
+        },
+        {
+          "id": "D",
+          "text": "menolak mendengarkan karena keputusan sudah dibuat"
+        },
+        {
+          "id": "E",
+          "text": "menghindari pembicaraan sampai salah satu pihak menyerah"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Prinsip pergaulan ma’ruf, saling menghormati, dan memahami hak-kewajiban mendukung penyelesaian yang baik.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XI_BAB9"
+      ]
+    },
+    {
+      "id": "PAI-C-33",
+      "package": "C",
+      "indicator_id": 33,
+      "topic": "Latar belakang organisasi Islam",
+      "type": "single_choice",
+      "question": "Munculnya organisasi Islam pada masa pergerakan dapat dipahami sebagai usaha masyarakat untuk …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menghimpun umat untuk dakwah, pendidikan, dan perjuangan"
+        },
+        {
+          "id": "B",
+          "text": "menghilangkan peran pendidikan dan layanan sosial yang dibutuhkan masyarakat luas"
+        },
+        {
+          "id": "C",
+          "text": "membatasi hubungan antarkelompok umat"
+        },
+        {
+          "id": "D",
+          "text": "menghindari keterlibatan dalam persoalan bangsa"
+        },
+        {
+          "id": "E",
+          "text": "mengganti seluruh tradisi lokal tanpa dialog"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bab 10 menggambarkan organisasi Islam tumbuh untuk menjawab kebutuhan dakwah, sosial, pendidikan, dan kebangsaan.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-C-34",
+      "package": "C",
+      "indicator_id": 34,
+      "topic": "Sarekat Islam",
+      "type": "single_choice",
+      "question": "Nama H.O.S. Tjokroaminoto terutama dikaitkan dengan perkembangan Sarekat Islam karena ia …",
+      "options": [
+        {
+          "id": "A",
+          "text": "menjadi pendiri Nahdlatul Ulama pada 1926"
+        },
+        {
+          "id": "B",
+          "text": "mendirikan Muhammadiyah pada 1912"
+        },
+        {
+          "id": "C",
+          "text": "mengembangkan kepemimpinan dan pengaruh Sarekat Islam"
+        },
+        {
+          "id": "D",
+          "text": "mendirikan Sarekat Dagang Islam di Surakarta sebagai pendiri organisasi pada awal pergerakan"
+        },
+        {
+          "id": "E",
+          "text": "memprakarsai kelompok kajian PERSIS di Bandung"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sumber sejarah membedakan pendirian SDI oleh Haji Samanhudi dari peran H.O.S. Tjokroaminoto dalam perkembangan SI.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "SDI_HISTORY"
+      ]
+    },
+    {
+      "id": "PAI-C-35",
+      "package": "C",
+      "indicator_id": 35,
+      "topic": "Muhammadiyah",
+      "type": "single_choice",
+      "question": "Salah satu alasan Muhammadiyah berperan penting dalam pendidikan sebelum kemerdekaan adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "mengutamakan perdagangan daripada kegiatan pendidikan"
+        },
+        {
+          "id": "B",
+          "text": "mendirikan sekolah umum dan agama untuk mencerdaskan masyarakat luas"
+        },
+        {
+          "id": "C",
+          "text": "menghapus layanan sosial yang telah berkembang di masyarakat"
+        },
+        {
+          "id": "D",
+          "text": "membatasi kesempatan belajar bagi masyarakat di luar organisasi"
+        },
+        {
+          "id": "E",
+          "text": "menjadikan kegiatan belajar hanya untuk calon pengurus pusat"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buku PAI XII menjelaskan Muhammadiyah mendirikan sekolah umum dan agama sebagai upaya mencerdaskan masyarakat.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C2",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-C-36",
+      "package": "C",
+      "indicator_id": 36,
+      "topic": "Nahdlatul Ulama",
+      "type": "single_choice",
+      "question": "Tahun berdirinya Nahdlatul Ulama yang sesuai dengan keterangan buku kelas XII adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "1908"
+        },
+        {
+          "id": "B",
+          "text": "1923"
+        },
+        {
+          "id": "C",
+          "text": "1912"
+        },
+        {
+          "id": "D",
+          "text": "1946"
+        },
+        {
+          "id": "E",
+          "text": "1926"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Buku PAI XII menyebut NU didirikan di Surabaya pada 31 Januari 1926.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-C-37",
+      "package": "C",
+      "indicator_id": 37,
+      "topic": "Persatuan Islam (PERSIS)",
+      "type": "single_choice",
+      "question": "Tokoh yang bersama Haji Zamzam dikenal memprakarsai pembentukan PERSIS adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "K.H. Ahmad Dahlan"
+        },
+        {
+          "id": "B",
+          "text": "H.O.S. Tjokroaminoto"
+        },
+        {
+          "id": "C",
+          "text": "K.H. Mas Mansur"
+        },
+        {
+          "id": "D",
+          "text": "Haji Muhammad Yunus"
+        },
+        {
+          "id": "E",
+          "text": "K.H. Wahab Hasbullah"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Uraian rinci Bab 10 menyebut PERSIS berawal dari kelompok yang dipimpin Zamzam dan Muhammad Yunus; sejarah resmi PERSIS mengonfirmasi hal itu.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10",
+        "PERSIS_HISTORY"
+      ]
+    },
+    {
+      "id": "PAI-C-38",
+      "package": "C",
+      "indicator_id": 38,
+      "topic": "Tokoh organisasi Islam",
+      "type": "single_choice",
+      "question": "K.H. Hasyim Asy’ari dan K.H. Wahab Hasbullah merupakan tokoh penting dalam pembentukan …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sarekat Dagang Islam"
+        },
+        {
+          "id": "B",
+          "text": "Muhammadiyah"
+        },
+        {
+          "id": "C",
+          "text": "Persatuan Umat Islam"
+        },
+        {
+          "id": "D",
+          "text": "Persatuan Islam"
+        },
+        {
+          "id": "E",
+          "text": "Nahdlatul Ulama"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ringkasan Bab 10 menyebut K.H. Hasyim Asy’ari dan K.H. Wahab Hasbullah sebagai tokoh penting dalam pembentukan NU.",
+      "difficulty": "Mudah",
+      "cognitive_level": "C1",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-C-39",
+      "package": "C",
+      "indicator_id": 39,
+      "topic": "Persatuan umat Islam",
+      "type": "single_choice",
+      "question": "Pada masa perjuangan, organisasi dan pesantren dapat berperan bersama karena …",
+      "options": [
+        {
+          "id": "A",
+          "text": "semua organisasi menghapus identitas dan kegiatan masing-masing"
+        },
+        {
+          "id": "B",
+          "text": "mengoordinasikan tenaga umat untuk tujuan kemerdekaan"
+        },
+        {
+          "id": "C",
+          "text": "perjuangan hanya menjadi tanggung jawab satu organisasi"
+        },
+        {
+          "id": "D",
+          "text": "kegiatan pendidikan harus dihentikan selama masa pergerakan"
+        },
+        {
+          "id": "E",
+          "text": "perbedaan pandangan membuat kerja sama tidak diperlukan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bab 10 menjelaskan perjuangan menjadi lebih terorganisasi dan berbagai organisasi turut berjuang menuju kemerdekaan.",
+      "difficulty": "Sulit",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    },
+    {
+      "id": "PAI-C-40",
+      "package": "C",
+      "indicator_id": 40,
+      "topic": "Keteladanan tokoh Islam",
+      "type": "single_choice",
+      "question": "Apa keteladanan yang dapat diambil dari organisasi yang membangun sekolah, madrasah, pesantren, dan layanan sosial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "menghindari kerja sosial karena tidak menghasilkan popularitas"
+        },
+        {
+          "id": "B",
+          "text": "mengutamakan persaingan lembaga daripada mutu layanan"
+        },
+        {
+          "id": "C",
+          "text": "memakai kemampuan bersama demi kebutuhan masyarakat"
+        },
+        {
+          "id": "D",
+          "text": "memusatkan manfaat organisasi pada kelompok yang sama"
+        },
+        {
+          "id": "E",
+          "text": "mengukur pengaruh tokoh"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Buku PAI XII menampilkan kontribusi pendidikan dan sosial sebagai bentuk peran organisasi Islam bagi masyarakat dan bangsa.",
+      "difficulty": "Sedang",
+      "cognitive_level": "C4",
+      "source_ids": [
+        "PAI_XII_BAB10"
+      ]
+    }
+  ]
+}
+

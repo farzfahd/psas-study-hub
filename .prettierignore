@@ -1,0 +1,16 @@
+node_modules
+dist
+package-lock.json
+question_bank.json
+QUESTION_PREVIEW.md
+# Project source-of-truth documents are authored content, not generated code.
+README.md
+CONTENT_MAPPING.md
+MATERI_RINGKAS.md
+SOURCES.md
+DESIGN_REFERENCE.md
+OPENCODE_PROMPT.md
+NEW/
+psas_study_hub_v5/
+psas_materi_per_topik_v6/
+
