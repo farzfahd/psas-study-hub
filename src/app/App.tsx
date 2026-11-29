@@ -134,7 +134,7 @@ function RoutedApp(): ReactElement {
     }
     return second ? <SubjectPage subjectId={second} /> : <SubjectsPage />;
   }
-  if (route === 'materi') return second ? <MaterialDetailPage slug={second} /> : <MaterialsPage />;
+  if (route === 'materi') return <SubjectsPage />;
   if (route === 'latihan') {
     if (second && ALL_PACKAGE_IDS.includes(second as PackageId))
       return (
@@ -186,10 +186,10 @@ function HomePage(): ReactElement {
             Mulai latihan <IconArrowRight width={18} height={18} />
           </Link>
           <Link
-            to="/materi"
+            to="/subjects"
             className="btn border border-white/40 bg-white/10 text-white no-underline hover:bg-white/20"
           >
-            Lihat materi
+            Lihat mapel
           </Link>
         </div>
       </section>
@@ -231,7 +231,7 @@ function HomePage(): ReactElement {
           </div>
           <p className="max-w-md text-sm text-muted">
             Beranda menampilkan mapel yang sedang atau paling dekat dengan jadwal. Mapel lain tetap
-            tersedia melalui menu Materi dan Latihan.
+            tersedia melalui menu Mapel dan Latihan.
           </p>
         </div>
         <div className="mt-5 space-y-6">
@@ -241,7 +241,8 @@ function HomePage(): ReactElement {
           {contextualSubjects.length === 0 && (
             <div className="rounded-2xl border border-dashed border-line bg-canvas p-5 text-sm text-muted">
               Sesi berikutnya belum memiliki modul latihan di website. Jadwal tetap tampil di
-              kalender, dan semua materi serta latihan dapat dibuka dari navbar.
+              kalender, dan semua materi serta latihan dapat dibuka dari halaman Mapel serta navbar
+              Latihan.
             </div>
           )}
         </div>
@@ -255,8 +256,8 @@ function HomePage(): ReactElement {
               Materi yang diujikan
             </h2>
           </div>
-          <Link to="/materi" className="text-sm font-semibold text-primary-hover underline">
-            Semua materi
+          <Link to="/subjects" className="text-sm font-semibold text-primary-hover underline">
+            Semua mapel
           </Link>
         </div>
         <div className="mt-5 grid gap-4 md:grid-cols-2">
@@ -702,51 +703,6 @@ function IndicatorsPage({ subjectId }: { subjectId: string }): ReactElement {
   );
 }
 
-function MaterialsPage(): ReactElement {
-  return (
-    <Page>
-      <header>
-        <p className="text-sm font-semibold text-primary">Ringkasan belajar</p>
-        <h1 className="mt-1 text-3xl font-bold text-ink">Materi PSAS per mata pelajaran</h1>
-        <p className="mt-3 max-w-2xl text-muted">
-          Materi v6 dibagi menjadi modul topik agar setiap konsep memiliki ruang belajar sendiri.
-          Pilih mapel lalu buka card topik yang ingin dipelajari.
-        </p>
-      </header>
-      <div className="mt-8 space-y-8">
-        {SUBJECT_MODULES.map((subject) => (
-          <section
-            key={subject.subjectId}
-            aria-labelledby={`${subject.subjectId}-materials-heading`}
-          >
-            <div className="flex flex-wrap items-end justify-between gap-2">
-              <div>
-                <p className="text-sm font-semibold text-primary">
-                  {subject.grade} · {subject.semester}
-                </p>
-                <h2
-                  id={`${subject.subjectId}-materials-heading`}
-                  className="mt-1 text-2xl font-bold text-ink"
-                >
-                  {subject.name}
-                </h2>
-              </div>
-              <span className="text-sm text-muted">
-                {subject.topics.length} topik · {subject.indicatorCount} indikator
-              </span>
-            </div>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {subject.topics.map((topic) => (
-                <HubTopicCard key={topic.slug} subject={subject} topic={topic} />
-              ))}
-            </div>
-          </section>
-        ))}
-      </div>
-    </Page>
-  );
-}
-
 function HubTopicCard({
   subject,
   topic,
@@ -817,7 +773,7 @@ function HubTopicDetailPage({
   );
 }
 
-function MaterialDetailPage({ slug }: { slug: string }): ReactElement {
+export function MaterialDetailPage({ slug }: { slug: string }): ReactElement {
   const topic = getMateriTopic(slug);
   const { bank } = useApp();
   if (!topic) return <NotFoundPage />;
