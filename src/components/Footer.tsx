@@ -28,8 +28,8 @@ export function Footer(): ReactElement {
         </p>
         <p className="mt-4 text-xs">
           Latihan belajar mandiri untuk teman sekelas — bukan sistem ujian resmi sekolah.{' '}
-          <Link to="/materi" className="font-semibold text-primary-hover underline">
-            Materi
+          <Link to="/subjects" className="font-semibold text-primary-hover underline">
+            Mapel
           </Link>{' '}
           ·{' '}
           <Link to="/latihan" className="font-semibold text-primary-hover underline">
