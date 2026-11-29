@@ -194,26 +194,32 @@ function HomePage(): ReactElement {
         </div>
       </section>
 
+      <ScheduleCalendar context={scheduleContext} />
+
       <section className="mt-10" aria-labelledby="subjects-heading">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="text-sm font-semibold text-primary">Direktori belajar</p>
+            <p className="text-sm font-semibold text-primary">Belajar sesuai jadwal</p>
             <h2 id="subjects-heading" className="mt-1 text-2xl font-bold text-ink">
-              Mata pelajaran
+              Mata pelajaran berikutnya
             </h2>
           </div>
           <Link to="/subjects" className="text-sm font-semibold text-primary-hover underline">
-            Lihat direktori
+            Lihat semua mapel
           </Link>
         </div>
         <div className="mt-5 grid gap-4 md:grid-cols-2">
-          {SUBJECT_MODULES.map((subject) => (
+          {contextualSubjects.map((subject) => (
             <SubjectCard key={subject.subjectId} subject={subject} />
           ))}
+          {contextualSubjects.length === 0 && (
+            <div className="rounded-2xl border border-dashed border-line bg-canvas p-5 text-sm text-muted md:col-span-2">
+              Belum ada mapel yang terhubung dengan sesi ujian berikutnya. Semua mapel tetap dapat
+              dibuka melalui direktori lengkap.
+            </div>
+          )}
         </div>
       </section>
-
-      <ScheduleCalendar context={scheduleContext} />
 
       <section className="mt-10" aria-labelledby="packages-heading">
         <div className="flex flex-wrap items-end justify-between gap-3">
@@ -1460,3 +1466,4 @@ function NotFoundPage({
     </Page>
   );
 }
+
