@@ -1,16 +1,16 @@
 import type { ReactElement } from 'react';
 import { Link } from '../lib/router';
-import type { PackageId, ProgressSummary } from '../lib/types';
+import type { CorePackageId, ProgressSummary } from '../lib/types';
 import { IconArrowRight } from './Icons';
 
-const DESCRIPTIONS: Record<PackageId, string> = {
+const DESCRIPTIONS: Record<CorePackageId, string> = {
   A: 'Paket latihan pertama dengan 40 soal pilihan ganda.',
   B: 'Paket latihan kedua: indikator sama, konteks soal berbeda.',
   C: 'Paket latihan ketiga: indikator sama, redaksi berbeda.',
 };
 
 interface PackageCardProps {
-  pkg: PackageId;
+  pkg: CorePackageId;
   summary?: ProgressSummary;
 }
 
@@ -55,4 +55,3 @@ export function PackageCard({ pkg, summary }: PackageCardProps): ReactElement {
     </article>
   );
 }
-
