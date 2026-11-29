@@ -28,7 +28,7 @@ import type {
   MateriTable,
   QuestionAnswer,
 } from '../lib/types';
-import { PACKAGE_IDS } from '../lib/types';
+import { ALL_PACKAGE_IDS, PACKAGE_IDS } from '../lib/types';
 import { ConfirmSubmitDialog } from '../components/ConfirmSubmitDialog';
 import { Footer } from '../components/Footer';
 import {
@@ -117,7 +117,7 @@ function RoutedApp(): ReactElement {
       second &&
       segments[2] === 'practice' &&
       segments[3] &&
-      PACKAGE_IDS.includes(segments[3] as PackageId)
+      ALL_PACKAGE_IDS.includes(segments[3] as PackageId)
     ) {
       return (
         <PracticePage
@@ -132,7 +132,7 @@ function RoutedApp(): ReactElement {
   }
   if (route === 'materi') return second ? <MaterialDetailPage slug={second} /> : <MaterialsPage />;
   if (route === 'latihan') {
-    if (second && PACKAGE_IDS.includes(second as PackageId))
+    if (second && ALL_PACKAGE_IDS.includes(second as PackageId))
       return (
         <PracticePage
           key={`${second}-${segments[2] ?? ''}`}
@@ -151,7 +151,7 @@ function HomePage(): ReactElement {
   const { store } = useApp();
   const summary = store.summary();
   const questionsByPackage = useMemo(
-    () => Object.fromEntries(PACKAGE_IDS.map((pkg) => [pkg, getHubQuestions('pai-xii', pkg)])),
+    () => Object.fromEntries(ALL_PACKAGE_IDS.map((pkg) => [pkg, getHubQuestions('pai-xii', pkg)])),
     [],
   );
   return (
@@ -317,6 +317,8 @@ function SubjectPracticePanel({ subject }: { subject: SubjectModule }): ReactEle
       </div>
       <div className="mt-5 grid gap-3 md:grid-cols-3">
         {subject.packageIds.map((pkg) => {
+          const isMots = pkg === 'MOTS';
+          const isHots = pkg === 'HOTS';
           const inProgress = attempts.find(
             (attempt) =>
               attempt.subjectId === subject.subjectId &&
@@ -328,9 +330,14 @@ function SubjectPracticePanel({ subject }: { subject: SubjectModule }): ReactEle
             (question) => question.type === 'multiple_choice',
           ).length;
           return (
-            <div key={pkg} className="rounded-2xl border border-line bg-canvas p-4">
+            <div
+              key={pkg}
+              className={`rounded-2xl border p-4 ${isMots ? 'border-amber-300 bg-amber-50' : isHots ? 'border-red-300 bg-red-50' : 'border-line bg-canvas'}`}
+            >
               <div className="flex items-center justify-between gap-2">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-soft-violet text-lg font-bold text-primary">
+                <span
+                  className={`flex h-10 w-10 items-center justify-center rounded-xl text-lg font-bold ${isMots ? 'bg-amber-200 text-amber-900' : isHots ? 'bg-red-200 text-red-800' : 'bg-soft-violet text-primary'}`}
+                >
                   {pkg}
                 </span>
                 {inProgress && (
@@ -339,7 +346,16 @@ function SubjectPracticePanel({ subject }: { subject: SubjectModule }): ReactEle
                   </span>
                 )}
               </div>
-              <h4 className="mt-3 font-bold text-ink">Paket {pkg}</h4>
+              <h4 className="mt-3 font-bold text-ink">
+                Paket {pkg}
+                {(isMots || isHots) && (
+                  <span
+                    className={`ml-2 rounded-full px-2 py-0.5 text-[11px] font-bold ${isMots ? 'bg-amber-200 text-amber-900' : 'bg-red-200 text-red-800'}`}
+                  >
+                    {isMots ? 'Menengah' : 'Tinggi'}
+                  </span>
+                )}
+              </h4>
               <p className="mt-1 text-sm text-muted">
                 {questionCount} soal ·{' '}
                 {multipleCount > 0
