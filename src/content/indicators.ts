@@ -1,8 +1,11 @@
 /** Indikator soal PSAS yang ditranskripsikan dari kisi-kisi PDF pengguna. */
+import type { HubSubject } from './studyHub';
+
 export interface ExamIndicator {
   number: number;
   competency: string;
   indicator: string;
+  cognitiveLevel?: string;
 }
 
 export const PAI_EXAM_INDICATORS: readonly ExamIndicator[] = [
@@ -243,3 +246,19 @@ export const PAI_EXAM_INDICATORS: readonly ExamIndicator[] = [
   },
 ];
 
+/**
+ * Indikator mapel selain PAI diambil dari label indikator Paket A.
+ * Ketiga paket memakai indikator yang sama; hanya redaksi soalnya yang berbeda.
+ * Data ini mengikuti kisi-kisi mapel yang dipasangkan dengan bank soal proyek.
+ */
+export function getExamIndicators(subject: HubSubject): readonly ExamIndicator[] {
+  if (subject.subjectId === 'pai-xii') return PAI_EXAM_INDICATORS;
+  return [...subject.questions.A]
+    .sort((a, b) => a.indicator_id - b.indicator_id)
+    .map((question) => ({
+      number: question.indicator_id,
+      competency: question.topic,
+      indicator: question.topic,
+      cognitiveLevel: question.cognitive_level,
+    }));
+}
