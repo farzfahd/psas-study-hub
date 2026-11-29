@@ -24,6 +24,14 @@ import jawaTopic03 from '../../psas_materi_per_topik_v6/Bahasa_Jawa/03_Drama_dan
 import mathTopic01 from '../../psas_materi_per_topik_v6/Matematika_Wajib/01_Geometri_Ruang_Kedudukan_dan_Jarak.md?raw';
 import mathTopic02 from '../../psas_materi_per_topik_v6/Matematika_Wajib/02_Kaidah_Pencacahan_Permutasi_dan_Kombinasi.md?raw';
 import mathTopic03 from '../../psas_materi_per_topik_v6/Matematika_Wajib/03_Peluang_dan_Kejadian_Majemuk.md?raw';
+import paiMots from '../../Hots Mots/MOTS/JSON/PAI_BANK_ADMIN.json';
+import pancasilaMots from '../../Hots Mots/MOTS/JSON/PENDIDIKAN_PANCASILA_BANK_ADMIN.json';
+import jawaMots from '../../Hots Mots/MOTS/JSON/BAHASA_JAWA_BANK_ADMIN.json';
+import mathMots from '../../Hots Mots/MOTS/JSON/MATEMATIKA_WAJIB_BANK_ADMIN.json';
+import paiHots from '../../Hots Mots/HOTS/JSON/PAI_BANK_ADMIN.json';
+import pancasilaHots from '../../Hots Mots/HOTS/JSON/PENDIDIKAN_PANCASILA_BANK_ADMIN.json';
+import jawaHots from '../../Hots Mots/HOTS/JSON/BAHASA_JAWA_BANK_ADMIN.json';
+import mathHots from '../../Hots Mots/HOTS/JSON/MATEMATIKA_WAJIB_BANK_ADMIN.json';
 import type {
   PackageId,
   Question,
@@ -130,6 +138,8 @@ function createSubject(
       A: bundleQuestions(metadata.subjectId, 'A', bundles.A),
       B: bundleQuestions(metadata.subjectId, 'B', bundles.B),
       C: bundleQuestions(metadata.subjectId, 'C', bundles.C),
+      MOTS: bundleQuestions(metadata.subjectId, 'MOTS', bundles.MOTS),
+      HOTS: bundleQuestions(metadata.subjectId, 'HOTS', bundles.HOTS),
     },
   };
 }
@@ -147,7 +157,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
       version: 'v5',
       indicatorCount: 40,
       topicCount: 5,
-      packageIds: ['A', 'B', 'C'],
+      packageIds: ['A', 'B', 'C', 'MOTS', 'HOTS'],
       topics: [
         {
           slug: 'pai-al-maidah-32',
@@ -189,7 +199,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
         },
       ],
     },
-    { A: paiA, B: paiB, C: paiC },
+    { A: paiA, B: paiB, C: paiC, MOTS: paiMots, HOTS: paiHots },
   ),
   createSubject(
     {
@@ -203,7 +213,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
       version: 'v5',
       indicatorCount: 40,
       topicCount: 3,
-      packageIds: ['A', 'B', 'C'],
+      packageIds: ['A', 'B', 'C', 'MOTS', 'HOTS'],
       topics: [
         {
           slug: 'pancasila-ideologi-identitas',
@@ -230,7 +240,13 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
         },
       ],
     },
-    { A: pancasilaA, B: pancasilaB, C: pancasilaC },
+    {
+      A: pancasilaA,
+      B: pancasilaB,
+      C: pancasilaC,
+      MOTS: pancasilaMots,
+      HOTS: pancasilaHots,
+    },
   ),
   createSubject(
     {
@@ -244,7 +260,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
       version: 'v5',
       indicatorCount: 40,
       topicCount: 3,
-      packageIds: ['A', 'B', 'C'],
+      packageIds: ['A', 'B', 'C', 'MOTS', 'HOTS'],
       topics: [
         {
           slug: 'jawa-unggah-ungguh',
@@ -270,7 +286,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
         },
       ],
     },
-    { A: jawaA, B: jawaB, C: jawaC },
+    { A: jawaA, B: jawaB, C: jawaC, MOTS: jawaMots, HOTS: jawaHots },
   ),
   createSubject(
     {
@@ -284,7 +300,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
       version: 'v5',
       indicatorCount: 35,
       topicCount: 3,
-      packageIds: ['A', 'B', 'C'],
+      packageIds: ['A', 'B', 'C', 'MOTS', 'HOTS'],
       topics: [
         {
           slug: 'matematika-geometri-ruang',
@@ -312,7 +328,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
         },
       ],
     },
-    { A: mathA, B: mathB, C: mathC },
+    { A: mathA, B: mathB, C: mathC, MOTS: mathMots, HOTS: mathHots },
   ),
 ];
 
@@ -378,4 +394,3 @@ export function getHubSubject(subjectId: string): HubSubject | undefined {
 export function getHubQuestions(subjectId: string, pkg: PackageId): Question[] {
   return getHubSubject(subjectId)?.questions[pkg] ?? [];
 }
-
