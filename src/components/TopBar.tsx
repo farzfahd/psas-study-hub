@@ -1,10 +1,12 @@
 import type { ReactElement } from 'react';
 import { Link, useRouter } from '../lib/router';
-import { IconBook, IconHome } from './Icons';
+import { IconBook, IconClipboardCheck, IconHome } from './Icons';
 
 const NAV = [
   { to: '/', label: 'Beranda', icon: IconHome },
   { to: '/subjects', label: 'Mapel', icon: IconBook },
+  { to: '/materi', label: 'Materi', icon: IconBook },
+  { to: '/latihan', label: 'Latihan', icon: IconClipboardCheck },
 ] as const;
 
 /** Top bar: wordmark PSAS Study Hub dan navigasi modul belajar. */
