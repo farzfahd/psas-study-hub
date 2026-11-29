@@ -5,8 +5,10 @@
  * Jangan membuat data soal pengganti; jika validasi gagal, tampilkan error.
  */
 
-export type PackageId = 'A' | 'B' | 'C';
-export const PACKAGE_IDS: readonly PackageId[] = ['A', 'B', 'C'] as const;
+export type PackageId = 'A' | 'B' | 'C' | 'MOTS' | 'HOTS';
+export type CorePackageId = 'A' | 'B' | 'C';
+export const PACKAGE_IDS: readonly CorePackageId[] = ['A', 'B', 'C'] as const;
+export const ALL_PACKAGE_IDS: readonly PackageId[] = ['A', 'B', 'C', 'MOTS', 'HOTS'] as const;
 
 export type OptionId = 'A' | 'B' | 'C' | 'D' | 'E';
 export const OPTION_IDS: readonly OptionId[] = ['A', 'B', 'C', 'D', 'E'] as const;
@@ -167,4 +169,3 @@ export interface MateriTopic {
   /** ID sumber register untuk ditampilkan sebagai kartu sumber. */
   sourceIds: string[];
 }
-
