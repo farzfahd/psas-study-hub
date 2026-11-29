@@ -7,6 +7,9 @@ import tailwindcss from '@tailwindcss/vite';
 // - question_bank.json diimpor langsung dari root proyek (sumber data otoritatif).
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  // GitHub Pages serves this project from /psas-study-hub/.
+  // Keep the root path for local development and previews.
+  base: process.env.GITHUB_ACTIONS ? '/psas-study-hub/' : '/',
   build: {
     target: 'es2022',
   },
