@@ -39,8 +39,8 @@ export function ProgressPanel({ summary, questionsByPackage }: ProgressPanelProp
             Belum ada latihan yang dikerjakan.
           </p>
           <p className="mx-auto mt-2 max-w-md text-sm text-muted">
-            Pilih salah satu paket (A, B, atau C) untuk mulai. Jawaban otomatis tersimpan di browser
-            ini setiap kali Anda memilih — tanpa login, tanpa nama.
+            Pilih salah satu paket (A, B, C, MOTS, atau HOTS) untuk mulai. Jawaban otomatis
+            tersimpan di browser ini setiap kali Anda memilih — tanpa login, tanpa nama.
           </p>
           <Link to="/latihan" className="btn btn-primary mt-4 inline-flex no-underline">
             Mulai latihan
@@ -59,6 +59,7 @@ export function ProgressPanel({ summary, questionsByPackage }: ProgressPanelProp
                   const attempt = store.getAttempt(meta.id);
                   const questions = questionsByPackage[meta.package] ?? [];
                   const answered = attempt ? countAnswered(attempt, questions) : 0;
+                  const subjectId = attempt?.subjectId ?? 'pai-xii';
                   return (
                     <li
                       key={meta.id}
@@ -73,7 +74,11 @@ export function ProgressPanel({ summary, questionsByPackage }: ProgressPanelProp
                         </p>
                       </div>
                       <Link
-                        to={`/latihan/${meta.package}`}
+                        to={
+                          subjectId === 'pai-xii'
+                            ? `/latihan/${meta.package}`
+                            : `/subjects/${subjectId}/practice/${meta.package}`
+                        }
                         className="btn btn-secondary px-4 no-underline"
                       >
                         Lanjutkan
@@ -133,4 +138,3 @@ export function ProgressPanel({ summary, questionsByPackage }: ProgressPanelProp
     </section>
   );
 }
-
