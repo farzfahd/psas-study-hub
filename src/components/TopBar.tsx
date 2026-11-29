@@ -5,7 +5,6 @@ import { IconBook, IconClipboardCheck, IconHome } from './Icons';
 const NAV = [
   { to: '/', label: 'Beranda', icon: IconHome },
   { to: '/subjects', label: 'Mapel', icon: IconBook },
-  { to: '/materi', label: 'Materi', icon: IconBook },
   { to: '/latihan', label: 'Latihan', icon: IconClipboardCheck },
 ] as const;
 
@@ -65,3 +64,4 @@ export function TopBar(): ReactElement {
     </header>
   );
 }
+
