@@ -14,7 +14,7 @@ import { formatDateTime, formatPercentage } from '../lib/format';
 import { getMateriTopic } from '../content/materi';
 import { getSubjectModule, SUBJECT_MODULES, type SubjectModule } from '../content/subjects';
 import { getHubQuestions, hubValidation } from '../content/studyHub';
-import { PAI_EXAM_INDICATORS } from '../content/indicators';
+import { getExamIndicators } from '../content/indicators';
 import { AL_MAIDAH_5_32 } from '../content/quran';
 import { Link, useRouter } from '../lib/router';
 import type {
@@ -109,7 +109,7 @@ function RoutedApp(): ReactElement {
 
   if (route === '') return <HomePage />;
   if (route === 'subjects') {
-    if (second === 'pai-xii' && segments[2] === 'indicators') return <IndicatorsPage />;
+    if (second && segments[2] === 'indicators') return <IndicatorsPage subjectId={second} />;
     if (second && segments[2] === 'material' && segments[3]) {
       return <HubTopicDetailPage subjectId={second} topicSlug={segments[3]} />;
     }
@@ -463,6 +463,31 @@ function GenericSubjectPage({ subject }: { subject: SubjectModule }): ReactEleme
         <Stat label="Soal per paket" value={`${subject.questions.A.length}`} tone="success" />
         <Stat label="Paket latihan" value={`${subject.packageIds.length}`} tone="warning" />
       </div>
+      <section
+        className="mt-8 rounded-2xl border border-primary/20 bg-soft-violet p-5 sm:p-6"
+        aria-labelledby={`${subject.subjectId}-indicator-heading`}
+      >
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <p className="text-sm font-semibold text-primary">Dokumen kisi-kisi</p>
+            <h2
+              id={`${subject.subjectId}-indicator-heading`}
+              className="mt-1 text-xl font-bold text-ink"
+            >
+              Indikator soal PSAS {subject.name}
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+              Gunakan tabel indikator sebagai peta belajar sebelum mengerjakan paket latihan.
+            </p>
+          </div>
+          <Link
+            to={`/subjects/${subject.subjectId}/indicators`}
+            className="btn btn-primary no-underline"
+          >
+            Lihat {subject.indicatorCount} indikator <IconArrowRight width={18} height={18} />
+          </Link>
+        </div>
+      </section>
       <section className="mt-8" aria-labelledby="generic-topics-heading">
         <h2 id="generic-topics-heading" className="text-2xl font-bold text-ink">
           Materi per topik
@@ -481,18 +506,27 @@ function GenericSubjectPage({ subject }: { subject: SubjectModule }): ReactEleme
   );
 }
 
-function IndicatorsPage(): ReactElement {
+function IndicatorsPage({ subjectId }: { subjectId: string }): ReactElement {
+  const subject = getSubjectModule(subjectId);
+  if (!subject) return <NotFoundPage message="Indikator mata pelajaran tidak ditemukan." />;
+  const indicators = getExamIndicators(subject);
+  const isPai = subject.subjectId === 'pai-xii';
   return (
     <Page narrow>
-      <Link to="/subjects/pai-xii" className="text-sm font-semibold text-primary-hover underline">
+      <Link
+        to={`/subjects/${subject.subjectId}`}
+        className="text-sm font-semibold text-primary-hover underline"
+      >
         ← Kembali ke mata pelajaran
       </Link>
       <header className="mt-6">
-        <p className="text-sm font-semibold text-primary">PAI Kelas XII · Kisi-kisi PSAS 2026</p>
+        <p className="text-sm font-semibold text-primary">
+          {subject.name} · {subject.grade} · {subject.academicYear}
+        </p>
         <h1 className="mt-1 text-3xl font-bold text-ink">Indikator soal PSAS</h1>
         <p className="mt-3 max-w-3xl text-muted">
-          Daftar resmi 40 indikator dari dokumen kisi-kisi. Halaman ini sengaja dibuat sebagai
-          referensi indikator saja, tanpa menambahkan materi, kunci jawaban, atau pembahasan.
+          Daftar indikator dari dokumen kisi-kisi. Halaman ini hanya menjadi referensi indikator,
+          tanpa menambahkan materi, kunci jawaban, atau pembahasan.
         </p>
       </header>
       <div className="mt-7 overflow-x-auto rounded-2xl border border-line bg-surface shadow-sm">
@@ -508,10 +542,15 @@ function IndicatorsPage(): ReactElement {
               <th scope="col" className="px-4 py-3 font-bold">
                 Indikator soal
               </th>
+              {!isPai && (
+                <th scope="col" className="w-28 px-4 py-3 font-bold">
+                  Level
+                </th>
+              )}
             </tr>
           </thead>
           <tbody>
-            {PAI_EXAM_INDICATORS.map((item) => (
+            {indicators.map((item) => (
               <tr key={item.number} className="align-top odd:bg-surface even:bg-canvas/70">
                 <td className="border-b border-line px-4 py-4 text-center font-bold text-primary">
                   {item.number}
@@ -522,14 +561,19 @@ function IndicatorsPage(): ReactElement {
                 <td className="border-b border-line px-4 py-4 leading-relaxed text-ink">
                   {item.indicator}
                 </td>
+                {!isPai && (
+                  <td className="border-b border-line px-4 py-4 font-semibold text-primary">
+                    {item.cognitiveLevel || '—'}
+                  </td>
+                )}
               </tr>
             ))}
           </tbody>
         </table>
       </div>
       <p className="mt-4 text-xs leading-relaxed text-muted">
-        Sumber: Siswa-40 Kisi-kisi PSAS PAI kelas XII 2026.pdf. Tanda baca dan penulisan
-        dipertahankan sedekat mungkin dengan dokumen sumber.
+        Sumber: dokumen kisi-kisi PSAS mata pelajaran yang digunakan dalam proyek. Jumlah indikator
+        mengikuti dokumen sumber: {indicators.length} indikator.
       </p>
     </Page>
   );
@@ -1265,4 +1309,3 @@ function NotFoundPage({
     </Page>
   );
 }
-
