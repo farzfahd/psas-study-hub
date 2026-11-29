@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactElement, type ReactNode } from 'react';
+import { useEffect, useState, type ReactElement, type ReactNode } from 'react';
 import { useApp } from './context';
 import { bankValidation } from '../lib/bank';
 import {
@@ -15,6 +15,11 @@ import { getMateriTopic } from '../content/materi';
 import { getSubjectModule, SUBJECT_MODULES, type SubjectModule } from '../content/subjects';
 import { getHubQuestions, hubValidation } from '../content/studyHub';
 import { getExamIndicators } from '../content/indicators';
+import {
+  getScheduleContext,
+  groupScheduleByDate,
+  type ExamScheduleEntry,
+} from '../content/schedule';
 import { AL_MAIDAH_5_32 } from '../content/quran';
 import { Link, useRouter } from '../lib/router';
 import type {
@@ -28,7 +33,7 @@ import type {
   MateriTable,
   QuestionAnswer,
 } from '../lib/types';
-import { ALL_PACKAGE_IDS, PACKAGE_IDS } from '../lib/types';
+import { ALL_PACKAGE_IDS } from '../lib/types';
 import { ConfirmSubmitDialog } from '../components/ConfirmSubmitDialog';
 import { Footer } from '../components/Footer';
 import {
@@ -45,7 +50,6 @@ import {
 import { OptionList } from '../components/OptionList';
 import { MultipleOptionList } from '../components/MultipleOptionList';
 import { MarkdownDocument } from '../components/MarkdownDocument';
-import { PackageCard } from '../components/PackageCard';
 import { ProgressPanel } from '../components/ProgressPanel';
 import { QuestionNavigator } from '../components/QuestionNavigator';
 import { StorageNotice } from '../components/StorageNotice';
@@ -141,7 +145,8 @@ function RoutedApp(): ReactElement {
           attemptId={segments[2]}
         />
       );
-    return <PackageSelectionPage />;
+    if (second && getSubjectModule(second)) return <PracticeSubjectPage subjectId={second} />;
+    return <PracticeDirectoryPage />;
   }
   if (route === 'hasil' && second) return <ResultPage attemptId={second} />;
   return <NotFoundPage />;
@@ -150,9 +155,15 @@ function RoutedApp(): ReactElement {
 function HomePage(): ReactElement {
   const { store } = useApp();
   const summary = store.summary();
-  const questionsByPackage = useMemo(
-    () => Object.fromEntries(ALL_PACKAGE_IDS.map((pkg) => [pkg, getHubQuestions('pai-xii', pkg)])),
-    [],
+  const scheduleContext = getScheduleContext();
+  const scheduledSubjectIds = new Set(
+    scheduleContext.entries.flatMap((entry) => (entry.subjectId ? [entry.subjectId] : [])),
+  );
+  const contextualSubjects = SUBJECT_MODULES.filter((subject) =>
+    scheduledSubjectIds.has(subject.subjectId),
+  );
+  const questionsByPackage = Object.fromEntries(
+    ALL_PACKAGE_IDS.map((pkg) => [pkg, getHubQuestions('pai-xii', pkg)]),
   );
   return (
     <Page>
@@ -202,6 +213,8 @@ function HomePage(): ReactElement {
         </div>
       </section>
 
+      <ScheduleCalendar context={scheduleContext} />
+
       <section className="mt-10" aria-labelledby="packages-heading">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
@@ -211,14 +224,20 @@ function HomePage(): ReactElement {
             </h2>
           </div>
           <p className="max-w-md text-sm text-muted">
-            Setiap mapel memiliki tiga paket latihan. Jumlah soal mengikuti kisi-kisi mapel
-            masing-masing.
+            Beranda menampilkan mapel yang sedang atau paling dekat dengan jadwal. Mapel lain tetap
+            tersedia melalui menu Materi dan Latihan.
           </p>
         </div>
         <div className="mt-5 space-y-6">
-          {SUBJECT_MODULES.map((subject) => (
+          {contextualSubjects.map((subject) => (
             <SubjectPracticePanel key={subject.subjectId} subject={subject} />
           ))}
+          {contextualSubjects.length === 0 && (
+            <div className="rounded-2xl border border-dashed border-line bg-canvas p-5 text-sm text-muted">
+              Sesi berikutnya belum memiliki modul latihan di website. Jadwal tetap tampil di
+              kalender, dan semua materi serta latihan dapat dibuka dari navbar.
+            </div>
+          )}
         </div>
       </section>
 
@@ -265,6 +284,84 @@ function HomePage(): ReactElement {
         <ProgressPanel summary={summary} questionsByPackage={questionsByPackage} />
       </section>
     </Page>
+  );
+}
+
+function ScheduleCalendar({
+  context,
+}: {
+  context: ReturnType<typeof getScheduleContext>;
+}): ReactElement {
+  const groups = groupScheduleByDate();
+  return (
+    <section className="mt-10" aria-labelledby="schedule-heading">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p className="text-sm font-semibold text-cyan">Kalender PSAS</p>
+          <h2 id="schedule-heading" className="mt-1 text-2xl font-bold text-ink">
+            Jadwal kelas XII
+          </h2>
+        </div>
+        <p className="text-xs text-muted">Waktu mengikuti perangkat kamu</p>
+      </div>
+      <div className="mt-5 rounded-3xl border border-primary/15 bg-soft-violet p-5 sm:p-6">
+        <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">
+          {context.title}
+        </p>
+        <p className="mt-1 text-sm leading-relaxed text-muted">{context.description}</p>
+        {context.entries.length > 0 && (
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            {context.entries.map((entry) => (
+              <ScheduleEntryCard key={entry.id} entry={entry} featured />
+            ))}
+          </div>
+        )}
+      </div>
+      <details className="mt-4 rounded-2xl border border-line bg-surface p-4 shadow-sm">
+        <summary className="cursor-pointer list-none font-bold text-ink">
+          Lihat kalender lengkap 30 November–8 Desember 2026
+        </summary>
+        <div className="mt-4 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+          {groups.map((group) => (
+            <div key={group.date} className="rounded-2xl border border-line bg-canvas p-4">
+              <h3 className="font-bold text-ink">{group.dayLabel}</h3>
+              <div className="mt-3 space-y-2">
+                {group.entries.map((entry) => (
+                  <ScheduleEntryCard key={entry.id} entry={entry} />
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </details>
+    </section>
+  );
+}
+
+function ScheduleEntryCard({
+  entry,
+  featured = false,
+}: {
+  entry: ExamScheduleEntry;
+  featured?: boolean;
+}): ReactElement {
+  return (
+    <div
+      className={`rounded-xl border px-3 py-3 ${featured ? 'border-primary/20 bg-surface' : 'border-line bg-surface'}`}
+    >
+      <div className="flex items-start justify-between gap-3">
+        <p className={`font-bold ${featured ? 'text-primary-hover' : 'text-ink'}`}>
+          {entry.subjectLabel}
+        </p>
+        <span className="shrink-0 rounded-full bg-canvas px-2 py-1 text-[11px] font-bold text-muted">
+          Sesi {entry.session}
+        </span>
+      </div>
+      <p className="mt-1 text-sm text-muted">
+        {entry.start}–{entry.end}
+        {entry.subjectId ? ' · Latihan tersedia' : ''}
+      </p>
+    </div>
   );
 }
 
@@ -941,26 +1038,60 @@ function SourcesList({
   );
 }
 
-function PackageSelectionPage(): ReactElement {
-  const { store } = useApp();
+function PracticeDirectoryPage(): ReactElement {
   return (
     <Page>
       <header>
         <p className="text-sm font-semibold text-primary">Latihan mandiri</p>
-        <h1 className="mt-1 text-3xl font-bold text-ink">Pilih paket soal</h1>
+        <h1 className="mt-1 text-3xl font-bold text-ink">Pilih mata pelajaran</h1>
         <p className="mt-3 max-w-2xl text-muted">
-          Setiap paket berisi 40 soal pilihan ganda A–E dan menguji indikator yang sama. Soal,
-          redaksi, dan konteksnya berbeda di setiap paket.
+          Pilih mata pelajaran terlebih dahulu. Setelah itu tersedia lima card paket: A, B, C, MOTS,
+          dan HOTS.
         </p>
       </header>
-      <div className="mt-8 grid gap-4 md:grid-cols-3">
-        {PACKAGE_IDS.map((pkg) => (
-          <PackageCard key={pkg} pkg={pkg} summary={store.summary()} />
+      <div className="mt-8 grid gap-4 md:grid-cols-2">
+        {SUBJECT_MODULES.map((subject) => (
+          <article key={subject.subjectId} className="card flex flex-col p-5 sm:p-6">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">
+              {subject.indicatorCount} indikator · {subject.packageIds.length} paket
+            </p>
+            <h2 className="mt-2 text-xl font-bold text-ink">{subject.name}</h2>
+            <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{subject.description}</p>
+            <Link
+              to={`/latihan/${subject.subjectId}`}
+              className="btn btn-primary mt-5 w-full no-underline"
+            >
+              Lihat paket latihan <IconArrowRight width={18} height={18} />
+            </Link>
+          </article>
         ))}
       </div>
       <div className="mt-8 rounded-xl border border-line bg-soft-violet p-4 text-sm text-ink">
         <strong>Catatan:</strong> urutan soal mengikuti bank soal. Tidak ada timer yang aktif secara
         default.
+      </div>
+    </Page>
+  );
+}
+
+function PracticeSubjectPage({ subjectId }: { subjectId: string }): ReactElement {
+  const subject = getSubjectModule(subjectId);
+  if (!subject) return <NotFoundPage message="Mata pelajaran latihan tidak ditemukan." />;
+  return (
+    <Page>
+      <Link to="/latihan" className="text-sm font-semibold text-primary-hover underline">
+        ← Kembali ke pilihan mata pelajaran
+      </Link>
+      <header className="mt-6">
+        <p className="text-sm font-semibold text-primary">Latihan mandiri · {subject.name}</p>
+        <h1 className="mt-1 text-3xl font-bold text-ink">Pilih paket latihan</h1>
+        <p className="mt-3 max-w-2xl text-muted">
+          Semua paket menguji indikator yang sama dengan konteks berbeda. MOTS berwarna kuning,
+          sedangkan HOTS berwarna merah.
+        </p>
+      </header>
+      <div className="mt-8">
+        <SubjectPracticePanel subject={subject} />
       </div>
     </Page>
   );
