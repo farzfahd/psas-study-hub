@@ -536,11 +536,13 @@ function IndicatorsPage({ subjectId }: { subjectId: string }): ReactElement {
               <th scope="col" className="w-16 px-4 py-3 font-bold">
                 No.
               </th>
-              <th scope="col" className="w-64 px-4 py-3 font-bold">
-                Kompetensi / materi
-              </th>
+              {isPai && (
+                <th scope="col" className="w-64 px-4 py-3 font-bold">
+                  Kompetensi / materi
+                </th>
+              )}
               <th scope="col" className="px-4 py-3 font-bold">
-                Indikator soal
+                {isPai ? 'Indikator soal' : 'Indikator / fokus kisi-kisi'}
               </th>
               {!isPai && (
                 <th scope="col" className="w-28 px-4 py-3 font-bold">
@@ -555,9 +557,11 @@ function IndicatorsPage({ subjectId }: { subjectId: string }): ReactElement {
                 <td className="border-b border-line px-4 py-4 text-center font-bold text-primary">
                   {item.number}
                 </td>
-                <td className="border-b border-line px-4 py-4 font-semibold leading-relaxed text-ink">
-                  {item.competency}
-                </td>
+                {isPai && (
+                  <td className="border-b border-line px-4 py-4 font-semibold leading-relaxed text-ink">
+                    {item.competency}
+                  </td>
+                )}
                 <td className="border-b border-line px-4 py-4 leading-relaxed text-ink">
                   {item.indicator}
                 </td>
