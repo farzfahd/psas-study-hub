@@ -106,7 +106,11 @@ function normalizeQuestion(subjectId: string, pkg: PackageId, raw: RawQuestion):
       ? raw.answer
       : 'A';
   const difficulty: Difficulty =
-    raw.difficulty === 'Mudah' || raw.difficulty === 'Sulit' ? raw.difficulty : 'Sedang';
+    raw.difficulty === 'Mudah'
+      ? 'Mudah'
+      : raw.difficulty === 'Sulit' || raw.difficulty === 'Tinggi'
+        ? 'Sulit'
+        : 'Sedang';
   return {
     subjectId,
     id: raw.id,
