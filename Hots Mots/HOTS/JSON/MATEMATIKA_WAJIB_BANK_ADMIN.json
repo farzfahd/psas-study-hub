@@ -1,1 +1,1985 @@
-"{\n  \"package\": \"HOTS\",\n  \"subject\": \"Matematika Wajib\",\n  \"question_count\": 35,\n  \"questions\": [\n    {\n      \"id\": \"MAT-HOTS-01\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 1,\n      \"topic\": \"Kedudukan garis dalam ruang\",\n      \"indicator_text\": \"Kedudukan garis dalam ruang\",\n      \"type\": \"PG\",\n      \"question\": \"Pada kubus ABCD.EFGH, gunakan penamaan standar (ABCD bidang alas, EFGH bidang atas). Sebuah siswa menyebut AB dan CG bersilangan karena tampak tidak bertemu pada gambar. Penjelasan yang benar adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"benar hanya jika panjang kedua garis sama\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"benar, karena kedua garis tidak sejajar, tidak berpotongan, dan tidak sebidang\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"salah, karena semua rusuk kubus selalu saling sejajar\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"salah, karena AB dan CG berpotongan di titik C\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"salah, karena AB dan CG berada pada satu bidang diagonal yang sama\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"AB dan CG tidak sejajar dan tidak berpotongan. Jika dua garis tidak sejajar serta tidak berpotongan dalam ruang, keduanya tidak sebidang dan disebut bersilangan. Gambar proyeksi bisa menipu, sehingga sifat geometri harus diperiksa.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-02\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 2,\n      \"topic\": \"Titik dan bidang\",\n      \"indicator_text\": \"Titik dan bidang\",\n      \"type\": \"PG\",\n      \"question\": \"Pada balok ABCD.EFGH, titik P berada di luar bidang ABCD dan proyeksi tegak lurusnya jatuh di titik O pada bidang ABCD. Data manakah yang cukup untuk menentukan jarak P ke bidang ABCD?\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"panjang ruas PO yang tegak lurus bidang\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"besar sudut antara AB dan BC\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"panjang diagonal ruang balok saja\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"panjang sisi AB saja\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"keliling bidang ABCD\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Jarak titik ke bidang didefinisikan sebagai panjang ruas tegak lurus dari titik ke bidang. Karena O adalah kaki proyeksi tegak lurus, PO langsung menyatakan jarak yang dicari.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-03\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 3,\n      \"topic\": \"Garis dan bidang\",\n      \"indicator_text\": \"Garis dan bidang\",\n      \"type\": \"PG\",\n      \"question\": \"Garis r dinyatakan oleh (x,y,z)=(t,2,5), sedangkan bidang α adalah z=0. Hubungan r terhadap α adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"r memotong α pada satu titik\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"r berimpit dengan α\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"r sejajar α karena seluruh titik r memiliki z=5 dan tidak beririsan dengan z=0\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"r terletak pada α karena nilai x dapat berubah\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"r tegak lurus α karena arah r searah sumbu-x\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Semua titik pada r memiliki koordinat z=5, sedangkan bidang α memuat titik dengan z=0. Arah garis berada sejajar bidang z konstan, dan tidak ada titik persekutuan, sehingga r sejajar α.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-04\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 4,\n      \"topic\": \"Kedudukan dua garis dalam ruang\",\n      \"indicator_text\": \"Kedudukan dua garis dalam ruang\",\n      \"type\": \"PG\",\n      \"question\": \"Garis p melalui titik (0,0,0) dan (0,4,0), sedangkan garis q melalui (0,0,0) dan (3,0,0). Kesimpulan paling tepat adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"p dan q bersilangan karena arahnya berbeda\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"p dan q berimpit karena satu titiknya sama\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"p dan q tidak sebidang\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"p dan q berpotongan tegak lurus di titik asal\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"p dan q sejajar karena sama-sama melalui titik asal\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Kedua garis memiliki titik persekutuan (0,0,0). Vektor arahnya (0,4,0) dan (3,0,0) memiliki hasil kali titik nol, sehingga sudutnya 90° dan garis berpotongan tegak lurus.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-05\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 5,\n      \"topic\": \"Jarak dua titik\",\n      \"indicator_text\": \"Jarak dua titik\",\n      \"type\": \"PG\",\n      \"question\": \"Dua sensor ruang ditempatkan pada P(1,−2,3) dan Q(4,2,−1). Kabel lurus terpendek yang menghubungkan keduanya harus memiliki panjang …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"√33 satuan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"7 satuan\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"√57 satuan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"5 satuan\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"√41 satuan\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Jarak PQ = √[(4−1)²+(2−(−2))²+(−1−3)²] = √(9+16+16) = √41. Perbedaan koordinat harus dikuadratkan dan dijumlahkan pada ketiga sumbu.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-06\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 6,\n      \"topic\": \"Jarak titik ke garis\",\n      \"indicator_text\": \"Jarak titik ke garis\",\n      \"type\": \"PG\",\n      \"question\": \"Dalam koordinat ruang, titik P(1,2,3) akan dihubungkan ke sumbu-x dengan kabel terpendek. Jarak minimum kabel tersebut adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"4 satuan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"√10 satuan\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"6 satuan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"√13 satuan\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"√5 satuan\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Titik pada sumbu-x berbentuk (t,0,0). Titik terdekat diperoleh saat t=1, sehingga kaki proyeksi (1,0,0). Jaraknya √[(2−0)²+(3−0)²] = √13.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-07\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 7,\n      \"topic\": \"Jarak titik ke bidang\",\n      \"indicator_text\": \"Jarak titik ke bidang\",\n      \"type\": \"PG\",\n      \"question\": \"Titik P(2,−1,7) berada di luar bidang 2x−y+2z−9=0. Jarak terpendek titik ke bidang tersebut adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"10/3 satuan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"2 satuan\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"3 satuan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"10 satuan\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"5/3 satuan\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Jarak titik (x₀,y₀,z₀) ke bidang ax+by+cz+d=0 adalah |ax₀+by₀+cz₀+d|/√(a²+b²+c²). Substitusi memberi |4+1+14−9|/√(4+1+4)=10/3.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-08\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 8,\n      \"topic\": \"Jarak titik ke bidang alas limas\",\n      \"indicator_text\": \"Jarak titik ke bidang alas limas\",\n      \"type\": \"PG\",\n      \"question\": \"Sebuah limas segi empat beraturan memiliki sisi alas 10 cm dan setiap rusuk tegak 13 cm. Puncak tepat di atas pusat alas. Jarak puncak ke bidang alas adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"12 cm\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"√119 cm\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"5√2 cm\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"13 cm\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"10 cm\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Jarak pusat alas ke titik sudut alas adalah setengah diagonal persegi, yaitu 5√2 cm. Segitiga yang dibentuk oleh puncak, pusat alas, dan titik sudut alas siku-siku: h²+(5√2)²=13², sehingga h²=169−50=119 dan h=√119 cm.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-09\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 9,\n      \"topic\": \"Jarak garis ke garis\",\n      \"indicator_text\": \"Jarak garis ke garis\",\n      \"type\": \"PG\",\n      \"question\": \"Balok ABCD.EFGH memiliki AB=8 cm, BC=6 cm, dan AE=10 cm. Jarak antara rusuk AB dan CG adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"14 cm\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"10 cm\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"√136 cm\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"8 cm\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"6 cm\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"AB dan CG merupakan garis bersilangan. Ruas BC tegak lurus terhadap AB dan CG sekaligus, sehingga BC adalah jarak terpendek antarkedua garis. Panjangnya 6 cm.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-10\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 10,\n      \"topic\": \"Jarak garis ke bidang\",\n      \"indicator_text\": \"Jarak garis ke bidang\",\n      \"type\": \"PG\",\n      \"question\": \"Pada balok, bidang alas adalah z=0 dan garis l dinyatakan oleh (x,y,z)=(t,3,7). Jarak garis l ke bidang alas adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"√58 satuan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"10 satuan\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"7 satuan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"3 satuan\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"0 satuan\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Setiap titik pada garis l mempunyai koordinat z=7. Bidang alas z=0 sejajar garis tersebut, dan ruas tegak lurus pada arah z memberi jarak |7−0|=7 satuan.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-11\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 11,\n      \"topic\": \"Jarak bidang ke bidang\",\n      \"indicator_text\": \"Jarak bidang ke bidang\",\n      \"type\": \"PG\",\n      \"question\": \"Dua bidang sejajar diberikan oleh 3x+4y+12z=12 dan 3x+4y+12z=60. Jarak kedua bidang tersebut adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"48 satuan\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"24/13 satuan\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"48/13 satuan\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"12/13 satuan\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"36/13 satuan\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Untuk bidang sejajar dengan koefisien normal sama, jarak = |d₂−d₁|/√(3²+4²+12²) = 48/13. Pembilang adalah selisih konstanta, penyebut panjang vektor normal.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-12\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 12,\n      \"topic\": \"Permutasi dengan syarat posisi\",\n      \"indicator_text\": \"Permutasi dengan syarat posisi\",\n      \"type\": \"PG\",\n      \"question\": \"Tujuh peserta akan berbaris untuk menerima nomor lomba. Ketua harus menempati salah satu dari dua posisi paling ujung. Banyak susunan yang mungkin adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"1.440\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"3.600\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"2.160\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"5.040\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"720\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Ketua memiliki 2 pilihan posisi ujung. Enam peserta lain menempati enam posisi tersisa dalam 6! cara. Total =2×720=1.440 susunan.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-13\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 13,\n      \"topic\": \"Kombinasi dengan anggota wajib\",\n      \"indicator_text\": \"Kombinasi dengan anggota wajib\",\n      \"type\": \"PG\",\n      \"question\": \"Dari 10 siswa akan dipilih tim beranggota 5 orang. Dua siswa tertentu wajib menjadi anggota, dan tidak ada jabatan dalam tim. Banyak tim yang dapat dibentuk adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"28\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"56\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"70\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"126\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"35\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Dua anggota wajib sudah dipastikan. Pilih tiga anggota lain dari delapan siswa tersisa: C(8,3)=56 tim. Karena tidak ada jabatan, urutan anggota tidak dibedakan.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-14\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 14,\n      \"topic\": \"Bilangan tanpa pengulangan angka\",\n      \"indicator_text\": \"Bilangan tanpa pengulangan angka\",\n      \"type\": \"PG\",\n      \"question\": \"Dari digit 0 sampai 7 akan dibentuk bilangan lima digit genap tanpa pengulangan. Banyak bilangan yang mungkin adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"2.880\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"2.520\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"3.360\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"3.000\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"2.160\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Kasus digit terakhir 0: digit pertama 7 pilihan (1–7), tiga posisi tengah P(6,3)=120; hasil 840. Kasus digit terakhir 2,4,6: ada 3 pilihan digit terakhir, 6 pilihan digit pertama (1–7 kecuali digit terakhir), lalu P(6,3)=120; hasil 2.160. Total 3.000.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-15\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 15,\n      \"topic\": \"Kode dengan larangan\",\n      \"indicator_text\": \"Kode dengan larangan\",\n      \"type\": \"PG\",\n      \"question\": \"Sebuah kode terdiri atas empat digit berbeda dari 0 sampai 8. Kode tidak boleh diawali 0 dan harus berakhir dengan digit genap. Banyak kode yang dapat dibentuk adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"1.344\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"1.260\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"2.016\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"1.680\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"1.512\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Kasus digit terakhir 0: digit pertama 8 pilihan (1–8), dua posisi tengah 7×6, total 336. Kasus digit terakhir 2,4,6,8: 4 pilihan; digit pertama 7 pilihan (1–8 kecuali digit terakhir); dua posisi tengah 7×6. Total 336+4×7×42=1.512.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-16\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 16,\n      \"topic\": \"Permutasi dengan syarat berdampingan\",\n      \"indicator_text\": \"Permutasi dengan syarat berdampingan\",\n      \"type\": \"PG\",\n      \"question\": \"Enam buku berbeda disusun pada rak. Dua buku tertentu harus berdampingan. Banyak susunan yang mungkin adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"480\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"240\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"360\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"720\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"120\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"Anggap dua buku tersebut satu blok. Bersama empat buku lain terdapat lima unit yang dapat disusun 5! cara. Urutan dua buku dalam blok ada 2! cara. Total=5!×2=240.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-17\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 17,\n      \"topic\": \"Permutasi siklis bersyarat\",\n      \"indicator_text\": \"Permutasi siklis bersyarat\",\n      \"type\": \"PG\",\n      \"question\": \"Tujuh orang duduk melingkar. Dua orang tertentu tidak boleh duduk berdampingan. Banyak susunan melingkar yang memenuhi syarat adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"240\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"600\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"360\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"480\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"420\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Total susunan melingkar 6!=720. Jika dua orang berdampingan, anggap sebagai satu blok; terdapat enam unit melingkar dengan 5! susunan dan 2 urutan di dalam blok, yaitu 240. Tidak berdampingan=720−240=480.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-18\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 18,\n      \"topic\": \"Peluang ruang sampel\",\n      \"indicator_text\": \"Peluang ruang sampel\",\n      \"type\": \"PG\",\n      \"question\": \"Sebuah kantong berisi 3 bola merah dan 2 bola biru. Sebuah spinner seimbang memiliki angka 1–5. Satu bola diambil dan spinner diputar. Peluang memperoleh bola biru dan angka prima adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"9/25\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"2/5\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"6/25\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"3/25\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"1/5\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"P(biru)=2/5. Angka prima pada 1–5 adalah 2,3,5 sehingga P(prima)=3/5. Kedua percobaan independen, maka peluang bersama=(2/5)(3/5)=6/25.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-19\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 19,\n      \"topic\": \"Peluang pelemparan dua dadu\",\n      \"indicator_text\": \"Peluang pelemparan dua dadu\",\n      \"type\": \"PG\",\n      \"question\": \"Dua dadu seimbang dilempar bersamaan. Kejadian A adalah jumlah mata dadu 9, sedangkan kejadian B adalah kedua dadu menunjukkan angka sama. Peluang A atau B adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"1/9\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"1/3\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"1/2\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"7/18\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"5/18\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Kejadian A memiliki 4 hasil: (3,6),(4,5),(5,4),(6,3). Kejadian B memiliki 6 hasil kembar. Keduanya tidak beririsan, sehingga P(A∪B)=(4+6)/36=10/36=5/18.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-20\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 20,\n      \"topic\": \"Peluang kejadian majemuk\",\n      \"indicator_text\": \"Peluang kejadian majemuk\",\n      \"type\": \"PG\",\n      \"question\": \"Satu koin dan satu dadu seimbang dilempar bersamaan. Peluang koin menunjukkan gambar dan dadu menunjukkan kelipatan 3 adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"1/6\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"1/2\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"1/4\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"1/3\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"1/12\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"P(gambar)=1/2. Kelipatan 3 pada dadu adalah 3 dan 6, sehingga P=2/6=1/3. Kedua percobaan bebas; peluang gabungan=1/2×1/3=1/6.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-21\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 21,\n      \"topic\": \"Peluang gabungan\",\n      \"indicator_text\": \"Peluang gabungan\",\n      \"type\": \"PG\",\n      \"question\": \"Diketahui P(A)=0,60, P(B)=0,45, dan P(A∩B)=0,25. Nilai P(A∪B) adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"0,95\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"0,70\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"0,80\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"0,55\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"1,05\"\n        }\n      ],\n      \"answer\": \"C\",\n      \"explanation\": \"Gunakan P(A∪B)=P(A)+P(B)−P(A∩B)=0,60+0,45−0,25=0,80. Irisan dikurangkan agar anggota yang masuk kedua kejadian tidak dihitung dua kali.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-22\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 22,\n      \"topic\": \"Peluang pengambilan kartu\",\n      \"indicator_text\": \"Peluang pengambilan kartu\",\n      \"type\": \"PG\",\n      \"question\": \"Satu kartu diambil dari satu set kartu remi standar 52 kartu tanpa joker. Peluang terambil kartu hati atau kartu raja adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"16/52\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"5/13\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"17/52\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"1/4\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"4/13\"\n        }\n      ],\n      \"answer\": \"E\",\n      \"explanation\": \"Ada 13 kartu hati dan 4 kartu raja; raja hati terhitung pada kedua kelompok, sehingga banyak hasil yang memenuhi=13+4−1=16. Peluang=16/52=4/13.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-23\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 23,\n      \"topic\": \"Peluang komplemen\",\n      \"indicator_text\": \"Peluang komplemen\",\n      \"type\": \"PG\",\n      \"question\": \"Dua dadu seimbang dilempar bersamaan. Peluang jumlah mata dadu tidak melebihi 9 adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"11/12\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"3/4\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"2/3\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"5/6\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"1/6\"\n        }\n      ],\n      \"answer\": \"D\",\n      \"explanation\": \"Komplemen kejadian “jumlah tidak melebihi 9” adalah jumlah 10, 11, atau 12. Banyak hasilnya 3+2+1=6 dari 36, sehingga peluang yang dicari=1−6/36=30/36=5/6.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-24\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 24,\n      \"topic\": \"Peluang irisan dua kejadian\",\n      \"indicator_text\": \"Peluang irisan dua kejadian\",\n      \"type\": \"PG\",\n      \"question\": \"Satu dadu dilempar. A adalah kejadian muncul bilangan prima, B adalah kejadian muncul bilangan ganjil. Peluang A∩B adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"1/2\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"1/3\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"2/3\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"1/6\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"5/6\"\n        }\n      ],\n      \"answer\": \"B\",\n      \"explanation\": \"A={2,3,5} dan B={1,3,5}. Irisannya {3,5}, sehingga ada 2 hasil dari 6 kemungkinan. Peluang=2/6=1/3.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-25\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 25,\n      \"topic\": \"Peluang pengembalian\",\n      \"indicator_text\": \"Peluang pengembalian\",\n      \"type\": \"PG\",\n      \"question\": \"Sebuah kantong berisi 5 bola putih dan 3 bola hitam. Dua bola diambil satu per satu dengan pengembalian. Peluang tepat satu bola hitam adalah …\",\n      \"options\": [\n        {\n          \"id\": \"A\",\n          \"text\": \"15/32\"\n        },\n        {\n          \"id\": \"B\",\n          \"text\": \"15/64\"\n        },\n        {\n          \"id\": \"C\",\n          \"text\": \"25/64\"\n        },\n        {\n          \"id\": \"D\",\n          \"text\": \"5/16\"\n        },\n        {\n          \"id\": \"E\",\n          \"text\": \"3/8\"\n        }\n      ],\n      \"answer\": \"A\",\n      \"explanation\": \"Tepat satu hitam dapat terjadi H-P atau P-H. Karena ada pengembalian, peluang tiap urutan=(3/8)(5/8). Total=2×15/64=30/64=15/32.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-26\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 26,\n      \"topic\": \"Analisis jarak antargaris pada balok\",\n      \"indicator_text\": \"Analisis jarak antargaris pada balok\",\n      \"type\": \"PGK\",\n      \"question\": \"Balok ABCD.EFGH memiliki AB=8 cm, BC=6 cm, dan AE=10 cm. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Jarak garis AB ke CG adalah 6 cm.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Jarak garis AE ke BF adalah 8 cm.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Jarak garis AB ke DH adalah 8 cm.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Garis AB dan CG merupakan garis bersilangan.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Garis AB sejajar dengan CG.\"\n        }\n      ],\n      \"answer\": [\n        \"A\",\n        \"B\",\n        \"D\"\n      ],\n      \"explanation\": \"AB dan CG tidak sejajar serta tidak berpotongan, sehingga bersilangan. BC tegak lurus terhadap keduanya dan panjangnya 6 cm; jadi jarak AB–CG=6. AB–DH memiliki common perpendicular AD=6 cm, bukan 8. AE dan BF sejajar dengan jarak AB=8 cm.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-27\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 27,\n      \"topic\": \"Analisis jarak titik dan garis pada kubus\",\n      \"indicator_text\": \"Analisis jarak titik dan garis pada kubus\",\n      \"type\": \"PGK\",\n      \"question\": \"Kubus ABCD.EFGH memiliki rusuk 8 cm. Garis BD adalah diagonal bidang alas. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Jarak titik A ke garis BD adalah 4√2 cm.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Kaki proyeksi tegak lurus A pada BD adalah titik tengah BD.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Jarak titik E ke garis BD adalah 4√6 cm.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Jarak titik E ke garis BD sama dengan 8 cm.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Panjang diagonal BD adalah 8√2 cm.\"\n        }\n      ],\n      \"answer\": [\n        \"A\",\n        \"B\",\n        \"C\",\n        \"E\"\n      ],\n      \"explanation\": \"Diagonal BD=8√2 cm. Karena diagonal persegi membagi sudut dan berpotongan di titik tengah, jarak A ke BD adalah setengah diagonal, yaitu 4√2 cm. Titik E berada 8 cm di atas A; jarak E ke BD memenuhi √(8²+(4√2)²)=4√6 cm.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-28\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 28,\n      \"topic\": \"Analisis jarak dan sudut pada kubus\",\n      \"indicator_text\": \"Analisis jarak dan sudut pada kubus\",\n      \"type\": \"PGK\",\n      \"question\": \"Kubus KLMN.OPQR memiliki rusuk 6 cm; titik O, P, Q, dan R masing-masing tepat di atas K, L, M, dan N. Sudut θ adalah sudut antara diagonal ruang KQ dan bidang alas KLMN. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Proyeksi tegak lurus KQ pada bidang KLMN adalah KM.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Panjang diagonal ruang KQ adalah 6√3 cm.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"sin θ = 1/√2.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Panjang diagonal bidang KM adalah 6√2 cm.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"tan θ = 1/√2.\"\n        }\n      ],\n      \"answer\": [\n        \"A\",\n        \"B\",\n        \"D\",\n        \"E\"\n      ],\n      \"explanation\": \"KM=6√2 dan KQ=6√3. Proyeksi titik Q ke bidang alas adalah M, sehingga proyeksi KQ adalah KM. Pada segitiga siku-siku KMQ, tan θ=MQ/KM=6/(6√2)=1/√2. Sementara sin θ=MQ/KQ=1/√3, bukan 1/√2.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-29\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 29,\n      \"topic\": \"Analisis ukuran limas segi empat\",\n      \"indicator_text\": \"Analisis ukuran limas segi empat\",\n      \"type\": \"PGK\",\n      \"question\": \"Limas segi empat beraturan memiliki sisi alas 12 cm dan panjang setiap rusuk tegak 10 cm. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Tinggi sisi tegak adalah 8 cm.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Luas permukaan seluruh limas adalah 192 cm².\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Volume limas adalah 96√7 cm³.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Jarak pusat alas ke salah satu titik sudut alas adalah 6√2 cm.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Tinggi limas adalah 2√7 cm.\"\n        }\n      ],\n      \"answer\": [\n        \"A\",\n        \"C\",\n        \"D\",\n        \"E\"\n      ],\n      \"explanation\": \"Jarak pusat alas ke sudut alas adalah setengah diagonal persegi, 6√2. Tinggi limas h memenuhi h²+(6√2)²=10², sehingga h=√28=2√7. Tinggi sisi tegak memakai setengah sisi alas 6: √(h²+6²)=√64=8. Volume=1/3×144×2√7=96√7. Luas sisi tegak 192 cm²; luas permukaan total perlu ditambah alas 144 cm², menjadi 336 cm².\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_SPATIAL\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_SPATIAL\",\n          \"title\": \"OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.\",\n          \"url\": \"https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-30\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 30,\n      \"topic\": \"Aturan penjumlahan\",\n      \"indicator_text\": \"Aturan penjumlahan\",\n      \"type\": \"PGK\",\n      \"question\": \"Untuk perjalanan dari kota R ke kota S, tersedia 5 rute bus atau 2 rute kereta. Penumpang hanya memilih satu rute. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Jumlah pilihan adalah 5×2=10.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Jumlah pilihan rute adalah 7.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Prinsip penjumlahan digunakan karena rute bus dan kereta merupakan alternatif.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Penumpang harus menggunakan bus dan kereta sekaligus.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Jika satu rute kereta ditutup, jumlah pilihan tersisa 6.\"\n        }\n      ],\n      \"answer\": [\n        \"B\",\n        \"C\",\n        \"E\"\n      ],\n      \"explanation\": \"Pilihan bus dan kereta merupakan alternatif, sehingga digunakan aturan penjumlahan: 5+2=7. Perkalian dipakai jika kedua tahap harus dilakukan. Jika satu rute kereta ditutup, tersisa 5+1=6.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-31\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 31,\n      \"topic\": \"Aturan perkalian\",\n      \"indicator_text\": \"Aturan perkalian\",\n      \"type\": \"PGK\",\n      \"question\": \"Sebuah paket perlengkapan terdiri atas satu tas dari 4 model, satu buku catatan dari 5 model, dan satu alat tulis dari 3 model. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Jumlah paket dihitung dengan 4+5+3=12.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Jika pilihan tas bertambah menjadi 6, paket menjadi 90.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Pilihan alat tulis tidak memengaruhi jumlah paket.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Jumlah paket awal adalah 4×5×3=60.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Pemilihan terdiri atas tiga tahap yang digabungkan.\"\n        }\n      ],\n      \"answer\": [\n        \"B\",\n        \"D\",\n        \"E\"\n      ],\n      \"explanation\": \"Satu paket memilih satu item dari tiap kategori, sehingga aturan perkalian berlaku: 4×5×3=60. Jika tas menjadi 6 model, jumlahnya 6×5×3=90. Penjumlahan tidak menghitung kombinasi tiga tahap.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-32\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 32,\n      \"topic\": \"Permutasi dengan syarat\",\n      \"indicator_text\": \"Permutasi dengan syarat\",\n      \"type\": \"PGK\",\n      \"question\": \"Enam peserta akan berbaris. Dita harus menempati posisi paling kiri, sedangkan Arga dan Bima wajib berdampingan. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Banyak susunan yang memenuhi adalah 4!×2=48.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Setelah Dita tetap di kiri, lima peserta tersisa disusun dengan satu blok Arga–Bima dan tiga peserta lain.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Banyak susunan yang memenuhi adalah 5!×2.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Urutan Arga dan Bima di dalam blok memiliki dua kemungkinan.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Syarat Dita di kiri tidak memengaruhi susunan lima orang tersisa.\"\n        }\n      ],\n      \"answer\": [\n        \"A\",\n        \"B\",\n        \"D\"\n      ],\n      \"explanation\": \"Dita sudah tetap di posisi kiri. Lima peserta tersisa membentuk empat unit: blok Arga–Bima dan tiga individu. Banyak susunan=4!×2=48. Faktor 2 berasal dari dua urutan di dalam blok.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-33\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 33,\n      \"topic\": \"Peluang empiris dan frekuensi harapan\",\n      \"indicator_text\": \"Peluang empiris dan frekuensi harapan\",\n      \"type\": \"PGK\",\n      \"question\": \"Dalam 80 kali pengamatan, alat menunjukkan sinyal hijau sebanyak 24 kali. Model empiris digunakan untuk memperkirakan 300 pengamatan berikutnya. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Peluang empiris dihitung dari 24 dibagi 80.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Frekuensi harapan sinyal hijau pada 300 pengamatan adalah 90.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Peluang empiris sinyal hijau adalah 0,30.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Frekuensi harapan merupakan perkiraan, bukan jaminan hasil aktual.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Sinyal hijau pasti muncul tepat 90 kali.\"\n        }\n      ],\n      \"answer\": [\n        \"A\",\n        \"B\",\n        \"C\",\n        \"D\"\n      ],\n      \"explanation\": \"Peluang empiris=24/80=0,30. Frekuensi harapan=300×0,30=90. Nilai 90 adalah nilai harapan berdasarkan model, bukan kepastian hasil percobaan nyata.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-34\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 34,\n      \"topic\": \"Peluang berdasarkan sifat bilangan\",\n      \"indicator_text\": \"Peluang berdasarkan sifat bilangan\",\n      \"type\": \"PGK\",\n      \"question\": \"Satu bilangan dipilih secara acak dari 1 sampai 30. A adalah kejadian terpilih bilangan genap dan B adalah kejadian terpilih kelipatan 3. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"A dan B saling lepas.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"P(A∪B)=2/3.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Banyak anggota A adalah 15.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Banyak anggota B adalah 10.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"A∩B terdiri atas {6,12,18,24,30}.\"\n        }\n      ],\n      \"answer\": [\n        \"B\",\n        \"C\",\n        \"D\",\n        \"E\"\n      ],\n      \"explanation\": \"A memiliki 15 bilangan genap dan B memiliki 10 kelipatan 3. Irisannya adalah lima kelipatan 6: {6,12,18,24,30}. Banyak gabungan=15+10−5=20, sehingga peluangnya 20/30=2/3. Karena irisan tidak kosong, keduanya tidak saling lepas.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    },\n    {\n      \"id\": \"MAT-HOTS-35\",\n      \"package\": \"HOTS\",\n      \"category\": \"HOTS\",\n      \"subject\": \"Matematika Wajib\",\n      \"indicator_id\": 35,\n      \"topic\": \"Kombinasi dan peluang pemilihan tim\",\n      \"indicator_text\": \"Kombinasi dan peluang pemilihan tim\",\n      \"type\": \"PGK\",\n      \"question\": \"Dari 4 siswa putri dan 5 siswa putra dipilih tim 3 orang tanpa jabatan. Peluang tim terdiri atas tepat 2 putri dan 1 putra. Pilih semua pernyataan yang benar.\",\n      \"statements\": [\n        {\n          \"label\": \"A\",\n          \"text\": \"Banyak cara memilih 1 putra adalah C(5,1)=5.\"\n        },\n        {\n          \"label\": \"B\",\n          \"text\": \"Banyak cara memilih 2 putri adalah C(4,2)=6.\"\n        },\n        {\n          \"label\": \"C\",\n          \"text\": \"Peluang yang dicari adalah 5/12.\"\n        },\n        {\n          \"label\": \"D\",\n          \"text\": \"Banyak tim yang memenuhi syarat adalah 30.\"\n        },\n        {\n          \"label\": \"E\",\n          \"text\": \"Banyak semua tim yang mungkin adalah C(9,3)=84.\"\n        }\n      ],\n      \"answer\": [\n        \"A\",\n        \"B\",\n        \"D\",\n        \"E\"\n      ],\n      \"explanation\": \"Cara memenuhi syarat=C(4,2)×C(5,1)=6×5=30. Seluruh tim tanpa jabatan=C(9,3)=84. Peluang=30/84=5/14. Opsi 5/12 merupakan pengecoh dari kekeliruan menghitung ruang sampel. Karena tidak ada jabatan, urutan nama anggota tidak membedakan tim.\",\n      \"cognitive_level\": \"C4\",\n      \"difficulty\": \"Tinggi\",\n      \"source_ids\": [\n        \"MATH_PROB\",\n        \"MATH_COUNT\"\n      ],\n      \"source_names\": [\n        \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n        \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\"\n      ],\n      \"level_label\": \"HOTS\",\n      \"package_name\": \"Paket HOTS\",\n      \"source_note\": \"Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.\",\n      \"sources\": [\n        {\n          \"id\": \"MATH_PROB\",\n          \"title\": \"OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/8-introduction\"\n        },\n        {\n          \"id\": \"MATH_COUNT\",\n          \"title\": \"OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.\",\n          \"url\": \"https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting\"\n        }\n      ]\n    }\n  ]\n}"
+{
+  "package": "HOTS",
+  "subject": "Matematika Wajib",
+  "question_count": 35,
+  "questions": [
+    {
+      "id": "MAT-HOTS-01",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 1,
+      "topic": "Kedudukan garis dalam ruang",
+      "indicator_text": "Kedudukan garis dalam ruang",
+      "type": "PG",
+      "question": "Pada kubus ABCD.EFGH, gunakan penamaan standar (ABCD bidang alas, EFGH bidang atas). Sebuah siswa menyebut AB dan CG bersilangan karena tampak tidak bertemu pada gambar. Penjelasan yang benar adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "benar hanya jika panjang kedua garis sama"
+        },
+        {
+          "id": "B",
+          "text": "benar, karena kedua garis tidak sejajar, tidak berpotongan, dan tidak sebidang"
+        },
+        {
+          "id": "C",
+          "text": "salah, karena semua rusuk kubus selalu saling sejajar"
+        },
+        {
+          "id": "D",
+          "text": "salah, karena AB dan CG berpotongan di titik C"
+        },
+        {
+          "id": "E",
+          "text": "salah, karena AB dan CG berada pada satu bidang diagonal yang sama"
+        }
+      ],
+      "answer": "B",
+      "explanation": "AB dan CG tidak sejajar dan tidak berpotongan. Jika dua garis tidak sejajar serta tidak berpotongan dalam ruang, keduanya tidak sebidang dan disebut bersilangan. Gambar proyeksi bisa menipu, sehingga sifat geometri harus diperiksa.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-02",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 2,
+      "topic": "Titik dan bidang",
+      "indicator_text": "Titik dan bidang",
+      "type": "PG",
+      "question": "Pada balok ABCD.EFGH, titik P berada di luar bidang ABCD dan proyeksi tegak lurusnya jatuh di titik O pada bidang ABCD. Data manakah yang cukup untuk menentukan jarak P ke bidang ABCD?",
+      "options": [
+        {
+          "id": "A",
+          "text": "panjang ruas PO yang tegak lurus bidang"
+        },
+        {
+          "id": "B",
+          "text": "besar sudut antara AB dan BC"
+        },
+        {
+          "id": "C",
+          "text": "panjang diagonal ruang balok saja"
+        },
+        {
+          "id": "D",
+          "text": "panjang sisi AB saja"
+        },
+        {
+          "id": "E",
+          "text": "keliling bidang ABCD"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Jarak titik ke bidang didefinisikan sebagai panjang ruas tegak lurus dari titik ke bidang. Karena O adalah kaki proyeksi tegak lurus, PO langsung menyatakan jarak yang dicari.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-03",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 3,
+      "topic": "Garis dan bidang",
+      "indicator_text": "Garis dan bidang",
+      "type": "PG",
+      "question": "Garis r dinyatakan oleh (x,y,z)=(t,2,5), sedangkan bidang α adalah z=0. Hubungan r terhadap α adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "r memotong α pada satu titik"
+        },
+        {
+          "id": "B",
+          "text": "r berimpit dengan α"
+        },
+        {
+          "id": "C",
+          "text": "r sejajar α karena seluruh titik r memiliki z=5 dan tidak beririsan dengan z=0"
+        },
+        {
+          "id": "D",
+          "text": "r terletak pada α karena nilai x dapat berubah"
+        },
+        {
+          "id": "E",
+          "text": "r tegak lurus α karena arah r searah sumbu-x"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Semua titik pada r memiliki koordinat z=5, sedangkan bidang α memuat titik dengan z=0. Arah garis berada sejajar bidang z konstan, dan tidak ada titik persekutuan, sehingga r sejajar α.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-04",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 4,
+      "topic": "Kedudukan dua garis dalam ruang",
+      "indicator_text": "Kedudukan dua garis dalam ruang",
+      "type": "PG",
+      "question": "Garis p melalui titik (0,0,0) dan (0,4,0), sedangkan garis q melalui (0,0,0) dan (3,0,0). Kesimpulan paling tepat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "p dan q bersilangan karena arahnya berbeda"
+        },
+        {
+          "id": "B",
+          "text": "p dan q berimpit karena satu titiknya sama"
+        },
+        {
+          "id": "C",
+          "text": "p dan q tidak sebidang"
+        },
+        {
+          "id": "D",
+          "text": "p dan q berpotongan tegak lurus di titik asal"
+        },
+        {
+          "id": "E",
+          "text": "p dan q sejajar karena sama-sama melalui titik asal"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kedua garis memiliki titik persekutuan (0,0,0). Vektor arahnya (0,4,0) dan (3,0,0) memiliki hasil kali titik nol, sehingga sudutnya 90° dan garis berpotongan tegak lurus.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-05",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 5,
+      "topic": "Jarak dua titik",
+      "indicator_text": "Jarak dua titik",
+      "type": "PG",
+      "question": "Dua sensor ruang ditempatkan pada P(1,−2,3) dan Q(4,2,−1). Kabel lurus terpendek yang menghubungkan keduanya harus memiliki panjang …",
+      "options": [
+        {
+          "id": "A",
+          "text": "√33 satuan"
+        },
+        {
+          "id": "B",
+          "text": "7 satuan"
+        },
+        {
+          "id": "C",
+          "text": "√57 satuan"
+        },
+        {
+          "id": "D",
+          "text": "5 satuan"
+        },
+        {
+          "id": "E",
+          "text": "√41 satuan"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Jarak PQ = √[(4−1)²+(2−(−2))²+(−1−3)²] = √(9+16+16) = √41. Perbedaan koordinat harus dikuadratkan dan dijumlahkan pada ketiga sumbu.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-06",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 6,
+      "topic": "Jarak titik ke garis",
+      "indicator_text": "Jarak titik ke garis",
+      "type": "PG",
+      "question": "Dalam koordinat ruang, titik P(1,2,3) akan dihubungkan ke sumbu-x dengan kabel terpendek. Jarak minimum kabel tersebut adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 satuan"
+        },
+        {
+          "id": "B",
+          "text": "√10 satuan"
+        },
+        {
+          "id": "C",
+          "text": "6 satuan"
+        },
+        {
+          "id": "D",
+          "text": "√13 satuan"
+        },
+        {
+          "id": "E",
+          "text": "√5 satuan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Titik pada sumbu-x berbentuk (t,0,0). Titik terdekat diperoleh saat t=1, sehingga kaki proyeksi (1,0,0). Jaraknya √[(2−0)²+(3−0)²] = √13.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-07",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 7,
+      "topic": "Jarak titik ke bidang",
+      "indicator_text": "Jarak titik ke bidang",
+      "type": "PG",
+      "question": "Titik P(2,−1,7) berada di luar bidang 2x−y+2z−9=0. Jarak terpendek titik ke bidang tersebut adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "10/3 satuan"
+        },
+        {
+          "id": "B",
+          "text": "2 satuan"
+        },
+        {
+          "id": "C",
+          "text": "3 satuan"
+        },
+        {
+          "id": "D",
+          "text": "10 satuan"
+        },
+        {
+          "id": "E",
+          "text": "5/3 satuan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Jarak titik (x₀,y₀,z₀) ke bidang ax+by+cz+d=0 adalah |ax₀+by₀+cz₀+d|/√(a²+b²+c²). Substitusi memberi |4+1+14−9|/√(4+1+4)=10/3.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-08",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 8,
+      "topic": "Jarak titik ke bidang alas limas",
+      "indicator_text": "Jarak titik ke bidang alas limas",
+      "type": "PG",
+      "question": "Sebuah limas segi empat beraturan memiliki sisi alas 10 cm dan setiap rusuk tegak 13 cm. Puncak tepat di atas pusat alas. Jarak puncak ke bidang alas adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cm"
+        },
+        {
+          "id": "B",
+          "text": "√119 cm"
+        },
+        {
+          "id": "C",
+          "text": "5√2 cm"
+        },
+        {
+          "id": "D",
+          "text": "13 cm"
+        },
+        {
+          "id": "E",
+          "text": "10 cm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Jarak pusat alas ke titik sudut alas adalah setengah diagonal persegi, yaitu 5√2 cm. Segitiga yang dibentuk oleh puncak, pusat alas, dan titik sudut alas siku-siku: h²+(5√2)²=13², sehingga h²=169−50=119 dan h=√119 cm.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-09",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 9,
+      "topic": "Jarak garis ke garis",
+      "indicator_text": "Jarak garis ke garis",
+      "type": "PG",
+      "question": "Balok ABCD.EFGH memiliki AB=8 cm, BC=6 cm, dan AE=10 cm. Jarak antara rusuk AB dan CG adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 cm"
+        },
+        {
+          "id": "B",
+          "text": "10 cm"
+        },
+        {
+          "id": "C",
+          "text": "√136 cm"
+        },
+        {
+          "id": "D",
+          "text": "8 cm"
+        },
+        {
+          "id": "E",
+          "text": "6 cm"
+        }
+      ],
+      "answer": "E",
+      "explanation": "AB dan CG merupakan garis bersilangan. Ruas BC tegak lurus terhadap AB dan CG sekaligus, sehingga BC adalah jarak terpendek antarkedua garis. Panjangnya 6 cm.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-10",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 10,
+      "topic": "Jarak garis ke bidang",
+      "indicator_text": "Jarak garis ke bidang",
+      "type": "PG",
+      "question": "Pada balok, bidang alas adalah z=0 dan garis l dinyatakan oleh (x,y,z)=(t,3,7). Jarak garis l ke bidang alas adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "√58 satuan"
+        },
+        {
+          "id": "B",
+          "text": "10 satuan"
+        },
+        {
+          "id": "C",
+          "text": "7 satuan"
+        },
+        {
+          "id": "D",
+          "text": "3 satuan"
+        },
+        {
+          "id": "E",
+          "text": "0 satuan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Setiap titik pada garis l mempunyai koordinat z=7. Bidang alas z=0 sejajar garis tersebut, dan ruas tegak lurus pada arah z memberi jarak |7−0|=7 satuan.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-11",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 11,
+      "topic": "Jarak bidang ke bidang",
+      "indicator_text": "Jarak bidang ke bidang",
+      "type": "PG",
+      "question": "Dua bidang sejajar diberikan oleh 3x+4y+12z=12 dan 3x+4y+12z=60. Jarak kedua bidang tersebut adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 satuan"
+        },
+        {
+          "id": "B",
+          "text": "24/13 satuan"
+        },
+        {
+          "id": "C",
+          "text": "48/13 satuan"
+        },
+        {
+          "id": "D",
+          "text": "12/13 satuan"
+        },
+        {
+          "id": "E",
+          "text": "36/13 satuan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Untuk bidang sejajar dengan koefisien normal sama, jarak = |d₂−d₁|/√(3²+4²+12²) = 48/13. Pembilang adalah selisih konstanta, penyebut panjang vektor normal.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-12",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 12,
+      "topic": "Permutasi dengan syarat posisi",
+      "indicator_text": "Permutasi dengan syarat posisi",
+      "type": "PG",
+      "question": "Tujuh peserta akan berbaris untuk menerima nomor lomba. Ketua harus menempati salah satu dari dua posisi paling ujung. Banyak susunan yang mungkin adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.440"
+        },
+        {
+          "id": "B",
+          "text": "3.600"
+        },
+        {
+          "id": "C",
+          "text": "2.160"
+        },
+        {
+          "id": "D",
+          "text": "5.040"
+        },
+        {
+          "id": "E",
+          "text": "720"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ketua memiliki 2 pilihan posisi ujung. Enam peserta lain menempati enam posisi tersisa dalam 6! cara. Total =2×720=1.440 susunan.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-13",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 13,
+      "topic": "Kombinasi dengan anggota wajib",
+      "indicator_text": "Kombinasi dengan anggota wajib",
+      "type": "PG",
+      "question": "Dari 10 siswa akan dipilih tim beranggota 5 orang. Dua siswa tertentu wajib menjadi anggota, dan tidak ada jabatan dalam tim. Banyak tim yang dapat dibentuk adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "56"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "126"
+        },
+        {
+          "id": "E",
+          "text": "35"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dua anggota wajib sudah dipastikan. Pilih tiga anggota lain dari delapan siswa tersisa: C(8,3)=56 tim. Karena tidak ada jabatan, urutan anggota tidak dibedakan.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-14",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 14,
+      "topic": "Bilangan tanpa pengulangan angka",
+      "indicator_text": "Bilangan tanpa pengulangan angka",
+      "type": "PG",
+      "question": "Dari digit 0 sampai 7 akan dibentuk bilangan lima digit genap tanpa pengulangan. Banyak bilangan yang mungkin adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.880"
+        },
+        {
+          "id": "B",
+          "text": "2.520"
+        },
+        {
+          "id": "C",
+          "text": "3.360"
+        },
+        {
+          "id": "D",
+          "text": "3.000"
+        },
+        {
+          "id": "E",
+          "text": "2.160"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kasus digit terakhir 0: digit pertama 7 pilihan (1–7), tiga posisi tengah P(6,3)=120; hasil 840. Kasus digit terakhir 2,4,6: ada 3 pilihan digit terakhir, 6 pilihan digit pertama (1–7 kecuali digit terakhir), lalu P(6,3)=120; hasil 2.160. Total 3.000.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-15",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 15,
+      "topic": "Kode dengan larangan",
+      "indicator_text": "Kode dengan larangan",
+      "type": "PG",
+      "question": "Sebuah kode terdiri atas empat digit berbeda dari 0 sampai 8. Kode tidak boleh diawali 0 dan harus berakhir dengan digit genap. Banyak kode yang dapat dibentuk adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.344"
+        },
+        {
+          "id": "B",
+          "text": "1.260"
+        },
+        {
+          "id": "C",
+          "text": "2.016"
+        },
+        {
+          "id": "D",
+          "text": "1.680"
+        },
+        {
+          "id": "E",
+          "text": "1.512"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Kasus digit terakhir 0: digit pertama 8 pilihan (1–8), dua posisi tengah 7×6, total 336. Kasus digit terakhir 2,4,6,8: 4 pilihan; digit pertama 7 pilihan (1–8 kecuali digit terakhir); dua posisi tengah 7×6. Total 336+4×7×42=1.512.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-16",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 16,
+      "topic": "Permutasi dengan syarat berdampingan",
+      "indicator_text": "Permutasi dengan syarat berdampingan",
+      "type": "PG",
+      "question": "Enam buku berbeda disusun pada rak. Dua buku tertentu harus berdampingan. Banyak susunan yang mungkin adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "480"
+        },
+        {
+          "id": "B",
+          "text": "240"
+        },
+        {
+          "id": "C",
+          "text": "360"
+        },
+        {
+          "id": "D",
+          "text": "720"
+        },
+        {
+          "id": "E",
+          "text": "120"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Anggap dua buku tersebut satu blok. Bersama empat buku lain terdapat lima unit yang dapat disusun 5! cara. Urutan dua buku dalam blok ada 2! cara. Total=5!×2=240.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-17",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 17,
+      "topic": "Permutasi siklis bersyarat",
+      "indicator_text": "Permutasi siklis bersyarat",
+      "type": "PG",
+      "question": "Tujuh orang duduk melingkar. Dua orang tertentu tidak boleh duduk berdampingan. Banyak susunan melingkar yang memenuhi syarat adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "240"
+        },
+        {
+          "id": "B",
+          "text": "600"
+        },
+        {
+          "id": "C",
+          "text": "360"
+        },
+        {
+          "id": "D",
+          "text": "480"
+        },
+        {
+          "id": "E",
+          "text": "420"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Total susunan melingkar 6!=720. Jika dua orang berdampingan, anggap sebagai satu blok; terdapat enam unit melingkar dengan 5! susunan dan 2 urutan di dalam blok, yaitu 240. Tidak berdampingan=720−240=480.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-18",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 18,
+      "topic": "Peluang ruang sampel",
+      "indicator_text": "Peluang ruang sampel",
+      "type": "PG",
+      "question": "Sebuah kantong berisi 3 bola merah dan 2 bola biru. Sebuah spinner seimbang memiliki angka 1–5. Satu bola diambil dan spinner diputar. Peluang memperoleh bola biru dan angka prima adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/25"
+        },
+        {
+          "id": "B",
+          "text": "2/5"
+        },
+        {
+          "id": "C",
+          "text": "6/25"
+        },
+        {
+          "id": "D",
+          "text": "3/25"
+        },
+        {
+          "id": "E",
+          "text": "1/5"
+        }
+      ],
+      "answer": "C",
+      "explanation": "P(biru)=2/5. Angka prima pada 1–5 adalah 2,3,5 sehingga P(prima)=3/5. Kedua percobaan independen, maka peluang bersama=(2/5)(3/5)=6/25.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-19",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 19,
+      "topic": "Peluang pelemparan dua dadu",
+      "indicator_text": "Peluang pelemparan dua dadu",
+      "type": "PG",
+      "question": "Dua dadu seimbang dilempar bersamaan. Kejadian A adalah jumlah mata dadu 9, sedangkan kejadian B adalah kedua dadu menunjukkan angka sama. Peluang A atau B adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/9"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "7/18"
+        },
+        {
+          "id": "E",
+          "text": "5/18"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Kejadian A memiliki 4 hasil: (3,6),(4,5),(5,4),(6,3). Kejadian B memiliki 6 hasil kembar. Keduanya tidak beririsan, sehingga P(A∪B)=(4+6)/36=10/36=5/18.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-20",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 20,
+      "topic": "Peluang kejadian majemuk",
+      "indicator_text": "Peluang kejadian majemuk",
+      "type": "PG",
+      "question": "Satu koin dan satu dadu seimbang dilempar bersamaan. Peluang koin menunjukkan gambar dan dadu menunjukkan kelipatan 3 adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/6"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        },
+        {
+          "id": "E",
+          "text": "1/12"
+        }
+      ],
+      "answer": "A",
+      "explanation": "P(gambar)=1/2. Kelipatan 3 pada dadu adalah 3 dan 6, sehingga P=2/6=1/3. Kedua percobaan bebas; peluang gabungan=1/2×1/3=1/6.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-21",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 21,
+      "topic": "Peluang gabungan",
+      "indicator_text": "Peluang gabungan",
+      "type": "PG",
+      "question": "Diketahui P(A)=0,60, P(B)=0,45, dan P(A∩B)=0,25. Nilai P(A∪B) adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,95"
+        },
+        {
+          "id": "B",
+          "text": "0,70"
+        },
+        {
+          "id": "C",
+          "text": "0,80"
+        },
+        {
+          "id": "D",
+          "text": "0,55"
+        },
+        {
+          "id": "E",
+          "text": "1,05"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Gunakan P(A∪B)=P(A)+P(B)−P(A∩B)=0,60+0,45−0,25=0,80. Irisan dikurangkan agar anggota yang masuk kedua kejadian tidak dihitung dua kali.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-22",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 22,
+      "topic": "Peluang pengambilan kartu",
+      "indicator_text": "Peluang pengambilan kartu",
+      "type": "PG",
+      "question": "Satu kartu diambil dari satu set kartu remi standar 52 kartu tanpa joker. Peluang terambil kartu hati atau kartu raja adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "16/52"
+        },
+        {
+          "id": "B",
+          "text": "5/13"
+        },
+        {
+          "id": "C",
+          "text": "17/52"
+        },
+        {
+          "id": "D",
+          "text": "1/4"
+        },
+        {
+          "id": "E",
+          "text": "4/13"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ada 13 kartu hati dan 4 kartu raja; raja hati terhitung pada kedua kelompok, sehingga banyak hasil yang memenuhi=13+4−1=16. Peluang=16/52=4/13.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-23",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 23,
+      "topic": "Peluang komplemen",
+      "indicator_text": "Peluang komplemen",
+      "type": "PG",
+      "question": "Dua dadu seimbang dilempar bersamaan. Peluang jumlah mata dadu tidak melebihi 9 adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "11/12"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "2/3"
+        },
+        {
+          "id": "D",
+          "text": "5/6"
+        },
+        {
+          "id": "E",
+          "text": "1/6"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Komplemen kejadian “jumlah tidak melebihi 9” adalah jumlah 10, 11, atau 12. Banyak hasilnya 3+2+1=6 dari 36, sehingga peluang yang dicari=1−6/36=30/36=5/6.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-24",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 24,
+      "topic": "Peluang irisan dua kejadian",
+      "indicator_text": "Peluang irisan dua kejadian",
+      "type": "PG",
+      "question": "Satu dadu dilempar. A adalah kejadian muncul bilangan prima, B adalah kejadian muncul bilangan ganjil. Peluang A∩B adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "2/3"
+        },
+        {
+          "id": "D",
+          "text": "1/6"
+        },
+        {
+          "id": "E",
+          "text": "5/6"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A={2,3,5} dan B={1,3,5}. Irisannya {3,5}, sehingga ada 2 hasil dari 6 kemungkinan. Peluang=2/6=1/3.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-25",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 25,
+      "topic": "Peluang pengembalian",
+      "indicator_text": "Peluang pengembalian",
+      "type": "PG",
+      "question": "Sebuah kantong berisi 5 bola putih dan 3 bola hitam. Dua bola diambil satu per satu dengan pengembalian. Peluang tepat satu bola hitam adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "15/32"
+        },
+        {
+          "id": "B",
+          "text": "15/64"
+        },
+        {
+          "id": "C",
+          "text": "25/64"
+        },
+        {
+          "id": "D",
+          "text": "5/16"
+        },
+        {
+          "id": "E",
+          "text": "3/8"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tepat satu hitam dapat terjadi H-P atau P-H. Karena ada pengembalian, peluang tiap urutan=(3/8)(5/8). Total=2×15/64=30/64=15/32.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-26",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 26,
+      "topic": "Analisis jarak antargaris pada balok",
+      "indicator_text": "Analisis jarak antargaris pada balok",
+      "type": "PGK",
+      "question": "Balok ABCD.EFGH memiliki AB=8 cm, BC=6 cm, dan AE=10 cm. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Jarak garis AB ke CG adalah 6 cm."
+        },
+        {
+          "label": "B",
+          "text": "Jarak garis AE ke BF adalah 8 cm."
+        },
+        {
+          "label": "C",
+          "text": "Jarak garis AB ke DH adalah 8 cm."
+        },
+        {
+          "label": "D",
+          "text": "Garis AB dan CG merupakan garis bersilangan."
+        },
+        {
+          "label": "E",
+          "text": "Garis AB sejajar dengan CG."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "AB dan CG tidak sejajar serta tidak berpotongan, sehingga bersilangan. BC tegak lurus terhadap keduanya dan panjangnya 6 cm; jadi jarak AB–CG=6. AB–DH memiliki common perpendicular AD=6 cm, bukan 8. AE dan BF sejajar dengan jarak AB=8 cm.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-27",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 27,
+      "topic": "Analisis jarak titik dan garis pada kubus",
+      "indicator_text": "Analisis jarak titik dan garis pada kubus",
+      "type": "PGK",
+      "question": "Kubus ABCD.EFGH memiliki rusuk 8 cm. Garis BD adalah diagonal bidang alas. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Jarak titik A ke garis BD adalah 4√2 cm."
+        },
+        {
+          "label": "B",
+          "text": "Kaki proyeksi tegak lurus A pada BD adalah titik tengah BD."
+        },
+        {
+          "label": "C",
+          "text": "Jarak titik E ke garis BD adalah 4√6 cm."
+        },
+        {
+          "label": "D",
+          "text": "Jarak titik E ke garis BD sama dengan 8 cm."
+        },
+        {
+          "label": "E",
+          "text": "Panjang diagonal BD adalah 8√2 cm."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Diagonal BD=8√2 cm. Karena diagonal persegi membagi sudut dan berpotongan di titik tengah, jarak A ke BD adalah setengah diagonal, yaitu 4√2 cm. Titik E berada 8 cm di atas A; jarak E ke BD memenuhi √(8²+(4√2)²)=4√6 cm.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-28",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 28,
+      "topic": "Analisis jarak dan sudut pada kubus",
+      "indicator_text": "Analisis jarak dan sudut pada kubus",
+      "type": "PGK",
+      "question": "Kubus KLMN.OPQR memiliki rusuk 6 cm; titik O, P, Q, dan R masing-masing tepat di atas K, L, M, dan N. Sudut θ adalah sudut antara diagonal ruang KQ dan bidang alas KLMN. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Proyeksi tegak lurus KQ pada bidang KLMN adalah KM."
+        },
+        {
+          "label": "B",
+          "text": "Panjang diagonal ruang KQ adalah 6√3 cm."
+        },
+        {
+          "label": "C",
+          "text": "sin θ = 1/√2."
+        },
+        {
+          "label": "D",
+          "text": "Panjang diagonal bidang KM adalah 6√2 cm."
+        },
+        {
+          "label": "E",
+          "text": "tan θ = 1/√2."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "KM=6√2 dan KQ=6√3. Proyeksi titik Q ke bidang alas adalah M, sehingga proyeksi KQ adalah KM. Pada segitiga siku-siku KMQ, tan θ=MQ/KM=6/(6√2)=1/√2. Sementara sin θ=MQ/KQ=1/√3, bukan 1/√2.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-29",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 29,
+      "topic": "Analisis ukuran limas segi empat",
+      "indicator_text": "Analisis ukuran limas segi empat",
+      "type": "PGK",
+      "question": "Limas segi empat beraturan memiliki sisi alas 12 cm dan panjang setiap rusuk tegak 10 cm. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Tinggi sisi tegak adalah 8 cm."
+        },
+        {
+          "label": "B",
+          "text": "Luas permukaan seluruh limas adalah 192 cm²."
+        },
+        {
+          "label": "C",
+          "text": "Volume limas adalah 96√7 cm³."
+        },
+        {
+          "label": "D",
+          "text": "Jarak pusat alas ke salah satu titik sudut alas adalah 6√2 cm."
+        },
+        {
+          "label": "E",
+          "text": "Tinggi limas adalah 2√7 cm."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Jarak pusat alas ke sudut alas adalah setengah diagonal persegi, 6√2. Tinggi limas h memenuhi h²+(6√2)²=10², sehingga h=√28=2√7. Tinggi sisi tegak memakai setengah sisi alas 6: √(h²+6²)=√64=8. Volume=1/3×144×2√7=96√7. Luas sisi tegak 192 cm²; luas permukaan total perlu ditambah alas 144 cm², menjadi 336 cm².",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_SPATIAL"
+      ],
+      "source_names": [
+        "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_SPATIAL",
+          "title": "OpenStax, Calculus Volume 3, §2.2 Vectors in Three Dimensions dan §2.5 Equations of Lines and Planes in Space.",
+          "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-30",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 30,
+      "topic": "Aturan penjumlahan",
+      "indicator_text": "Aturan penjumlahan",
+      "type": "PGK",
+      "question": "Untuk perjalanan dari kota R ke kota S, tersedia 5 rute bus atau 2 rute kereta. Penumpang hanya memilih satu rute. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Jumlah pilihan adalah 5×2=10."
+        },
+        {
+          "label": "B",
+          "text": "Jumlah pilihan rute adalah 7."
+        },
+        {
+          "label": "C",
+          "text": "Prinsip penjumlahan digunakan karena rute bus dan kereta merupakan alternatif."
+        },
+        {
+          "label": "D",
+          "text": "Penumpang harus menggunakan bus dan kereta sekaligus."
+        },
+        {
+          "label": "E",
+          "text": "Jika satu rute kereta ditutup, jumlah pilihan tersisa 6."
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Pilihan bus dan kereta merupakan alternatif, sehingga digunakan aturan penjumlahan: 5+2=7. Perkalian dipakai jika kedua tahap harus dilakukan. Jika satu rute kereta ditutup, tersisa 5+1=6.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-31",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 31,
+      "topic": "Aturan perkalian",
+      "indicator_text": "Aturan perkalian",
+      "type": "PGK",
+      "question": "Sebuah paket perlengkapan terdiri atas satu tas dari 4 model, satu buku catatan dari 5 model, dan satu alat tulis dari 3 model. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Jumlah paket dihitung dengan 4+5+3=12."
+        },
+        {
+          "label": "B",
+          "text": "Jika pilihan tas bertambah menjadi 6, paket menjadi 90."
+        },
+        {
+          "label": "C",
+          "text": "Pilihan alat tulis tidak memengaruhi jumlah paket."
+        },
+        {
+          "label": "D",
+          "text": "Jumlah paket awal adalah 4×5×3=60."
+        },
+        {
+          "label": "E",
+          "text": "Pemilihan terdiri atas tiga tahap yang digabungkan."
+        }
+      ],
+      "answer": [
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "Satu paket memilih satu item dari tiap kategori, sehingga aturan perkalian berlaku: 4×5×3=60. Jika tas menjadi 6 model, jumlahnya 6×5×3=90. Penjumlahan tidak menghitung kombinasi tiga tahap.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-32",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 32,
+      "topic": "Permutasi dengan syarat",
+      "indicator_text": "Permutasi dengan syarat",
+      "type": "PGK",
+      "question": "Enam peserta akan berbaris. Dita harus menempati posisi paling kiri, sedangkan Arga dan Bima wajib berdampingan. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Banyak susunan yang memenuhi adalah 4!×2=48."
+        },
+        {
+          "label": "B",
+          "text": "Setelah Dita tetap di kiri, lima peserta tersisa disusun dengan satu blok Arga–Bima dan tiga peserta lain."
+        },
+        {
+          "label": "C",
+          "text": "Banyak susunan yang memenuhi adalah 5!×2."
+        },
+        {
+          "label": "D",
+          "text": "Urutan Arga dan Bima di dalam blok memiliki dua kemungkinan."
+        },
+        {
+          "label": "E",
+          "text": "Syarat Dita di kiri tidak memengaruhi susunan lima orang tersisa."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Dita sudah tetap di posisi kiri. Lima peserta tersisa membentuk empat unit: blok Arga–Bima dan tiga individu. Banyak susunan=4!×2=48. Faktor 2 berasal dari dua urutan di dalam blok.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-33",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 33,
+      "topic": "Peluang empiris dan frekuensi harapan",
+      "indicator_text": "Peluang empiris dan frekuensi harapan",
+      "type": "PGK",
+      "question": "Dalam 80 kali pengamatan, alat menunjukkan sinyal hijau sebanyak 24 kali. Model empiris digunakan untuk memperkirakan 300 pengamatan berikutnya. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Peluang empiris dihitung dari 24 dibagi 80."
+        },
+        {
+          "label": "B",
+          "text": "Frekuensi harapan sinyal hijau pada 300 pengamatan adalah 90."
+        },
+        {
+          "label": "C",
+          "text": "Peluang empiris sinyal hijau adalah 0,30."
+        },
+        {
+          "label": "D",
+          "text": "Frekuensi harapan merupakan perkiraan, bukan jaminan hasil aktual."
+        },
+        {
+          "label": "E",
+          "text": "Sinyal hijau pasti muncul tepat 90 kali."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Peluang empiris=24/80=0,30. Frekuensi harapan=300×0,30=90. Nilai 90 adalah nilai harapan berdasarkan model, bukan kepastian hasil percobaan nyata.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-34",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 34,
+      "topic": "Peluang berdasarkan sifat bilangan",
+      "indicator_text": "Peluang berdasarkan sifat bilangan",
+      "type": "PGK",
+      "question": "Satu bilangan dipilih secara acak dari 1 sampai 30. A adalah kejadian terpilih bilangan genap dan B adalah kejadian terpilih kelipatan 3. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "A dan B saling lepas."
+        },
+        {
+          "label": "B",
+          "text": "P(A∪B)=2/3."
+        },
+        {
+          "label": "C",
+          "text": "Banyak anggota A adalah 15."
+        },
+        {
+          "label": "D",
+          "text": "Banyak anggota B adalah 10."
+        },
+        {
+          "label": "E",
+          "text": "A∩B terdiri atas {6,12,18,24,30}."
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "A memiliki 15 bilangan genap dan B memiliki 10 kelipatan 3. Irisannya adalah lima kelipatan 6: {6,12,18,24,30}. Banyak gabungan=15+10−5=20, sehingga peluangnya 20/30=2/3. Karena irisan tidak kosong, keduanya tidak saling lepas.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    },
+    {
+      "id": "MAT-HOTS-35",
+      "package": "HOTS",
+      "category": "HOTS",
+      "subject": "Matematika Wajib",
+      "indicator_id": 35,
+      "topic": "Kombinasi dan peluang pemilihan tim",
+      "indicator_text": "Kombinasi dan peluang pemilihan tim",
+      "type": "PGK",
+      "question": "Dari 4 siswa putri dan 5 siswa putra dipilih tim 3 orang tanpa jabatan. Peluang tim terdiri atas tepat 2 putri dan 1 putra. Pilih semua pernyataan yang benar.",
+      "statements": [
+        {
+          "label": "A",
+          "text": "Banyak cara memilih 1 putra adalah C(5,1)=5."
+        },
+        {
+          "label": "B",
+          "text": "Banyak cara memilih 2 putri adalah C(4,2)=6."
+        },
+        {
+          "label": "C",
+          "text": "Peluang yang dicari adalah 5/12."
+        },
+        {
+          "label": "D",
+          "text": "Banyak tim yang memenuhi syarat adalah 30."
+        },
+        {
+          "label": "E",
+          "text": "Banyak semua tim yang mungkin adalah C(9,3)=84."
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "Cara memenuhi syarat=C(4,2)×C(5,1)=6×5=30. Seluruh tim tanpa jabatan=C(9,3)=84. Peluang=30/84=5/14. Opsi 5/12 merupakan pengecoh dari kekeliruan menghitung ruang sampel. Karena tidak ada jabatan, urutan nama anggota tidak membedakan tim.",
+      "cognitive_level": "C4",
+      "difficulty": "Tinggi",
+      "source_ids": [
+        "MATH_PROB",
+        "MATH_COUNT"
+      ],
+      "source_names": [
+        "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+        "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations."
+      ],
+      "level_label": "HOTS",
+      "package_name": "Paket HOTS",
+      "source_note": "Rujukan mengacu pada buku/sumber yang dirinci di SOURCES.md.",
+      "sources": [
+        {
+          "id": "MATH_PROB",
+          "title": "OpenStax, Contemporary Mathematics, bab 8: probability, compound events, empirical probability.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/8-introduction"
+        },
+        {
+          "id": "MATH_COUNT",
+          "title": "OpenStax, Contemporary Mathematics, §§7.1–7.3: multiplication rule, permutations, combinations.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting"
+        }
+      ]
+    }
+  ]
+}
