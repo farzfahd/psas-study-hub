@@ -1,6 +1,7 @@
 import type { ReactElement } from 'react';
 import type { OptionId, Question } from '../lib/types';
 import { IconCheck } from './Icons';
+import { RichText } from './RichText';
 
 interface OptionListProps {
   question: Question;
@@ -56,7 +57,9 @@ export function OptionList({
               >
                 {opt.id}
               </span>
-              <span className="flex-1 text-[0.9375rem] leading-relaxed text-ink">{opt.text}</span>
+              <span className="flex-1 text-[0.9375rem] leading-relaxed text-ink">
+                <RichText text={opt.text} />
+              </span>
               {isChecked && (
                 <span aria-hidden className="shrink-0 text-primary">
                   <IconCheck width={20} height={20} />
