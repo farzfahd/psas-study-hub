@@ -14,6 +14,19 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'latex-rendering-2026-11-30',
+    date: '30 November 2026',
+    time: '17.07 WIB',
+    title: 'Rumus dibuat lebih mudah dibaca',
+    summary: 'Soal dan materi yang memuat notasi matematika sekarang dirender dengan LaTeX/KaTeX.',
+    details: [
+      'Rumus inline seperti √41, ⅓×64×3, C(7,2), x², dan simbol himpunan ditampilkan dengan format matematika.',
+      'Delimiter LaTeX \\( … \\) dan $ … $ tetap didukung untuk materi serta sumber baru seperti Fisika dan Kimia.',
+      'Rendering diterapkan pada teks soal, pilihan jawaban, pembahasan, paragraf, daftar, dan tabel tanpa mengubah data sumber.',
+    ],
+    tags: ['LaTeX', 'Matematika', 'Fisika', 'Kimia'],
+  },
+  {
     id: 'math-new-2026-11-30',
     date: '30 November 2026',
     time: '16.38 WIB',
