@@ -37,6 +37,7 @@ import type {
 } from '../lib/types';
 import { ALL_PACKAGE_IDS } from '../lib/types';
 import { ConfirmSubmitDialog } from '../components/ConfirmSubmitDialog';
+import { ExplanationContent } from '../components/ExplanationContent';
 import { Footer } from '../components/Footer';
 import {
   IconAlert,
@@ -1562,9 +1563,9 @@ function ReviewCard({
         <div className="mt-4 space-y-3">
           <div className="rounded-xl bg-soft-violet p-4 text-sm leading-relaxed text-ink">
             <p className="font-bold text-primary-hover">Pembahasan inti</p>
-            <p className="mt-1">
-              <RichText text={question.explanation} />
-            </p>
+            <div className="mt-2">
+              <ExplanationContent text={question.explanation} />
+            </div>
           </div>
           {question.option_explanations && (
             <div className="rounded-xl border border-line bg-canvas p-4 text-sm leading-relaxed text-ink">
