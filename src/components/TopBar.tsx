@@ -1,11 +1,12 @@
 import type { ReactElement } from 'react';
 import { Link, useRouter } from '../lib/router';
-import { IconBook, IconClipboardCheck, IconHome } from './Icons';
+import { IconBook, IconClipboardCheck, IconHistory, IconHome } from './Icons';
 
 const NAV = [
-  { to: '/', label: 'Beranda', icon: IconHome },
-  { to: '/subjects', label: 'Mapel', icon: IconBook },
-  { to: '/latihan', label: 'Latihan', icon: IconClipboardCheck },
+  { to: '/', label: 'Beranda', icon: IconHome, badge: undefined },
+  { to: '/subjects', label: 'Mapel', icon: IconBook, badge: undefined },
+  { to: '/latihan', label: 'Latihan', icon: IconClipboardCheck, badge: undefined },
+  { to: '/logs', label: 'Logs', icon: IconHistory, badge: 'Baru' },
 ] as const;
 
 /** Top bar: wordmark PSAS Study Hub dan navigasi modul belajar. */
@@ -37,7 +38,7 @@ export function TopBar(): ReactElement {
         </div>
 
         <nav aria-label="Navigasi utama" className="flex items-center gap-1">
-          {NAV.map(({ to, label, icon: Icon }) => {
+          {NAV.map(({ to, label, icon: Icon, badge }) => {
             const active = isActive(to);
             return (
               <Link
@@ -53,6 +54,11 @@ export function TopBar(): ReactElement {
                 <Icon width={18} height={18} />
                 <span className="hidden sm:inline">{label}</span>
                 <span className="sr-only sm:hidden">{label}</span>
+                {badge && (
+                  <span className="hidden rounded-full bg-cyan px-1.5 py-0.5 text-[10px] font-bold text-white sm:inline">
+                    {badge}
+                  </span>
+                )}
               </Link>
             );
           })}
