@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 1033)
-Total output lines: 99
+Warning: truncated output (original token count: 1185)
+Total output lines: 113
 
 export type ChangeLogEntry = {
   id: string;
@@ -17,7 +17,7 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
-    id: 'review-explanation-filter…833 tokens truncated…al ujian terdekat.',
+    id: 'bindo-inline-stimulus-202…985 tokens truncated…al ujian terdekat.',
     details: [
       'Kalender kelas XII memakai jadwal Pendidikan Agama sampai Bahasa Jawa.',
       'Beranda menampilkan kalender di bagian atas dan maksimal dua mapel sesuai konteks waktu.',
