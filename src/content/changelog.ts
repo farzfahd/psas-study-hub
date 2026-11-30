@@ -14,6 +14,19 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'bindo-stimulus-2026-11-30',
+    date: '30 November 2026',
+    time: '19.07 WIB',
+    title: 'Bahasa Indonesia ditambahkan',
+    summary: 'Mapel Bahasa Indonesia kini memiliki bank soal dan ruang khusus stimulus.',
+    details: [
+      'Tersedia 5 paket dengan 40 soal per paket: Paket A, B, C, MOTS, dan HOTS.',
+      'Lima infografis dan 35 teks stimulus ditampilkan terpisah dari pertanyaan.',
+      'Setiap stimulus mencantumkan paket dan nomor soal yang menggunakannya.',
+    ],
+    tags: ['Bahasa Indonesia', 'Stimulus', 'Infografis'],
+  },
+  {
     id: 'latex-rendering-2026-11-30',
     date: '30 November 2026',
     time: '17.07 WIB',
