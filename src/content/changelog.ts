@@ -14,6 +14,20 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'all-subject-explanation-format-2026-11-30',
+    date: '30 November 2026',
+    time: '21.40 WIB',
+    title: 'Pembahasan semua mata pelajaran dirapikan',
+    summary: 'Format pembahasan sekarang lebih mudah dibaca untuk PAI, Pendidikan Pancasila, Bahasa Jawa, Matematika, dan Bahasa Indonesia.',
+    details: [
+      'Heading Markdown mentah seperti Pembahasan inti dan Analisis setiap opsi tidak lagi tampil sebagai teks tempelan.',
+      'Analisis opsi ditampilkan sebagai card kecil per opsi ketika data sumber menyediakannya.',
+      'Rumus dan notasi matematika tetap dirender melalui komponen RichText/LaTeX.',
+      'Isi pembahasan tetap mengikuti data sumber; tidak ada pembahasan baru yang dibuat oleh aplikasi.',
+    ],
+    tags: ['Semua mapel', 'Pembahasan', 'Aksesibilitas'],
+  },
+  {
     id: 'bindo-inline-stimulus-2026-11-30',
     date: '30 November 2026',
     time: '19.40 WIB',
