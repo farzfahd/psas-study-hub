@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 1185)
-Total output lines: 113
-
 export type ChangeLogEntry = {
   id: string;
   date: string;
@@ -17,7 +14,92 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
-    id: 'bindo-inline-stimulus-202…985 tokens truncated…al ujian terdekat.',
+    id: 'bindo-inline-stimulus-2026-11-30',
+    date: '30 November 2026',
+    time: '19.40 WIB',
+    title: 'Stimulus Bahasa Indonesia dipindah ke area soal',
+    summary:
+      'Stimulus sekarang tampil tepat di atas pertanyaan yang menggunakannya agar alur latihan lebih mudah.',
+    details: [
+      'Infografis dan teks stimulus tidak lagi dikumpulkan di halaman terpisah.',
+      'Stimulus otomatis mengikuti paket dan nomor soal yang sedang dibuka.',
+      'Card materi Bahasa Indonesia tetap tersedia di halaman mata pelajaran.',
+    ],
+    tags: ['Bahasa Indonesia', 'Stimulus', 'Latihan'],
+  },
+  {
+    id: 'review-explanation-filter-2026-11-30',
+    date: '30 November 2026',
+    time: '19.35 WIB',
+    title: 'Pembahasan hasil dibuat lebih terbaca',
+    summary:
+      'Pembahasan per soal kini dipisahkan menjadi inti dan alasan tiap opsi, dengan filter status jawaban.',
+    details: [
+      'Teks pembahasan Bahasa Indonesia tidak lagi menempelkan alasan semua opsi dalam satu paragraf panjang.',
+      'Alasan setiap opsi ditampilkan dalam panel terpisah dengan penanda jawaban benar atau bukan jawaban benar.',
+      'Hasil dapat difilter berdasarkan Semua, Benar, Salah, atau Kosong beserta jumlah soalnya.',
+      'Kesalahan build akibat audit.json yang terunggah tidak utuh sudah diperbaiki di repository.',
+    ],
+    tags: ['Pembahasan', 'Filter hasil', 'Perbaikan build'],
+  },
+  {
+    id: 'bindo-stimulus-2026-11-30',
+    date: '30 November 2026',
+    time: '19.07 WIB',
+    title: 'Bahasa Indonesia ditambahkan',
+    summary: 'Mapel Bahasa Indonesia kini memiliki bank soal dan ruang khusus stimulus.',
+    details: [
+      'Tersedia 5 paket dengan 40 soal per paket: Paket A, B, C, MOTS, dan HOTS.',
+      'Lima infografis dan 35 teks stimulus ditampilkan terpisah dari pertanyaan.',
+      'Setiap stimulus mencantumkan paket dan nomor soal yang menggunakannya.',
+    ],
+    tags: ['Bahasa Indonesia', 'Stimulus', 'Infografis'],
+  },
+  {
+    id: 'latex-rendering-2026-11-30',
+    date: '30 November 2026',
+    time: '17.07 WIB',
+    title: 'Rumus dibuat lebih mudah dibaca',
+    summary: 'Soal dan materi yang memuat notasi matematika sekarang dirender dengan LaTeX/KaTeX.',
+    details: [
+      'Rumus inline seperti √41, ⅓×64×3, C(7,2), x², dan simbol himpunan ditampilkan dengan format matematika.',
+      'Delimiter LaTeX \\( … \\) dan $ … $ tetap didukung untuk materi serta sumber baru seperti Fisika dan Kimia.',
+      'Rendering diterapkan pada teks soal, pilihan jawaban, pembahasan, paragraf, daftar, dan tabel tanpa mengubah data sumber.',
+    ],
+    tags: ['LaTeX', 'Matematika', 'Fisika', 'Kimia'],
+  },
+  {
+    id: 'math-new-2026-11-30',
+    date: '30 November 2026',
+    time: '16.38 WIB',
+    title: 'Bank soal Matematika diperbarui',
+    summary: 'Sumber terbaru dari folder New Math sudah digunakan di aplikasi.',
+    details: [
+      'Paket A, B, C, MOTS, dan HOTS masing-masing memuat 35 soal: 25 PG dan 10 PGK.',
+      'Kunci jawaban dan pembahasan dibaca dari dokumen sumber terbaru tanpa menulis ulang redaksi soal.',
+      'Parser Markdown baru memastikan opsi, jawaban, indikator, dan pembahasan masuk ke model soal aplikasi.',
+    ],
+    tags: ['Matematika Wajib', 'Bank soal', 'New Math'],
+  },
+  {
+    id: 'navigation-mapel-2026-11-30',
+    date: '30 November 2026',
+    time: '16.20 WIB',
+    title: 'Navigasi belajar disederhanakan',
+    summary: 'Mapel menjadi satu pintu untuk materi, indikator, dan latihan.',
+    details: [
+      'Tab Materi yang duplikatif dihapus dari navbar.',
+      'Halaman Mapel tetap menyediakan card topik materi dan detail pembahasan.',
+      'Rute lama /materi tetap aman dan diarahkan ke direktori Mapel.',
+    ],
+    tags: ['Navigasi', 'Mapel', 'UX'],
+  },
+  {
+    id: 'schedule-home-2026-11-29',
+    date: '29 November 2026',
+    time: '19.07 WIB',
+    title: 'Kalender ujian kelas XII ditambahkan',
+    summary: 'Beranda sekarang menyesuaikan mapel dan latihan dengan jadwal ujian terdekat.',
     details: [
       'Kalender kelas XII memakai jadwal Pendidikan Agama sampai Bahasa Jawa.',
       'Beranda menampilkan kalender di bagian atas dan maksimal dua mapel sesuai konteks waktu.',
@@ -28,4 +110,3 @@ export const CHANGELOG: readonly ChangeLogEntry[] = [
 ];
 
 export const LATEST_CHANGE = CHANGELOG[0]!;
-
