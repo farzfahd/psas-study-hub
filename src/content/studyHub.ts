@@ -7,9 +7,6 @@ import pancasilaC from '../../psas_study_hub_v5/paket/Paket_C/PENDIDIKAN_PANCASI
 import jawaA from '../../psas_study_hub_v5/paket/Paket_A/BAHASA_JAWA/soal.json';
 import jawaB from '../../psas_study_hub_v5/paket/Paket_B/BAHASA_JAWA/soal.json';
 import jawaC from '../../psas_study_hub_v5/paket/Paket_C/BAHASA_JAWA/soal.json';
-import mathA from '../../psas_study_hub_v5/paket/Paket_A/MATEMATIKA_WAJIB/soal.json';
-import mathB from '../../psas_study_hub_v5/paket/Paket_B/MATEMATIKA_WAJIB/soal.json';
-import mathC from '../../psas_study_hub_v5/paket/Paket_C/MATEMATIKA_WAJIB/soal.json';
 import paiTopic01 from '../../psas_materi_per_topik_v6/PAI_dan_Budi_Pekerti/01_QS_Al_Maidah_32_dan_Memelihara_Kehidupan.md?raw';
 import paiTopic02 from '../../psas_materi_per_topik_v6/PAI_dan_Budi_Pekerti/02_Syuabul_Iman.md?raw';
 import paiTopic03 from '../../psas_materi_per_topik_v6/PAI_dan_Budi_Pekerti/03_Silaturahmi_dan_Adab_Bertetangga.md?raw';
@@ -27,11 +24,10 @@ import mathTopic03 from '../../psas_materi_per_topik_v6/Matematika_Wajib/03_Pelu
 import paiMots from '../../Hots Mots/MOTS/JSON/PAI_BANK_ADMIN.json';
 import pancasilaMots from '../../Hots Mots/MOTS/JSON/PENDIDIKAN_PANCASILA_BANK_ADMIN.json';
 import jawaMots from '../../Hots Mots/MOTS/JSON/BAHASA_JAWA_BANK_ADMIN.json';
-import mathMots from '../../Hots Mots/MOTS/JSON/MATEMATIKA_WAJIB_BANK_ADMIN.json';
 import paiHots from '../../Hots Mots/HOTS/JSON/PAI_BANK_ADMIN.json';
 import pancasilaHots from '../../Hots Mots/HOTS/JSON/PENDIDIKAN_PANCASILA_BANK_ADMIN.json';
 import jawaHots from '../../Hots Mots/HOTS/JSON/BAHASA_JAWA_BANK_ADMIN.json';
-import mathHots from '../../Hots Mots/HOTS/JSON/MATEMATIKA_WAJIB_BANK_ADMIN.json';
+import { NEW_MATH_BUNDLES } from './newMath';
 import type {
   PackageId,
   Question,
@@ -332,7 +328,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
         },
       ],
     },
-    { A: mathA, B: mathB, C: mathC, MOTS: mathMots, HOTS: mathHots },
+    NEW_MATH_BUNDLES,
   ),
 ];
 
@@ -398,3 +394,4 @@ export function getHubSubject(subjectId: string): HubSubject | undefined {
 export function getHubQuestions(subjectId: string, pkg: PackageId): Question[] {
   return getHubSubject(subjectId)?.questions[pkg] ?? [];
 }
+
