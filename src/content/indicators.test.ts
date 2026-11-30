@@ -11,6 +11,7 @@ describe('exam indicator registry', () => {
       ['pendidikan-pancasila', 40],
       ['bahasa-jawa', 40],
       ['matematika-wajib', 35],
+      ['bahasa-indonesia', 40],
     ]);
   });
 
@@ -23,3 +24,4 @@ describe('exam indicator registry', () => {
     }
   });
 });
+
