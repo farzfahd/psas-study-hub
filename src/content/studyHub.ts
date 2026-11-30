@@ -28,6 +28,7 @@ import paiHots from '../../Hots Mots/HOTS/JSON/PAI_BANK_ADMIN.json';
 import pancasilaHots from '../../Hots Mots/HOTS/JSON/PENDIDIKAN_PANCASILA_BANK_ADMIN.json';
 import jawaHots from '../../Hots Mots/HOTS/JSON/BAHASA_JAWA_BANK_ADMIN.json';
 import { NEW_MATH_BUNDLES } from './newMath';
+import { BAHASA_INDONESIA_SUBJECT, type SubjectStimulus } from './bahasaIndonesia';
 import type {
   PackageId,
   Question,
@@ -72,6 +73,7 @@ export interface HubSubject {
   topicCount: number;
   packageIds: readonly PackageId[];
   topics: readonly HubTopic[];
+  stimuli?: readonly SubjectStimulus[];
   questions: Record<PackageId, Question[]>;
 }
 
@@ -330,6 +332,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
     },
     NEW_MATH_BUNDLES,
   ),
+  BAHASA_INDONESIA_SUBJECT,
 ];
 
 /** Validasi defensif untuk seluruh paket v5 sebelum data dipakai oleh UI. */
