@@ -53,6 +53,7 @@ import { MultipleOptionList } from '../components/MultipleOptionList';
 import { MarkdownDocument } from '../components/MarkdownDocument';
 import { ProgressPanel } from '../components/ProgressPanel';
 import { QuestionNavigator } from '../components/QuestionNavigator';
+import { RichText } from '../components/RichText';
 import { StorageNotice } from '../components/StorageNotice';
 import { TopBar } from '../components/TopBar';
 import { UpdateNotice } from '../components/UpdateNotice';
@@ -1000,7 +1001,7 @@ function MaterialTable({ table }: { table: MateriTable }): ReactElement {
           <tr>
             {table.headers.map((header) => (
               <th key={header} scope="col" className="border-b border-line px-4 py-3 font-bold">
-                {header}
+                <RichText text={header} />
               </th>
             ))}
           </tr>
@@ -1016,7 +1017,7 @@ function MaterialTable({ table }: { table: MateriTable }): ReactElement {
                   key={`${rowIndex}-${cellIndex}`}
                   className="border-b border-line px-4 py-3 leading-relaxed text-ink last:border-b-0"
                 >
-                  {cell}
+                  <RichText text={cell} />
                 </td>
               ))}
             </tr>
@@ -1242,7 +1243,7 @@ function PracticePage({
             id="question-heading"
             className="mt-6 text-lg font-semibold leading-relaxed text-ink sm:text-xl"
           >
-            {question.question}
+            <RichText text={question.question} />
           </h2>
           {question.type === 'multiple_choice' ? (
             <MultipleOptionList
@@ -1450,19 +1451,25 @@ function ReviewCard({
         </span>
       </div>
       <div className="p-4 sm:p-5">
-        <p className="font-semibold leading-relaxed text-ink">{question.question}</p>
+        <p className="font-semibold leading-relaxed text-ink">
+          <RichText text={question.question} />
+        </p>
         <dl className="mt-4 space-y-2 text-sm">
           <div>
             <dt className="inline font-semibold text-muted">Jawaban kamu: </dt>
-            <dd className="inline text-ink">{selectedText ?? 'Tidak dijawab'}</dd>
+            <dd className="inline text-ink">
+              {selectedText ? <RichText text={selectedText} /> : 'Tidak dijawab'}
+            </dd>
           </div>
           <div>
             <dt className="inline font-semibold text-muted">Jawaban benar: </dt>
-            <dd className="inline font-semibold text-success">{correctText}</dd>
+            <dd className="inline font-semibold text-success">
+              <RichText text={correctText} />
+            </dd>
           </div>
         </dl>
         <div className="mt-4 rounded-xl bg-soft-violet p-4 text-sm leading-relaxed text-ink">
-          <strong>Pembahasan:</strong> {question.explanation}
+          <strong>Pembahasan:</strong> <RichText text={question.explanation} />
         </div>
         <p className="mt-3 text-xs text-muted">
           Topik: {question.topic} · Kesulitan: {question.difficulty} · Level kognitif:{' '}
