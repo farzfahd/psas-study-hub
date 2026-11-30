@@ -2,6 +2,7 @@ import katex from 'katex';
 import { useMemo, type ReactElement } from 'react';
 import 'katex/dist/katex.min.css';
 import type { MateriTable } from '../lib/types';
+import { RichText } from './RichText';
 
 type Block =
   | { type: 'heading'; level: number; text: string }
@@ -17,22 +18,6 @@ function clean(value: string): string {
     .replace(/\*(.*?)\*/g, '$1')
     .replace(/`([^`]+)`/g, '$1')
     .trim();
-}
-
-function renderInlineMath(text: string): ReactElement[] {
-  return text.split(/(\\\([^\n]*?\\\))/g).map((part, index) => {
-    if (part.startsWith('\\(') && part.endsWith('\\)')) {
-      return (
-        <span
-          key={`${part}-${index}`}
-          dangerouslySetInnerHTML={{
-            __html: katex.renderToString(part.slice(2, -2), { throwOnError: false }),
-          }}
-        />
-      );
-    }
-    return <span key={`${part}-${index}`}>{part}</span>;
-  });
 }
 
 function parseMarkdown(source: string): Block[] {
@@ -184,7 +169,7 @@ export function MarkdownDocument({ source }: { source: string }): ReactElement {
         if (block.type === 'paragraph')
           return (
             <p key={index} className="text-[1.02rem] leading-[1.8] text-ink">
-              {renderInlineMath(block.text)}
+              <RichText text={block.text} />
             </p>
           );
         if (block.type === 'list') {
@@ -196,7 +181,7 @@ export function MarkdownDocument({ source }: { source: string }): ReactElement {
             >
               {block.items.map((item) => (
                 <li key={item} className="pl-1">
-                  {item}
+                  <RichText text={item} />
                 </li>
               ))}
             </List>
@@ -212,7 +197,7 @@ export function MarkdownDocument({ source }: { source: string }): ReactElement {
                 <tr>
                   {block.table.headers.map((header) => (
                     <th key={header} className="border-b border-line px-4 py-3 font-bold text-ink">
-                      {header}
+                      <RichText text={header} />
                     </th>
                   ))}
                 </tr>
@@ -225,7 +210,7 @@ export function MarkdownDocument({ source }: { source: string }): ReactElement {
                         key={cellIndex}
                         className="border-b border-line px-4 py-3 leading-relaxed text-ink"
                       >
-                        {cell}
+                        <RichText text={cell} />
                       </td>
                     ))}
                   </tr>
