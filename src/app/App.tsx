@@ -15,6 +15,7 @@ import { getMateriTopic } from '../content/materi';
 import { getSubjectModule, SUBJECT_MODULES, type SubjectModule } from '../content/subjects';
 import { getHubQuestions, hubValidation } from '../content/studyHub';
 import { getExamIndicators } from '../content/indicators';
+import { getBahasaIndonesiaPackageLabel, type SubjectStimulus } from '../content/bahasaIndonesia';
 import { CHANGELOG } from '../content/changelog';
 import {
   getScheduleContext,
@@ -677,6 +678,9 @@ function GenericSubjectPage({ subject }: { subject: SubjectModule }): ReactEleme
           </Link>
         </div>
       </section>
+      {subject.stimuli && (
+        <StimulusSection subjectId={subject.subjectId} stimuli={subject.stimuli} />
+      )}
       <section className="mt-8" aria-labelledby="generic-topics-heading">
         <h2 id="generic-topics-heading" className="text-2xl font-bold text-ink">
           Materi per topik
@@ -1065,6 +1069,80 @@ function SourcesList({
           );
         })}
       </ul>
+    </section>
+  );
+}
+
+function StimulusSection({
+  subjectId,
+  stimuli,
+}: {
+  subjectId: string;
+  stimuli: readonly SubjectStimulus[];
+}): ReactElement {
+  const packageIds = Array.from(new Set(stimuli.map((stimulus) => stimulus.packageId)));
+  return (
+    <section className="mt-8" aria-labelledby={`${subjectId}-stimulus-heading`}>
+      <div className="rounded-3xl border border-cyan/30 bg-soft-cyan p-5 sm:p-6">
+        <p className="text-sm font-semibold text-ink">Bahan pendukung soal</p>
+        <h2 id={`${subjectId}-stimulus-heading`} className="mt-1 text-2xl font-bold text-ink">
+          Stimulus & infografis
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink">
+          Bagian ini dipisahkan dari pertanyaan. Baca stimulus terlebih dahulu; satu stimulus dapat
+          digunakan bersama beberapa soal dalam paket yang sama.
+        </p>
+      </div>
+      <div className="mt-4 space-y-3">
+        {packageIds.map((packageId) => {
+          const packageStimuli = stimuli.filter((stimulus) => stimulus.packageId === packageId);
+          return (
+            <details
+              key={packageId}
+              className="rounded-2xl border border-line bg-surface p-4 shadow-sm"
+            >
+              <summary className="cursor-pointer list-none font-bold text-ink">
+                {getBahasaIndonesiaPackageLabel(packageId)} · {packageStimuli.length} stimulus
+              </summary>
+              <div className="mt-4 grid gap-4 lg:grid-cols-2">
+                {packageStimuli.map((stimulus) => (
+                  <article
+                    key={stimulus.id}
+                    className="rounded-2xl border border-line bg-canvas p-4"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div>
+                        <span className="rounded-full bg-soft-violet px-2 py-1 text-[11px] font-bold text-primary">
+                          {stimulus.kind === 'infographic' ? 'Infografik' : 'Teks stimulus'}
+                        </span>
+                        <h3 className="mt-3 text-lg font-bold text-ink">{stimulus.title}</h3>
+                      </div>
+                      <span className="shrink-0 rounded-full bg-surface px-2 py-1 text-[11px] font-bold text-muted">
+                        {stimulus.questionNumbers.length} soal
+                      </span>
+                    </div>
+                    {stimulus.imageSrc && (
+                      <img
+                        src={stimulus.imageSrc}
+                        alt={`${stimulus.title} untuk ${getBahasaIndonesiaPackageLabel(packageId)}`}
+                        className="mt-4 max-h-72 w-full rounded-xl border border-line bg-white object-contain"
+                      />
+                    )}
+                    <div className="mt-4 space-y-3 text-sm leading-relaxed text-ink">
+                      {stimulus.paragraphs.map((paragraph) => (
+                        <p key={paragraph}>{paragraph}</p>
+                      ))}
+                    </div>
+                    <p className="mt-4 text-xs font-semibold text-muted">
+                      Digunakan oleh soal nomor: {stimulus.questionNumbers.join(', ') || '—'}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </details>
+          );
+        })}
+      </div>
     </section>
   );
 }
