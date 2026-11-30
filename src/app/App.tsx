@@ -15,6 +15,7 @@ import { getMateriTopic } from '../content/materi';
 import { getSubjectModule, SUBJECT_MODULES, type SubjectModule } from '../content/subjects';
 import { getHubQuestions, hubValidation } from '../content/studyHub';
 import { getExamIndicators } from '../content/indicators';
+import { CHANGELOG } from '../content/changelog';
 import {
   getScheduleContext,
   groupScheduleByDate,
@@ -54,6 +55,7 @@ import { ProgressPanel } from '../components/ProgressPanel';
 import { QuestionNavigator } from '../components/QuestionNavigator';
 import { StorageNotice } from '../components/StorageNotice';
 import { TopBar } from '../components/TopBar';
+import { UpdateNotice } from '../components/UpdateNotice';
 
 function Page({
   children,
@@ -134,6 +136,7 @@ function RoutedApp(): ReactElement {
     }
     return second ? <SubjectPage subjectId={second} /> : <SubjectsPage />;
   }
+  if (route === 'logs') return <LogsPage />;
   if (route === 'materi') return <SubjectsPage />;
   if (route === 'latihan') {
     if (second && ALL_PACKAGE_IDS.includes(second as PackageId))
@@ -152,6 +155,70 @@ function RoutedApp(): ReactElement {
   return <NotFoundPage />;
 }
 
+function LogsPage(): ReactElement {
+  return (
+    <Page narrow>
+      <header>
+        <p className="text-sm font-semibold text-primary">Transparansi pembaruan</p>
+        <h1 className="mt-1 text-3xl font-bold text-ink">Logs perubahan</h1>
+        <p className="mt-3 max-w-2xl text-muted">
+          Ringkasan fitur, data, dan perbaikan yang diperbarui di PSAS Study Hub. Waktu ditampilkan
+          dalam WIB (Asia/Jakarta).
+        </p>
+      </header>
+
+      <section className="mt-8 space-y-4" aria-label="Daftar perubahan aplikasi">
+        {CHANGELOG.map((entry, index) => (
+          <article
+            key={entry.id}
+            className={`rounded-2xl border p-5 sm:p-6 ${index === 0 ? 'border-primary/25 bg-soft-violet' : 'border-line bg-surface'}`}
+          >
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <time className="text-xs font-bold uppercase tracking-[0.12em] text-primary">
+                    {entry.date} · {entry.time}
+                  </time>
+                  {index === 0 && (
+                    <span className="rounded-full bg-cyan px-2 py-1 text-[11px] font-bold text-white">
+                      Terbaru
+                    </span>
+                  )}
+                </div>
+                <h2 className="mt-2 text-xl font-bold text-ink">{entry.title}</h2>
+                <p className="mt-2 text-sm leading-relaxed text-muted">{entry.summary}</p>
+              </div>
+            </div>
+            <ul className="mt-4 space-y-2 text-sm leading-relaxed text-ink">
+              {entry.details.map((detail) => (
+                <li key={detail} className="flex gap-2">
+                  <span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                  <span>{detail}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {entry.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full border border-line bg-surface px-2.5 py-1 text-xs font-semibold text-muted"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </article>
+        ))}
+      </section>
+
+      <div className="mt-6 rounded-xl border border-line bg-canvas p-4 text-sm leading-relaxed text-muted">
+        Logs hanya mencatat perubahan aplikasi dan sumber belajar. Tidak ada data pengguna atau
+        progres pribadi yang dikirim ke server.
+      </div>
+    </Page>
+  );
+}
+
 function HomePage(): ReactElement {
   const { store } = useApp();
   const summary = store.summary();
@@ -167,6 +234,7 @@ function HomePage(): ReactElement {
   );
   return (
     <Page>
+      <UpdateNotice />
       <section className="overflow-hidden rounded-3xl bg-gradient-to-r from-primary via-[#315BD8] to-cyan px-5 py-8 text-white shadow-lg sm:px-8 sm:py-10">
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-white/80">
           PSAS Study Hub · 2026/2027
