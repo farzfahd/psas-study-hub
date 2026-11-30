@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react';
 import type { OptionId, Question } from '../lib/types';
+import { RichText } from './RichText';
 
 interface MultipleOptionListProps {
   question: Question;
@@ -37,7 +38,7 @@ export function MultipleOptionList({
                 {option.id}
               </span>
               <span className="flex-1 text-[0.9375rem] leading-relaxed text-ink">
-                {option.text}
+                <RichText text={option.text} />
               </span>
             </label>
           );
