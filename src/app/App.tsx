@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 16208)
-Total output lines: 1647
+Warning: truncated output (original token count: 15767)
+Total output lines: 1618
 
 import { useEffect, useState, type ReactElement, type ReactNode } from 'react';
 import { useApp } from './context';
@@ -14,7 +14,7 @@ import {
   toggleMark,
 } from '../lib/attempt';
 import { formatDateTime, formatPercentage } from '../lib/format';
-import { getMateriTopic } from '…16008 tokens truncated…string;
+import { getMateriTopic } from '…15567 tokens truncated…string;
 }): ReactElement {
   return (
     <Page>
