@@ -31,6 +31,8 @@ import { NEW_MATH_BUNDLES } from './newMath';
 import { BAHASA_INDONESIA_SUBJECT, type SubjectStimulus } from './bahasaIndonesia';
 import { SEJARAH_INDONESIA_SUBJECT } from './sejarahIndonesia';
 import { PJOK_SUBJECT } from './pjok';
+import { MATEMATIKA_TINGKAT_LANJUT_SUBJECT } from './mathAdvanced';
+import { FISIKA_SUBJECT } from './fisika';
 import type {
   PackageId,
   Question,
@@ -339,6 +341,8 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
   BAHASA_INDONESIA_SUBJECT,
   SEJARAH_INDONESIA_SUBJECT,
   PJOK_SUBJECT,
+  MATEMATIKA_TINGKAT_LANJUT_SUBJECT,
+  FISIKA_SUBJECT,
 ];
 
 /** Validasi defensif untuk seluruh paket v5 sebelum data dipakai oleh UI. */
