@@ -29,6 +29,10 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
     expect(getHubQuestions('matematika-tingkat-lanjut', 'HOTS')).toHaveLength(35);
     expect(getHubQuestions('fisika', 'A')).toHaveLength(35);
     expect(getHubQuestions('fisika', 'HOTS')).toHaveLength(35);
+    expect(getHubQuestions('fisika', 'A')[7]?.questionTable?.headers).toHaveLength(4);
+    expect(HUB_SUBJECTS.find((subject) => subject.subjectId === 'fisika')?.stimuli).toHaveLength(
+      10,
+    );
     expect(getHubQuestions('matematika-wajib', 'A')[0]?.indicator_id).toBe(1);
   });
 
