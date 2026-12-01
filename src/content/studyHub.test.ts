@@ -4,11 +4,11 @@ import { getHubQuestions, hubValidation, HUB_SUBJECTS } from './studyHub';
 describe('PSAS Study Hub v6 materials and v5 question data', () => {
   it('passes structural validation for every subject and package', () => {
     expect(hubValidation).toEqual({ ok: true });
-    expect(HUB_SUBJECTS).toHaveLength(5);
+    expect(HUB_SUBJECTS).toHaveLength(7);
   });
 
   it('exposes one independent material card source for every v6 topic', () => {
-    expect(HUB_SUBJECTS.reduce((total, subject) => total + subject.topics.length, 0)).toBe(15);
+    expect(HUB_SUBJECTS.reduce((total, subject) => total + subject.topics.length, 0)).toBe(27);
     expect(
       HUB_SUBJECTS.find((subject) => subject.subjectId === 'matematika-wajib')?.topics,
     ).toHaveLength(3);
@@ -21,6 +21,10 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
     expect(getHubQuestions('matematika-wajib', 'A')).toHaveLength(35);
     expect(getHubQuestions('bahasa-indonesia', 'A')).toHaveLength(40);
     expect(getHubQuestions('bahasa-indonesia', 'HOTS')).toHaveLength(40);
+    expect(getHubQuestions('sejarah-indonesia', 'A')).toHaveLength(40);
+    expect(getHubQuestions('sejarah-indonesia', 'HOTS')).toHaveLength(40);
+    expect(getHubQuestions('pjok', 'A')).toHaveLength(40);
+    expect(getHubQuestions('pjok', 'HOTS')).toHaveLength(40);
     expect(getHubQuestions('matematika-wajib', 'A')[0]?.indicator_id).toBe(1);
   });
 
@@ -39,4 +43,3 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
     expect(pgk?.options).toHaveLength(5);
   });
 });
-
