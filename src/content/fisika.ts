@@ -47,7 +47,10 @@ function readTable(source: string): MateriTable | undefined {
 function readStimuli(source: string, packageId: PackageId) {
   const matches = Array.from(source.matchAll(/^## Stimulus ([^\n]+)$/gm));
   return matches.map((match, index) => {
-    const block = source.slice(match.index ?? 0, matches[index + 1]?.index ?? source.length);
+    const fullBlock = source.slice(match.index ?? 0, matches[index + 1]?.index ?? source.length);
+    // Stimulus hanya berakhir sebelum soal pertama; kunci dan pembahasan tidak boleh ikut.
+    const firstQuestion = fullBlock.search(/^### Soal \d+$/m);
+    const block = firstQuestion >= 0 ? fullBlock.slice(0, firstQuestion) : fullBlock;
     const range = block.match(/soal\s+(\d+)\s*[–-]\s*(\d+)/i);
     const heading = match[1]?.trim() ?? 'Stimulus';
     const body = block
