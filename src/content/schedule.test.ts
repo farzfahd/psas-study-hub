@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getScheduleContext } from './schedule';
+import { CLASS_XII_SCHEDULE, getScheduleContext } from './schedule';
 
 describe('class XII exam schedule context', () => {
   it('shows the active morning subject before the day ends', () => {
@@ -13,5 +13,12 @@ describe('class XII exam schedule context', () => {
       'Bahasa Indonesia',
       'Matematika Wajib',
     ]);
+  });
+
+  it('uses the requested labels and excludes removed subjects', () => {
+    const labels = CLASS_XII_SCHEDULE.map((entry) => entry.subjectLabel).join(' | ');
+    expect(labels).toContain('Penjaskes');
+    expect(labels).toContain('Sejarah Umum');
+    expect(labels).not.toMatch(/Ekonomi|Geografi|Sosiologi|Informatika|Sej MPL/);
   });
 });
