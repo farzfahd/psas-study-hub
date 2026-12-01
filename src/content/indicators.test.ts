@@ -12,6 +12,8 @@ describe('exam indicator registry', () => {
       ['bahasa-jawa', 40],
       ['matematika-wajib', 35],
       ['bahasa-indonesia', 40],
+      ['sejarah-indonesia', 40],
+      ['pjok', 40],
     ]);
   });
 
@@ -24,4 +26,3 @@ describe('exam indicator registry', () => {
     }
   });
 });
-
