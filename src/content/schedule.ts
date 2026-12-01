@@ -70,6 +70,7 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '09.00',
     end: '10.30',
     subjectLabel: 'Penjaskes',
+    subjectId: 'pjok',
   },
   {
     id: '2026-12-03-sejarah',
@@ -79,15 +80,16 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '07.30',
     end: '09.00',
     subjectLabel: 'Sejarah Umum',
+    subjectId: 'sejarah-indonesia',
   },
   {
-    id: '2026-12-03-ekonomi-fisika',
+    id: '2026-12-03-fisika',
     date: '2026-12-03',
     dayLabel: 'Kamis, 3 Desember 2026',
     session: 'I',
     start: '09.00',
     end: '10.30',
-    subjectLabel: 'Ekonomi MPL / Fisika MPL',
+    subjectLabel: 'Fisika MPL',
   },
   {
     id: '2026-12-04-seni',
@@ -99,13 +101,13 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     subjectLabel: 'Seni Budaya',
   },
   {
-    id: '2026-12-04-geografi-kimia',
+    id: '2026-12-04-kimia',
     date: '2026-12-04',
     dayLabel: 'Jumat, 4 Desember 2026',
     session: 'I',
     start: '09.00',
     end: '10.30',
-    subjectLabel: 'Geografi MPL / Kimia MPL',
+    subjectLabel: 'Kimia MPL',
   },
   {
     id: '2026-12-07-pkwu',
@@ -117,22 +119,22 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     subjectLabel: 'PKWU',
   },
   {
-    id: '2026-12-07-sosiologi-biologi',
+    id: '2026-12-07-biologi',
     date: '2026-12-07',
     dayLabel: 'Senin, 7 Desember 2026',
     session: 'I',
     start: '09.00',
     end: '10.30',
-    subjectLabel: 'Sosiologi MPL / Biologi MPL',
+    subjectLabel: 'Biologi MPL',
   },
   {
-    id: '2026-12-08-sej-infor-mat',
+    id: '2026-12-08-mat-tl',
     date: '2026-12-08',
     dayLabel: 'Selasa, 8 Desember 2026',
     session: 'I',
     start: '07.30',
     end: '09.00',
-    subjectLabel: 'Sej MPL / Informatika / Mat TL',
+    subjectLabel: 'Matematika TL',
   },
   {
     id: '2026-12-08-jawa',
@@ -214,4 +216,3 @@ export function groupScheduleByDate(): Array<{
     }, new Map<string, { date: string; dayLabel: string; entries: ExamScheduleEntry[] }>()),
   ).map(([, group]) => group);
 }
-
