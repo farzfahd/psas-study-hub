@@ -1289,6 +1289,18 @@ function PracticePage({
             </button>
           </div>
           {currentStimulus && <QuestionStimulusCard stimulus={currentStimulus} packageId={pkg} />}
+          {question.imageSrc && (
+            <figure className="mt-5 overflow-hidden rounded-2xl border border-line bg-canvas p-3">
+              <img
+                src={question.imageSrc}
+                alt={question.imageAlt ?? 'Diagram pendukung soal'}
+                className="mx-auto max-h-80 w-full object-contain"
+              />
+              <figcaption className="mt-2 text-center text-xs text-muted">
+                Diagram pendukung soal
+              </figcaption>
+            </figure>
+          )}
           <h2
             id="question-heading"
             className="mt-6 text-lg font-semibold leading-relaxed text-ink sm:text-xl"
