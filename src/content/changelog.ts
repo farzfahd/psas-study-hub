@@ -14,11 +14,26 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'new-history-pjok-2026-12-01',
+    date: '1 Desember 2026',
+    time: '19.05 WIB',
+    title: 'Materi dan latihan Sejarah serta PJOK ditambahkan',
+    summary: 'Folder Materi Soal New kini terhubung ke direktori mata pelajaran dan latihan.',
+    details: [
+      'Sejarah Indonesia memiliki 8 card materi dan 5 paket latihan berisi 40 soal per paket.',
+      'PJOK memiliki 4 card materi dan 5 paket latihan berisi 40 soal per paket.',
+      'Materi PJOK dikonversi dari modul DOCX revisi 1 Desember 2026 dan pembahasan per opsi dipisahkan saat review hasil.',
+      'Tidak ada jadwal ujian baru yang dibuat karena folder sumber belum memuat jadwal khusus Sejarah atau PJOK.',
+    ],
+    tags: ['Sejarah Indonesia', 'PJOK', 'Materi Soal New'],
+  },
+  {
     id: 'all-subject-explanation-format-2026-11-30',
     date: '30 November 2026',
     time: '21.40 WIB',
     title: 'Pembahasan semua mata pelajaran dirapikan',
-    summary: 'Format pembahasan sekarang lebih mudah dibaca untuk PAI, Pendidikan Pancasila, Bahasa Jawa, Matematika, dan Bahasa Indonesia.',
+    summary:
+      'Format pembahasan sekarang lebih mudah dibaca untuk PAI, Pendidikan Pancasila, Bahasa Jawa, Matematika, dan Bahasa Indonesia.',
     details: [
       'Heading Markdown mentah seperti Pembahasan inti dan Analisis setiap opsi tidak lagi tampil sebagai teks tempelan.',
       'Analisis opsi ditampilkan sebagai card kecil per opsi ketika data sumber menyediakannya.',
