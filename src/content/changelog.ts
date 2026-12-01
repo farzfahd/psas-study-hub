@@ -14,6 +14,21 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'schedule-labels-2026-12-01',
+    date: '1 Desember 2026',
+    time: '19.22 WIB',
+    title: 'Jadwal kelas XII disesuaikan',
+    summary:
+      'Label jadwal dibuat sesuai istilah sekolah dan mapel yang tidak digunakan dihapus dari kalender.',
+    details: [
+      'PJOK pada jadwal ditampilkan sebagai Penjaskes dan terhubung ke modul PJOK.',
+      'Sejarah pada jadwal ditampilkan sebagai Sejarah Umum dan terhubung ke modul Sejarah Indonesia.',
+      'Ekonomi, Geografi, Sosiologi, Sejarah Lanjut, dan Informatika dihapus dari daftar jadwal.',
+      'Mapel lain dalam sesi gabungan dipertahankan dengan label yang tersisa, seperti Fisika MPL, Kimia MPL, Biologi MPL, dan Matematika TL.',
+    ],
+    tags: ['Jadwal', 'Kelas XII', 'Penamaan mapel'],
+  },
+  {
     id: 'new-history-pjok-2026-12-01',
     date: '1 Desember 2026',
     time: '19.05 WIB',
