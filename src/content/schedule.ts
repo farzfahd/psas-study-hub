@@ -90,6 +90,7 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '09.00',
     end: '10.30',
     subjectLabel: 'Fisika MPL',
+    subjectId: 'fisika',
   },
   {
     id: '2026-12-04-seni',
@@ -135,6 +136,7 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '07.30',
     end: '09.00',
     subjectLabel: 'Matematika TL',
+    subjectId: 'matematika-tingkat-lanjut',
   },
   {
     id: '2026-12-08-jawa',
