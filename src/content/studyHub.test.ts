@@ -33,6 +33,12 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
     expect(HUB_SUBJECTS.find((subject) => subject.subjectId === 'fisika')?.stimuli).toHaveLength(
       10,
     );
+    const physicsStimuli = HUB_SUBJECTS.find((subject) => subject.subjectId === 'fisika')?.stimuli;
+    expect(
+      physicsStimuli?.every((stimulus) =>
+        stimulus.paragraphs.every((paragraph) => !/Kunci:|Pembahasan:/i.test(paragraph)),
+      ),
+    ).toBe(true);
     expect(getHubQuestions('matematika-wajib', 'A')[0]?.indicator_id).toBe(1);
   });
 
@@ -51,3 +57,4 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
     expect(pgk?.options).toHaveLength(5);
   });
 });
+
