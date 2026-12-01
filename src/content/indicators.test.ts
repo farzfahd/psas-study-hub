@@ -14,6 +14,8 @@ describe('exam indicator registry', () => {
       ['bahasa-indonesia', 40],
       ['sejarah-indonesia', 40],
       ['pjok', 40],
+      ['matematika-tingkat-lanjut', 35],
+      ['fisika', 35],
     ]);
   });
 
