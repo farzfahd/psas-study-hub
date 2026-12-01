@@ -14,6 +14,20 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'question-supporting-content-2026-12-01',
+    date: '1 Desember 2026',
+    time: '21.02 WIB',
+    title: 'Stimulus, tabel, dan diagram soal diperjelas',
+    summary: 'Bahan pelengkap soal sekarang tampil terstruktur tepat sebelum pertanyaan terkait.',
+    details: [
+      'Stimulus teks Fisika ditampilkan sebagai panel bahan baca berdasarkan rentang nomor soal.',
+      'Tabel data pada soal Fisika ditampilkan sebagai tabel responsif dengan header yang jelas.',
+      'Diagram Fisika tetap ditampilkan sebagai media pendukung sebelum pertanyaan.',
+      'Struktur pelengkap soal dipisahkan dari teks pertanyaan agar lebih mudah dipindai di mobile.',
+    ],
+    tags: ['Stimulus', 'Tabel', 'Diagram', 'Fisika'],
+  },
+  {
     id: 'physics-math-advanced-2026-12-01',
     date: '1 Desember 2026',
     time: '20.25 WIB',
