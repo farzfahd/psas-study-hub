@@ -1301,6 +1301,12 @@ function PracticePage({
               </figcaption>
             </figure>
           )}
+          {question.questionTable && (
+            <figure className="mt-5 overflow-x-auto rounded-2xl border border-cyan/30 bg-soft-cyan p-3 sm:p-4">
+              <figcaption className="mb-3 text-sm font-bold text-ink">Data pada soal</figcaption>
+              <MaterialTable table={question.questionTable} />
+            </figure>
+          )}
           <h2
             id="question-heading"
             className="mt-6 text-lg font-semibold leading-relaxed text-ink sm:text-xl"
