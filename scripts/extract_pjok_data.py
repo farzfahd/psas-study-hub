@@ -30,6 +30,16 @@ def parse_analysis(value: str) -> tuple[str, str]:
     return option_id, text
 
 
+def table_to_markdown(table) -> str:
+    rows = [[clean_text(cell.text).replace('|', '\\|') for cell in row.cells] for row in table.rows]
+    if not rows:
+        return ''
+    header = '| ' + ' | '.join(rows[0]) + ' |'
+    divider = '| ' + ' | '.join('---' for _ in rows[0]) + ' |'
+    body = ['| ' + ' | '.join(row) + ' |' for row in rows[1:]]
+    return '\n'.join([header, divider, *body])
+
+
 def main() -> None:
     document = Document(SOURCE)
     paragraphs = [clean_text(paragraph.text) for paragraph in document.paragraphs]
@@ -55,6 +65,12 @@ def main() -> None:
             elif paragraph.style.name == 'Normal':
                 body.append(text)
         materials.append({'slug': f'pjok-{position + 1}', 'title': clean_text(heading.text).title(), 'markdown': '\n\n'.join(body)})
+
+    # Tabel inti dari modul dipertahankan sebagai tabel Markdown agar tetap terbaca di halaman materi.
+    if len(materials) == 4 and len(document.tables) >= 4:
+        materials[0]['markdown'] += f"\n\n## Peta cakupan materi\n\n{table_to_markdown(document.tables[0])}\n\n## Unsur dan contoh tes\n\n{table_to_markdown(document.tables[1])}"
+        materials[2]['markdown'] += f"\n\n## Perbandingan empat gaya\n\n{table_to_markdown(document.tables[2])}"
+        materials[3]['markdown'] += f"\n\n## Hal yang sering tertukar\n\n{table_to_markdown(document.tables[3])}"
 
     package_starts = [
         (index, paragraph)
