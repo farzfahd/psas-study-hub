@@ -46,6 +46,8 @@ export interface Question {
   /** Media pendukung dari sumber soal, misalnya diagram Fisika. */
   imageSrc?: string;
   imageAlt?: string;
+  /** Tabel data yang menjadi bagian dari stimulus soal. */
+  questionTable?: MateriTable;
 }
 
 export interface SourceInfo {
