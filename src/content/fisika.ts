@@ -4,7 +4,7 @@ import type { HubSubject, HubTopic } from './studyHub';
 import type { PackageId, Question, QuestionOption } from '../lib/types';
 
 const packageIds: PackageId[] = ['A', 'B', 'C', 'MOTS', 'HOTS'];
-const diagrams = import.meta.glob('../../Materi Soal New/Paket_*.svg', {
+const diagrams = import.meta.glob('../../Materi Soal New/diagram_fisika/Paket_*.svg', {
   eager: true,
   query: '?url',
   import: 'default',
