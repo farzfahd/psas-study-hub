@@ -29,6 +29,8 @@ import pancasilaHots from '../../Hots Mots/HOTS/JSON/PENDIDIKAN_PANCASILA_BANK_A
 import jawaHots from '../../Hots Mots/HOTS/JSON/BAHASA_JAWA_BANK_ADMIN.json';
 import { NEW_MATH_BUNDLES } from './newMath';
 import { BAHASA_INDONESIA_SUBJECT, type SubjectStimulus } from './bahasaIndonesia';
+import { SEJARAH_INDONESIA_SUBJECT } from './sejarahIndonesia';
+import { PJOK_SUBJECT } from './pjok';
 import type {
   PackageId,
   Question,
@@ -335,6 +337,8 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
     NEW_MATH_BUNDLES,
   ),
   BAHASA_INDONESIA_SUBJECT,
+  SEJARAH_INDONESIA_SUBJECT,
+  PJOK_SUBJECT,
 ];
 
 /** Validasi defensif untuk seluruh paket v5 sebelum data dipakai oleh UI. */
