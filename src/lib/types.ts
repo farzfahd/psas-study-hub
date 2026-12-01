@@ -43,6 +43,9 @@ export interface Question {
   cognitive_level: string;
   /** ID sumber di register `sources` (lihat SOURCES.md). */
   source_ids: string[];
+  /** Media pendukung dari sumber soal, misalnya diagram Fisika. */
+  imageSrc?: string;
+  imageAlt?: string;
 }
 
 export interface SourceInfo {
