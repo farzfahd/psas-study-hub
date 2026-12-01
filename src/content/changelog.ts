@@ -14,6 +14,22 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'physics-math-advanced-2026-12-01',
+    date: '1 Desember 2026',
+    time: '20.25 WIB',
+    title: 'Paket Fisika dan Matematika Tingkat Lanjut diperbarui',
+    summary:
+      'Sumber terbaru dari folder Materi Soal New kini tersedia sebagai dua mata pelajaran terpisah.',
+    details: [
+      'Fisika memiliki 5 bab materi, 5 paket latihan, dan 35 soal per paket.',
+      'Matematika Tingkat Lanjut memiliki 4 bab materi, 5 paket latihan, dan 35 soal per paket.',
+      'Diagram SVG Fisika tampil langsung di atas soal yang menggunakannya.',
+      'Jadwal Fisika MPL dan Matematika TL sekarang terhubung ke card latihan masing-masing.',
+      'Soal, pembahasan, dan materi diambil dari dokumen terbaru tanpa membuat data pengganti.',
+    ],
+    tags: ['Fisika', 'Matematika Tingkat Lanjut', 'Materi Soal New'],
+  },
+  {
     id: 'schedule-labels-2026-12-01',
     date: '1 Desember 2026',
     time: '19.22 WIB',
