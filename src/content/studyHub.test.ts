@@ -8,10 +8,13 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
   });
 
   it('exposes one independent material card source for every v6 topic', () => {
-    expect(HUB_SUBJECTS.reduce((total, subject) => total + subject.topics.length, 0)).toBe(36);
+    expect(HUB_SUBJECTS.reduce((total, subject) => total + subject.topics.length, 0)).toBe(30);
     expect(
       HUB_SUBJECTS.find((subject) => subject.subjectId === 'matematika-wajib')?.topics,
     ).toHaveLength(3);
+    expect(
+      HUB_SUBJECTS.find((subject) => subject.subjectId === 'sejarah-indonesia')?.topics,
+    ).toHaveLength(2);
   });
 
   it('keeps the v5 package counts and order', () => {
