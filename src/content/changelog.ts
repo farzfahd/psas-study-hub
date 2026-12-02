@@ -14,6 +14,21 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'sejarah-materi-mendalam-2026-12-03',
+    date: '3 Desember 2026',
+    time: '21.10 WIB',
+    title: 'Materi Sejarah edisi mendalam diperbarui',
+    summary:
+      'Materi Sejarah Kelas XII Bab 1–2 terbaru kini menjadi sumber utama pada halaman Sejarah.',
+    details: [
+      'Materi mempertahankan isi sumber terbaru dan ditampilkan sebagai dua card bab yang lebih terarah.',
+      'Tabel perbandingan pergolakan sosial dipertahankan dan dirender sebagai tabel responsif.',
+      'Uraian kronologis, analisis sebab-akibat, pengayaan kisi-kisi, glosarium, dan referensi tetap tersedia.',
+      'Bank soal Sejarah tidak diubah oleh pembaruan materi ini.',
+    ],
+    tags: ['Sejarah', 'Materi terbaru', 'Tabel'],
+  },
+  {
     id: 'question-supporting-content-2026-12-01',
     date: '1 Desember 2026',
     time: '21.02 WIB',
@@ -65,7 +80,7 @@ export const CHANGELOG: readonly ChangeLogEntry[] = [
     title: 'Materi dan latihan Sejarah serta PJOK ditambahkan',
     summary: 'Folder Materi Soal New kini terhubung ke direktori mata pelajaran dan latihan.',
     details: [
-      'Sejarah Indonesia memiliki 8 card materi dan 5 paket latihan berisi 40 soal per paket.',
+      'Sejarah Indonesia memiliki 2 card bab mendalam dan 5 paket latihan berisi 40 soal per paket.',
       'PJOK memiliki 4 card materi dan 5 paket latihan berisi 40 soal per paket.',
       'Materi PJOK dikonversi dari modul DOCX revisi 1 Desember 2026 dan pembahasan per opsi dipisahkan saat review hasil.',
       'Tidak ada jadwal ujian baru yang dibuat karena folder sumber belum memuat jadwal khusus Sejarah atau PJOK.',
@@ -184,3 +199,4 @@ export const CHANGELOG: readonly ChangeLogEntry[] = [
 ];
 
 export const LATEST_CHANGE = CHANGELOG[0]!;
+
