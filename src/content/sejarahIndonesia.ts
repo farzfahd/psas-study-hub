@@ -1,5 +1,5 @@
 import historyQuestions from '../../Materi Soal New/bank_soal_sejarah_indonesia_5_paket.md?raw';
-import historyMaterial from '../../Materi Soal New/materi_sejarah_indonesia_1945_1965.md?raw';
+import historyMaterial from '../../Materi_Sejarah_Kelas_XII_Bab_1-2_Edisi_Mendalam.md?raw';
 import type { HubSubject, HubTopic } from './studyHub';
 import type { PackageId, Question, QuestionOption } from '../lib/types';
 
@@ -76,7 +76,8 @@ function materialTopics(): HubTopic[] {
   return Array.from(chapters.entries()).map(([heading, markdown], index) => ({
     slug: `sejarah-${index + 1}`,
     title: heading.replace(/^BAB \d+\s*[—-]\s*/, '').trim(),
-    summary: `Materi Sejarah Indonesia 1945–1965 untuk indikator ${index + 1} dan pembahasan terkait.`,
+    summary:
+      'Materi mendalam Sejarah Indonesia Kelas XII dengan uraian kronologis, analisis sebab-akibat, dan pengayaan kisi-kisi.',
     indicatorLabel: `Bab ${index + 1}`,
     markdown: markdown.trim(),
   }));
@@ -104,11 +105,11 @@ export const SEJARAH_INDONESIA_SUBJECT: HubSubject = {
   semester: 'Semester Ganjil',
   academicYear: '2026/2027',
   description:
-    'Sejarah Indonesia 1945–1965: pembentukan negara, revolusi, demokrasi, dan integrasi nasional.',
+    'Sejarah Indonesia 1945–1966: perjuangan mempertahankan kemerdekaan serta demokrasi liberal hingga demokrasi terpimpin.',
   status: 'available',
-  version: 'materi-soal-new-2026-12-01',
+  version: 'materi-sejarah-mendalam-2026-12-03',
   indicatorCount: 40,
-  topicCount: 8,
+  topicCount: materialTopics().length,
   packageIds,
   topics: materialTopics(),
   questions,
@@ -119,3 +120,4 @@ export function getSejarahIndonesiaPackageLabel(packageId: PackageId): string {
     ? packageLabel(packageId as HistoryPackage)
     : `Paket ${packageId}`;
 }
+
