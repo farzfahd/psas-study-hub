@@ -14,6 +14,21 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'kimia-seni-budaya-2026-12-03',
+    date: '3 Desember 2026',
+    time: '18.40 WIB',
+    title: 'Kimia dan Seni Budaya ditambahkan',
+    summary: 'Materi dan latihan terbaru untuk Kimia serta Seni Budaya kini tersedia.',
+    details: [
+      'Kimia memiliki 9 card materi, 5 paket latihan, dan 35 soal per paket.',
+      'Seni Budaya (Seni Rupa) memiliki 4 card materi, 5 paket latihan, dan 40 soal per paket.',
+      'Tabel materi dan tabel data soal Kimia ditampilkan sebagai tabel responsif.',
+      'Diagram P–T pada soal Kimia ditampilkan sebagai media pendukung soal.',
+      'Bank soal dan materi digunakan sesuai sumber terbaru tanpa mengubah redaksinya.',
+    ],
+    tags: ['Kimia', 'Seni Budaya', 'Materi terbaru'],
+  },
+  {
     id: 'sejarah-materi-mendalam-2026-12-03',
     date: '3 Desember 2026',
     time: '21.10 WIB',
