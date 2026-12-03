@@ -33,6 +33,8 @@ import { SEJARAH_INDONESIA_SUBJECT } from './sejarahIndonesia';
 import { PJOK_SUBJECT } from './pjok';
 import { MATEMATIKA_TINGKAT_LANJUT_SUBJECT } from './mathAdvanced';
 import { FISIKA_SUBJECT } from './fisika';
+import { KIMIA_SUBJECT } from './kimia';
+import { SENI_BUDAYA_SUBJECT } from './seniBudaya';
 import type {
   PackageId,
   Question,
@@ -343,6 +345,8 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
   PJOK_SUBJECT,
   MATEMATIKA_TINGKAT_LANJUT_SUBJECT,
   FISIKA_SUBJECT,
+  KIMIA_SUBJECT,
+  SENI_BUDAYA_SUBJECT,
 ];
 
 /** Validasi defensif untuk seluruh paket v5 sebelum data dipakai oleh UI. */
@@ -407,3 +411,4 @@ export function getHubSubject(subjectId: string): HubSubject | undefined {
 export function getHubQuestions(subjectId: string, pkg: PackageId): Question[] {
   return getHubSubject(subjectId)?.questions[pkg] ?? [];
 }
+
