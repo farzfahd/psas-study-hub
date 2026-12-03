@@ -100,6 +100,7 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '07.30',
     end: '09.00',
     subjectLabel: 'Seni Budaya',
+    subjectId: 'seni-budaya',
   },
   {
     id: '2026-12-04-kimia',
@@ -109,6 +110,7 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '09.00',
     end: '10.30',
     subjectLabel: 'Kimia MPL',
+    subjectId: 'kimia',
   },
   {
     id: '2026-12-07-pkwu',
@@ -218,3 +220,4 @@ export function groupScheduleByDate(): Array<{
     }, new Map<string, { date: string; dayLabel: string; entries: ExamScheduleEntry[] }>()),
   ).map(([, group]) => group);
 }
+
