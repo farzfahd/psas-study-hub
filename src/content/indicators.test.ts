@@ -16,6 +16,8 @@ describe('exam indicator registry', () => {
       ['pjok', 40],
       ['matematika-tingkat-lanjut', 35],
       ['fisika', 35],
+      ['kimia', 35],
+      ['seni-budaya', 40],
     ]);
   });
 
@@ -28,3 +30,4 @@ describe('exam indicator registry', () => {
     }
   });
 });
+
