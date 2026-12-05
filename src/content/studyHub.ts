@@ -35,6 +35,7 @@ import { MATEMATIKA_TINGKAT_LANJUT_SUBJECT } from './mathAdvanced';
 import { FISIKA_SUBJECT } from './fisika';
 import { KIMIA_SUBJECT } from './kimia';
 import { SENI_BUDAYA_SUBJECT } from './seniBudaya';
+import { BIOLOGI_SUBJECT } from './biologi';
 import type {
   PackageId,
   Question,
@@ -347,6 +348,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
   FISIKA_SUBJECT,
   KIMIA_SUBJECT,
   SENI_BUDAYA_SUBJECT,
+  BIOLOGI_SUBJECT,
 ];
 
 /** Validasi defensif untuk seluruh paket v5 sebelum data dipakai oleh UI. */
