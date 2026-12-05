@@ -18,6 +18,7 @@ describe('exam indicator registry', () => {
       ['fisika', 35],
       ['kimia', 35],
       ['seni-budaya', 40],
+      ['biologi', 40],
     ]);
   });
 
