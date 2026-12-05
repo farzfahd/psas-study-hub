@@ -36,6 +36,7 @@ import { FISIKA_SUBJECT } from './fisika';
 import { KIMIA_SUBJECT } from './kimia';
 import { SENI_BUDAYA_SUBJECT } from './seniBudaya';
 import { BIOLOGI_SUBJECT } from './biologi';
+import { PKWU_SUBJECT } from './pkwu';
 import type {
   PackageId,
   Question,
@@ -78,6 +79,8 @@ export interface HubSubject {
   status: 'available';
   version: string;
   indicatorCount: number;
+  /** Jumlah opsi sesuai sumber bank soal; default lima (A–E). */
+  optionCount?: 4 | 5;
   topicCount: number;
   packageIds: readonly PackageId[];
   topics: readonly HubTopic[];
@@ -349,6 +352,7 @@ export const HUB_SUBJECTS: readonly HubSubject[] = [
   KIMIA_SUBJECT,
   SENI_BUDAYA_SUBJECT,
   BIOLOGI_SUBJECT,
+  PKWU_SUBJECT,
 ];
 
 /** Validasi defensif untuk seluruh paket v5 sebelum data dipakai oleh UI. */
@@ -374,9 +378,15 @@ export function validateHubSubjects(subjects: readonly HubSubject[] = HUB_SUBJEC
         ids.add(question.id);
         indicators.set(question.indicator_id, (indicators.get(question.indicator_id) ?? 0) + 1);
         const optionIds = question.options.map((option) => option.id);
-        if (optionIds.length !== 5 || new Set(optionIds).size !== 5) {
+        const expectedOptionCount = subject.optionCount ?? 5;
+        if (
+          optionIds.length !== expectedOptionCount ||
+          new Set(optionIds).size !== expectedOptionCount
+        ) {
           errors.push(
-            `${subject.name} Paket ${pkg}, soal ${question.id}: opsi harus A–E dan unik.`,
+            `${subject.name} Paket ${pkg}, soal ${question.id}: opsi harus ${
+              expectedOptionCount === 5 ? 'A–E' : 'A–D'
+            } dan unik.`,
           );
         }
         const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
