@@ -4,11 +4,11 @@ import { getHubQuestions, hubValidation, HUB_SUBJECTS } from './studyHub';
 describe('PSAS Study Hub v6 materials and v5 question data', () => {
   it('passes structural validation for every subject and package', () => {
     expect(hubValidation).toEqual({ ok: true });
-    expect(HUB_SUBJECTS).toHaveLength(12);
+    expect(HUB_SUBJECTS).toHaveLength(13);
   });
 
   it('exposes one independent material card source for every v6 topic', () => {
-    expect(HUB_SUBJECTS.reduce((total, subject) => total + subject.topics.length, 0)).toBe(51);
+    expect(HUB_SUBJECTS.reduce((total, subject) => total + subject.topics.length, 0)).toBe(91);
     expect(
       HUB_SUBJECTS.find((subject) => subject.subjectId === 'matematika-wajib')?.topics,
     ).toHaveLength(3);
@@ -20,6 +20,7 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
       HUB_SUBJECTS.find((subject) => subject.subjectId === 'seni-budaya')?.topics,
     ).toHaveLength(4);
     expect(HUB_SUBJECTS.find((subject) => subject.subjectId === 'biologi')?.topics).toHaveLength(8);
+    expect(HUB_SUBJECTS.find((subject) => subject.subjectId === 'pkwu')?.topics).toHaveLength(40);
   });
 
   it('keeps the v5 package counts and order', () => {
@@ -43,6 +44,9 @@ describe('PSAS Study Hub v6 materials and v5 question data', () => {
     expect(getHubQuestions('seni-budaya', 'HOTS')).toHaveLength(40);
     expect(getHubQuestions('biologi', 'A')).toHaveLength(40);
     expect(getHubQuestions('biologi', 'HOTS')).toHaveLength(40);
+    expect(getHubQuestions('pkwu', 'A')).toHaveLength(40);
+    expect(getHubQuestions('pkwu', 'HOTS')).toHaveLength(40);
+    expect(getHubQuestions('pkwu', 'A')[0]?.options).toHaveLength(4);
     expect(getHubQuestions('fisika', 'A')[7]?.questionTable?.headers).toHaveLength(4);
     expect(HUB_SUBJECTS.find((subject) => subject.subjectId === 'fisika')?.stimuli).toHaveLength(
       10,
