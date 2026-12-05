@@ -120,6 +120,7 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '07.30',
     end: '09.00',
     subjectLabel: 'PKWU',
+    subjectId: 'pkwu',
   },
   {
     id: '2026-12-07-biologi',
