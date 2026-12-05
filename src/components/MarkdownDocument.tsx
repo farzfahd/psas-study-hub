@@ -88,6 +88,18 @@ function parseMarkdown(source: string): Block[] {
         blocks.push({ type: 'table', table: { headers: rows[0] ?? [], rows: rows.slice(2) } });
       continue;
     }
+    if (line.includes('\t')) {
+      const tableLines: string[] = [];
+      while (index < lines.length && (lines[index]?.includes('\t') ?? false)) {
+        tableLines.push(lines[index]?.trim() ?? '');
+        index += 1;
+      }
+      const rows = tableLines.map((row) => row.split('\t').map((cell) => clean(cell.trim())));
+      if (rows.length >= 2 && (rows[0]?.length ?? 0) >= 2) {
+        blocks.push({ type: 'table', table: { headers: rows[0] ?? [], rows: rows.slice(1) } });
+      }
+      continue;
+    }
     const ordered = /^\d+[.)]\s+/.test(line);
     const unordered = /^[-*+]\s+/.test(line);
     if (ordered || unordered) {
