@@ -14,6 +14,20 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'pkwu-2026-12-05',
+    date: '5 Desember 2026',
+    time: '23.35 WIB',
+    title: 'PKWU ditambahkan',
+    summary: 'Modul PKWU Kelas XII terbaru kini tersedia sebagai materi, rumus, dan latihan.',
+    details: [
+      'Tersedia 40 card materi berdasarkan indikator PKWU dan bagian rumus tetap dapat dibaca utuh.',
+      'Tersedia 5 paket latihan: tiga LOTS, MOTS, dan HOTS, masing-masing 40 soal.',
+      'Sumber menggunakan empat opsi A–D sesuai modul PKWU; redaksi, kunci, dan pembahasan tidak diubah.',
+      'Jadwal PKWU sekarang terhubung ke halaman mata pelajaran PKWU.',
+    ],
+    tags: ['PKWU', 'Materi terbaru', '40 indikator'],
+  },
+  {
     id: 'biologi-2026-12-05',
     date: '5 Desember 2026',
     time: '23.15 WIB',
