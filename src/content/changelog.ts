@@ -14,6 +14,21 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'biologi-2026-12-05',
+    date: '5 Desember 2026',
+    time: '23.15 WIB',
+    title: 'Biologi ditambahkan',
+    summary: 'Modul Biologi XII terbaru kini tersedia sebagai materi dan latihan mandiri.',
+    details: [
+      'Tersedia 8 card materi dari enzim dan metabolisme hingga mutasi kromosom.',
+      'Tersedia 5 paket latihan: tiga LOTS, MOTS, dan HOTS, masing-masing 40 soal.',
+      'Kunci dan pembahasan tetap disembunyikan selama pengerjaan dan ditampilkan setelah submit.',
+      'Tabel tabular dalam modul Biologi dirender sebagai tabel responsif tanpa mengubah isi sumber.',
+      'Jadwal Biologi MPL sekarang terhubung ke halaman mata pelajaran Biologi.',
+    ],
+    tags: ['Biologi', 'Materi terbaru', '40 indikator'],
+  },
+  {
     id: 'kimia-seni-budaya-2026-12-03',
     date: '3 Desember 2026',
     time: '18.40 WIB',
