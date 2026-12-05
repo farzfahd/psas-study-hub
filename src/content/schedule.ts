@@ -129,6 +129,7 @@ export const CLASS_XII_SCHEDULE: readonly ExamScheduleEntry[] = [
     start: '09.00',
     end: '10.30',
     subjectLabel: 'Biologi MPL',
+    subjectId: 'biologi',
   },
   {
     id: '2026-12-08-mat-tl',
