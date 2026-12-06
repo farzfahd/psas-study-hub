@@ -14,6 +14,20 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'pkwu-latest-sources-2026-12-06',
+    date: '6 Desember 2026',
+    time: '23.20 WIB',
+    title: 'PKWU diperbarui dengan sumber terbaru',
+    summary: 'Materi dan bank soal PKWU terbaru menggantikan sumber sebelumnya.',
+    details: [
+      'Materi terbaru ditampilkan dalam 10 card bab lengkap, termasuk rumus, contoh, dan glosarium.',
+      'Bank soal terbaru berisi 5 paket × 40 soal dengan opsi A–E sesuai sumber.',
+      'Tabel stimulus soal dirender sebagai tabel terstruktur tepat sebelum pertanyaan.',
+      'Kunci dan pembahasan tetap tersembunyi selama pengerjaan dan muncul setelah submit.',
+    ],
+    tags: ['PKWU', 'Sumber terbaru', 'Tabel stimulus'],
+  },
+  {
     id: 'pkwu-2026-12-05',
     date: '5 Desember 2026',
     time: '23.35 WIB',
