@@ -1,134 +1,56 @@
-import pkwuSource from '../../PKWU_XII_PSAS_2026_2027.md?raw';
+import pkwuMaterial from '../../PKWU_MATERI_XII_2026_2027.md?raw';
+import pkwuQuestions from '../../PKWU_BANK_SOAL_XII_2026_2027.md?raw';
 import type { HubSubject, HubTopic } from './studyHub';
-import type { PackageId, Question, QuestionOption } from '../lib/types';
+import type { MateriTable, PackageId, Question, QuestionOption } from '../lib/types';
 
 const packageIds: PackageId[] = ['A', 'B', 'C', 'MOTS', 'HOTS'];
-const packageTitles = [
-  '1 — LOTS',
-  '2 — LOTS',
-  '3 — LOTS',
-  '4 — MOTS',
-  '5 — HOTS',
-] as const;
+const packageHeadings = ['Paket 1 — LOTS / Reguler', 'Paket 2 — LOTS / Reguler', 'Paket 3 — LOTS / Reguler', 'Paket 4 — MOTS', 'Paket 5 — HOTS'] as const;
 
-function splitPackage(source: string, title: string): string {
-  const start = source.indexOf(`PAKET ${title}`);
-  if (start < 0) return '';
-  const next = source.indexOf('\nPAKET ', start + 1);
-  const end = next >= 0 ? next : source.indexOf('\nBAGIAN IV', start);
-  return source.slice(start, end >= 0 ? end : source.length);
+function splitAtHeadings(source: string, headings: readonly string[]): string[] {
+  const matches = headings.map((heading) => ({ heading, index: source.indexOf(heading) })).filter((item) => item.index >= 0).sort((a, b) => a.index - b.index);
+  return matches.map((item, index) => source.slice(item.index, matches[index + 1]?.index ?? source.length));
 }
 
-function parseOptions(block: string): { question: string; options: QuestionOption[] } {
-  const lines = block.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
-  const optionStart = lines.findIndex((line) => /^[A-D]\.\s+/.test(line));
-  const questionLines = optionStart >= 0 ? lines.slice(0, optionStart) : lines;
+function parseQuestionBlock(block: string, number: string, packageId: PackageId): Question {
+  const questionMatch = block.match(/^Soal \d+\s+—\s+([^\n]+)\n([\s\S]*?)(?=\nKunci jawaban:)/m);
+  const questionBody = questionMatch?.[2]?.trim() ?? '';
+  const key = block.match(/Kunci jawaban:\s*([A-E])/i)?.[1] ?? 'A';
+  const explanation = block.split(/\nPembahasan:\s*\n/i)[1]?.trim() ?? '';
+  const lines = questionBody.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+  const tableLines = lines.filter((line) => line.includes('\t'));
+  const questionLines = lines.filter((line) => !line.includes('\t'));
+  const firstOption = questionLines.findIndex((line) => /^[A-E]\.\s+/.test(line));
+  const promptLines = firstOption >= 0 ? questionLines.slice(0, firstOption) : questionLines;
   const options: QuestionOption[] = [];
-  for (const line of lines.slice(optionStart >= 0 ? optionStart : lines.length)) {
-    const match = line.match(/^([A-D])\.\s+(.+)$/);
+  for (const line of questionLines.slice(firstOption >= 0 ? firstOption : questionLines.length)) {
+    const match = line.match(/^([A-E])\.\s+(.+)$/);
     if (match) options.push({ id: match[1] as QuestionOption['id'], text: match[2] ?? '' });
     else if (options.length > 0) options[options.length - 1]!.text += ` ${line}`;
   }
-  return { question: questionLines.join(' ').trim(), options };
+  const questionTable: MateriTable | undefined = tableLines.length >= 2 ? { headers: tableLines[0]!.split('\t'), rows: tableLines.slice(1).map((line) => line.split('\t')) } : undefined;
+  return {
+    subjectId: 'pkwu', id: `PKWU-${packageId}-${number.padStart(2, '0')}`, package: packageId, indicator_id: Number(number), topic: `Indikator PKWU ${number}`, type: 'single_choice', question: promptLines.join(' '), options,
+    answer: key as Question['answer'], explanation, difficulty: packageId === 'HOTS' ? 'Sulit' : packageId === 'MOTS' ? 'Sedang' : 'Mudah', cognitive_level: questionMatch?.[1] ?? '-', source_ids: ['PKWU_MATERI_XII_2026_2027', 'PKWU_BANK_SOAL_XII_2026_2027'], ...(questionTable ? { questionTable } : {}),
+  };
 }
 
 function parsePackage(source: string, packageId: PackageId): Question[] {
-  const block = splitPackage(source, packageTitles[packageIds.indexOf(packageId)] ?? '');
-  const [questionSource = '', keySource = ''] = block.split(/\nKunci dan pembahasan\s*\n/);
-  const questionHeaders = Array.from(questionSource.matchAll(/^(\d{2})\.\s+[^\n]+$/gm));
-  const questionMatches = questionHeaders.map((header, index) => ({
-    number: header[1] ?? '0',
-    body: questionSource.slice(
-      header.index ?? 0,
-      questionHeaders[index + 1]?.index ?? questionSource.length,
-    ),
-  }));
-  const keyHeaders = Array.from(keySource.matchAll(/^Nomor\s+(\d{2})\s+—\s+Kunci:\s+([A-D])\./gm));
-  const keyMatches = new Map(
-    keyHeaders.map((header, index) => [
-      header[1] ?? '0',
-      {
-        answer: header[2] ?? 'A',
-        explanation: keySource
-          .slice(header.index ?? 0, keyHeaders[index + 1]?.index ?? keySource.length)
-          .replace(/^Nomor[^\n]+\n?/, '')
-          .trim(),
-      },
-    ]),
-  );
-  return questionMatches.map((match) => {
-    const number = match.number;
-    const parsed = parseOptions(match.body);
-    const key = keyMatches.get(number) ?? { answer: 'A', explanation: '' };
-    return {
-      subjectId: 'pkwu',
-      id: `PKWU-${packageId}-${number}`,
-      package: packageId,
-      indicator_id: Number(number),
-      topic: pkwuTopicTitle(Number(number)),
-      type: 'single_choice',
-      question: parsed.question,
-      options: parsed.options,
-      answer: key.answer as Question['answer'],
-      explanation: key.explanation,
-      difficulty: packageId === 'HOTS' ? 'Sulit' : packageId === 'MOTS' ? 'Sedang' : 'Mudah',
-      cognitive_level: packageId === 'HOTS' ? 'C5' : packageId === 'MOTS' ? 'C4' : 'C2–C3',
-      source_ids: ['PKWU_XII_PSAS_2026_2027'],
-    };
-  });
+  const heading = packageHeadings[packageIds.indexOf(packageId)];
+  const packageBlock = splitAtHeadings(source, packageHeadings)[packageIds.indexOf(packageId)] ?? '';
+  const questionHeaders = Array.from(packageBlock.matchAll(/^Soal (\d+)\s+—\s+[^\n]+$/gm));
+  return questionHeaders.map((header, index) => parseQuestionBlock(packageBlock.slice(header.index ?? 0, questionHeaders[index + 1]?.index ?? packageBlock.length), header[1] ?? '0', packageId));
 }
 
-const topicHeadingMatches = Array.from(
-  pkwuSource.slice(0, pkwuSource.indexOf('BAGIAN II')).matchAll(/^(\d+)\.\s+([^\n]+)$/gm),
-);
-const topicHeadings = [
-  ...topicHeadingMatches.slice(0, 5),
-  ...topicHeadingMatches.filter((match) => Number(match[1]) >= 6),
-].slice(0, 40);
-
-function pkwuTopicTitle(indicator: number): string {
-  return topicHeadings[indicator - 1]?.[2]?.trim() ?? `Indikator PKWU ${indicator}`;
-}
-
-function materialTopics(): HubTopic[] {
-  const material = pkwuSource.slice(0, pkwuSource.indexOf('BAGIAN II'));
-  return topicHeadings.map((match, index) => {
-    const start = match.index ?? 0;
-    const next = topicHeadings[index + 1]?.index ?? material.length;
-    const number = match[1] ?? `${index + 1}`;
-    const title = match[2] ?? `Indikator PKWU ${number}`;
-    return {
-      slug: `pkwu-${number}`,
-      title: title.trim(),
-      summary: `Materi PKWU tentang ${title.trim()}.`,
-      indicatorLabel: `Indikator ${number}`,
-      markdown: material.slice(start, next).trim(),
-    };
-  });
-}
-
-const topics = materialTopics();
+const chapterHeadings = Array.from(pkwuMaterial.matchAll(/^BAB \d+ — [^\n]+$/gm));
+const topics: HubTopic[] = chapterHeadings.map((heading, index) => {
+  const start = heading.index ?? 0;
+  const end = chapterHeadings[index + 1]?.index ?? pkwuMaterial.length;
+  const title = heading[0] ?? `Bab ${index + 1}`;
+  return { slug: `pkwu-bab-${index + 1}`, title, summary: `Materi PKWU berdasarkan ${title.toLowerCase()}.`, indicatorLabel: `Bab ${index + 1}`, markdown: pkwuMaterial.slice(start, end).trim() };
+});
 
 export const PKWU_SUBJECT: HubSubject = {
-  subjectId: 'pkwu',
-  name: 'PKWU',
-  grade: 'Kelas XII',
-  semester: 'Semester Ganjil',
-  academicYear: '2026/2027',
-  description: 'Produksi, peluang usaha, pemasaran, kemasan, BMC, SWOT, dan analisis keuangan usaha.',
-  status: 'available',
-  version: 'pkwu-xii-2026-12-05',
-  indicatorCount: 40,
-  optionCount: 4,
-  topicCount: topics.length,
-  packageIds,
-  topics,
-  questions: {
-    A: parsePackage(pkwuSource, 'A'),
-    B: parsePackage(pkwuSource, 'B'),
-    C: parsePackage(pkwuSource, 'C'),
-    MOTS: parsePackage(pkwuSource, 'MOTS'),
-    HOTS: parsePackage(pkwuSource, 'HOTS'),
-  },
+  subjectId: 'pkwu', name: 'PKWU', grade: 'Kelas XII', semester: 'Semester Ganjil', academicYear: '2026/2027', description: 'Kewirausahaan, produksi, pemasaran, kemasan, proposal usaha, dan keuangan.', status: 'available', version: 'pkwu-xii-2026-12-06', indicatorCount: 40, topicCount: topics.length, packageIds, topics,
+  questions: { A: parsePackage(pkwuQuestions, 'A'), B: parsePackage(pkwuQuestions, 'B'), C: parsePackage(pkwuQuestions, 'C'), MOTS: parsePackage(pkwuQuestions, 'MOTS'), HOTS: parsePackage(pkwuQuestions, 'HOTS') },
 };
 
