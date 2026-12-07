@@ -5,7 +5,7 @@ import 'katex/dist/katex.min.css';
 type Segment = { text: string; math: boolean };
 
 const MATH_TOKEN =
-  /(\\\([^\n]*?\\\)|\$[^$\n]+\$|√\([^\n)]*\)|√[A-Za-z0-9.-]+|[⅓½¼¾]|\b\d+\s*[×÷/]\s*\d+\b|\bC\(\d+\s*,\s*\d+\)|\b[A-Za-z]\s*[∩∪]\s*[A-Za-z]|\b[A-Za-z]\s*\^\s*\d+|\b\d+\s*\^\s*\d+|\b\d+[²³])/g;
+  /(\\\([^\n]*?\\\)|\$[^$\n]+\$|lim_\([^\n)]*\)|√\([^\n)]*\)|√[A-Za-z0-9.-]+|[⅓½¼¾]|\b\d+\s*[×÷/]\s*\d+\b|\bC\(\d+\s*,\s*\d+\)|\b[A-Za-z]\s*[∩∪]\s*[A-Za-z]|\b[A-Za-z]\s*\^\s*\d+|\b\d+\s*\^\s*\d+|\b\d+[²³])/g;
 
 function normalizeMath(value: string): string {
   const unwrapped =
@@ -15,6 +15,7 @@ function normalizeMath(value: string): string {
         ? value.slice(1, -1)
         : value;
   return unwrapped
+    .replace(/^lim_\(x→(.*)\)$/, '\\lim_{x\\to $1}')
     .replace(/^√\((.*)\)$/, '\\sqrt{$1}')
     .replace(/^√([A-Za-z0-9.-]+)$/, '\\sqrt{$1}')
     .replace(/⅓/g, '\\frac{1}{3}')
