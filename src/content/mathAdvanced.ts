@@ -2,6 +2,17 @@ import mathData from './mathAdvancedData.json';
 import type { HubSubject, HubTopic } from './studyHub';
 import type { Difficulty, OptionId, PackageId, Question } from '../lib/types';
 
+const limitGraphs = import.meta.glob('../assets/mat-tl/limit-*.svg', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>;
+
+function graphFor(packageId: PackageId): string | undefined {
+  const suffix = packageId === 'A' || packageId === 'B' || packageId === 'C' ? packageId : packageId;
+  return limitGraphs[`../assets/mat-tl/limit-${suffix}.svg`];
+}
+
 const packageIds: PackageId[] = ['A', 'B', 'C', 'MOTS', 'HOTS'];
 
 function splitMaterial(markdown: string): HubTopic[] {
@@ -36,6 +47,12 @@ function buildQuestions(packageId: PackageId): Question[] {
     difficulty: packageId === 'HOTS' ? ('Sulit' as Difficulty) : ('Sedang' as Difficulty),
     cognitive_level: packageId === 'HOTS' ? 'C5' : packageId === 'MOTS' ? 'C4' : 'C3',
     source_ids: raw.source_ids,
+    ...(raw.indicator_id === 1 && graphFor(packageId)
+      ? {
+          imageSrc: graphFor(packageId),
+          imageAlt: `Grafik pendukung limit Paket ${packageId}`,
+        }
+      : {}),
   }));
 }
 
@@ -62,3 +79,4 @@ export const MATEMATIKA_TINGKAT_LANJUT_SUBJECT: HubSubject = {
     HOTS: buildQuestions('HOTS'),
   },
 };
+
