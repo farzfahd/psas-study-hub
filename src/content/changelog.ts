@@ -14,6 +14,20 @@ export type ChangeLogEntry = {
  */
 export const CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    id: 'mat-tl-latex-grafik-2026-12-07',
+    date: '7 Desember 2026',
+    time: '15.20 WIB',
+    title: 'Matematika Tingkat Lanjut: LaTeX dan grafik diperbaiki',
+    summary: 'Notasi limit kini dirender lebih rapi dan grafik limit tersedia pada soal yang membutuhkannya.',
+    details: [
+      'Notasi lim_(x→a) pada materi dan soal dirender menggunakan KaTeX.',
+      'Grafik limit Paket A, B, C, MOTS, dan HOTS ditampilkan sebelum pertanyaan.',
+      'Label grafik membedakan limit kiri, limit kanan, lubang, dan nilai fungsi pada titik.',
+      'Isi soal, opsi, kunci, dan pembahasan tidak diubah.',
+    ],
+    tags: ['Matematika Tingkat Lanjut', 'LaTeX', 'Grafik'],
+  },
+  {
     id: 'pkwu-latest-sources-2026-12-06',
     date: '6 Desember 2026',
     time: '23.20 WIB',
